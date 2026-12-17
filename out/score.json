@@ -1,5 +1,5 @@
 {
- "stories": "1/4",
+ "stories": "2/4",
  "traps": "3/3",
  "checks": [
   {
@@ -23,7 +23,7 @@
   {
    "kind": "story",
    "name": "Ozar: small but strong",
-   "ok": false,
+   "ok": true,
    "how": "Ozar's low attendance and high pass rate are raised"
   },
   {
@@ -48,7 +48,7 @@
    "kind": "numbers",
    "name": "Every number traced",
    "ok": true,
-   "how": "103 of 103 numbers traced to a query"
+   "how": "147 of 147 numbers traced to a query"
   },
   {
    "kind": "numbers",

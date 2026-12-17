@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T00:29",
+ "generated": "2026-12-17T12:44",
  "programme": {
   "organisation": "Kadam Digital Trust (fictional)",
   "programme": "Digital Saathi",
@@ -23,7 +23,25 @@
  "model": "gemini-4-hydrogen, gemini-3.8-flash",
  "summary": [
   {
-   "t": "Across the three batches, "
+   "t": "Across all three batches, "
+  },
+  {
+   "v": 204,
+   "ref": "C3.0.people",
+   "q": "C3",
+   "ok": true
+  },
+  {
+   "t": " people enrolled ("
+  },
+  {
+   "v": 220,
+   "ref": "C3.0.enrolments",
+   "q": "C3",
+   "ok": true
+  },
+  {
+   "t": " total enrolments) and "
   },
   {
    "v": 114,
@@ -41,7 +59,7 @@
    "ok": true
   },
   {
-   "t": " assessed learners passed their skill check ("
+   "t": " checked enrolments passed ("
   },
   {
    "v": 62,
@@ -50,7 +68,25 @@
    "ok": true
   },
   {
-   "t": "%), but pass rates declined from "
+   "t": "%). Enrolments grew from "
+  },
+  {
+   "v": 62,
+   "ref": "C1.0.enrolled",
+   "q": "C1",
+   "ok": true
+  },
+  {
+   "t": " in batch 1 to "
+  },
+  {
+   "v": 84,
+   "ref": "C1.2.enrolled",
+   "q": "C1",
+   "ok": true
+  },
+  {
+   "t": " in batch 3, while the share passing the skill check moved from "
   },
   {
    "v": 69,
@@ -59,7 +95,25 @@
    "ok": true
   },
   {
-   "t": "% in the first batch to "
+   "t": "% ("
+  },
+  {
+   "v": 36,
+   "ref": "C1.0.passed",
+   "q": "C1",
+   "ok": true
+  },
+  {
+   "t": " of "
+  },
+  {
+   "v": 52,
+   "ref": "C1.0.checked",
+   "q": "C1",
+   "ok": true
+  },
+  {
+   "t": ") in batch 1 to "
   },
   {
    "v": 57,
@@ -68,7 +122,25 @@
    "ok": true
   },
   {
-   "t": "% in the third batch as class sizes grew."
+   "t": "% ("
+  },
+  {
+   "v": 47,
+   "ref": "C1.2.passed",
+   "q": "C1",
+   "ok": true
+  },
+  {
+   "t": " of "
+  },
+  {
+   "v": 82,
+   "ref": "C1.2.checked",
+   "q": "C1",
+   "ok": true
+  },
+  {
+   "t": ") in batch 3."
   }
  ],
  "cards": [
@@ -77,86 +149,63 @@
    "stamps": [
     {
      "kind": "checked",
-     "text": "Checked 18/18",
+     "text": "Checked 37/37",
      "detail": "Every number on this card was calculated by code from your files."
     }
    ],
    "evidence_queries": [
-    "C1"
+    "C1",
+    "Q4",
+    "Q9"
    ],
-   "evidence_lines": [],
+   "evidence_lines": [
+    128
+   ],
    "by": "Gemini",
    "draft": {
-    "title": "Pass rates declined across successive batches",
-    "body": "In the first batch, {{C1.0.passed}} of {{C1.0.checked}} assessed learners passed ({{C1.0.pass_pct}}%). This fell to {{C1.1.passed}} of {{C1.1.checked}} in the second batch ({{C1.1.pass_pct}}%) and {{C1.2.passed}} of {{C1.2.checked}} in the third batch ({{C1.2.pass_pct}}%).",
-    "next_step": "Review facilitator support and class sizes during the upcoming monthly review.",
+    "title": "Pass rates were lower in larger batches and in batch 3",
+    "body": "Batch 3 had {{C1.2.enrolled}} enrolments compared with {{C1.0.enrolled}} in batch 1, and {{C1.2.pass_pct}}% ({{C1.2.passed}} of {{C1.2.checked}}) passed compared with {{C1.0.pass_pct}}% ({{C1.0.passed}} of {{C1.0.checked}}) in batch 1. Across all batches, small classes passed at {{Q4.0.pass_pct}}% ({{Q4.0.passed}} of {{Q4.0.checked}}), medium classes at {{Q4.1.pass_pct}}% ({{Q4.1.passed}} of {{Q4.1.checked}}), and large classes at {{Q4.2.pass_pct}}% ({{Q4.2.passed}} of {{Q4.2.checked}}). Even among high-attending learners at Panchavati in batch 3, {{Q9.8.high_att_pass_pct}}% ({{Q9.8.high_att_passed}} of {{Q9.8.high_att_checked}}) passed compared with {{Q9.7.high_att_pass_pct}}% ({{Q9.7.high_att_passed}} of {{Q9.7.high_att_checked}}) in batch 2.",
+    "next_step": "Discuss with Sunanda and Pooja whether to cap class sizes below Panchavati batch 3 ({{C2.11.enrolled}}) and Satpur batch 3 ({{C2.14.enrolled}}) or add a co-facilitator for big rooms.",
     "explanations": [
-     "Enrolments grew across batches, which may have reduced the personal attention each facilitator could offer.",
-     "Newer facilitators joining mid-programme may still have been settling into the teaching routine."
+     "With one facilitator in a crowded room—like Panchavati batch 3, which had {{C2.11.enrolled}} learners and a facilitator note about space and answering questions—learners may get less hands-on help.",
+     "Batch 3 also included {{C1.2.repeat_learners}} repeat learners (out of {{C1.2.enrolled}}), and larger batches might bring in newer learners who need extra practice."
     ]
    },
    "title": [
     {
-     "t": "Pass rates declined across successive batches"
+     "t": "Pass rates were lower in larger batches and in batch 3"
     }
    ],
    "body": [
     {
-     "t": "In the first batch, "
+     "t": "Batch 3 had "
     },
     {
-     "v": 36,
-     "ref": "C1.0.passed",
+     "v": 84,
+     "ref": "C1.2.enrolled",
      "q": "C1",
      "ok": true
     },
     {
-     "t": " of "
-    },
-    {
-     "v": 52,
-     "ref": "C1.0.checked",
-     "q": "C1",
-     "ok": true
-    },
-    {
-     "t": " assessed learners passed ("
-    },
-    {
-     "v": 69,
-     "ref": "C1.0.pass_pct",
-     "q": "C1",
-     "ok": true
-    },
-    {
-     "t": "%). This fell to "
-    },
-    {
-     "v": 31,
-     "ref": "C1.1.passed",
-     "q": "C1",
-     "ok": true
-    },
-    {
-     "t": " of "
-    },
-    {
-     "v": 50,
-     "ref": "C1.1.checked",
-     "q": "C1",
-     "ok": true
-    },
-    {
-     "t": " in the second batch ("
+     "t": " enrolments compared with "
     },
     {
      "v": 62,
-     "ref": "C1.1.pass_pct",
+     "ref": "C1.0.enrolled",
      "q": "C1",
      "ok": true
     },
     {
-     "t": "%) and "
+     "t": " in batch 1, and "
+    },
+    {
+     "v": 57,
+     "ref": "C1.2.pass_pct",
+     "q": "C1",
+     "ok": true
+    },
+    {
+     "t": "% ("
     },
     {
      "v": 47,
@@ -174,201 +223,34 @@
      "ok": true
     },
     {
-     "t": " in the third batch ("
+     "t": ") passed compared with "
     },
     {
-     "v": 57,
-     "ref": "C1.2.pass_pct",
+     "v": 69,
+     "ref": "C1.0.pass_pct",
      "q": "C1",
-     "ok": true
-    },
-    {
-     "t": "%)."
-    }
-   ],
-   "next_step": [
-    {
-     "t": "Review facilitator support and class sizes during the upcoming monthly review."
-    }
-   ],
-   "explanations": [
-    [
-     {
-      "t": "Enrolments grew across batches, which may have reduced the personal attention each facilitator could offer."
-     }
-    ],
-    [
-     {
-      "t": "Newer facilitators joining mid-programme may still have been settling into the teaching routine."
-     }
-    ]
-   ],
-   "rank": 1,
-   "figure": {
-    "caption": "Pass rate by batch",
-    "bars": [
-     {
-      "label": "Batch One",
-      "focus": false,
-      "pct": {
-       "v": 69,
-       "ref": "C1.0.pass_pct",
-       "q": "C1",
-       "ok": true
-      },
-      "part": {
-       "v": 36,
-       "ref": "C1.0.passed",
-       "q": "C1",
-       "ok": true
-      },
-      "whole": {
-       "v": 52,
-       "ref": "C1.0.checked",
-       "q": "C1",
-       "ok": true
-      }
-     },
-     {
-      "label": "Batch Two",
-      "focus": false,
-      "pct": {
-       "v": 62,
-       "ref": "C1.1.pass_pct",
-       "q": "C1",
-       "ok": true
-      },
-      "part": {
-       "v": 31,
-       "ref": "C1.1.passed",
-       "q": "C1",
-       "ok": true
-      },
-      "whole": {
-       "v": 50,
-       "ref": "C1.1.checked",
-       "q": "C1",
-       "ok": true
-      }
-     },
-     {
-      "label": "Batch Three",
-      "focus": true,
-      "pct": {
-       "v": 57,
-       "ref": "C1.2.pass_pct",
-       "q": "C1",
-       "ok": true
-      },
-      "part": {
-       "v": 47,
-       "ref": "C1.2.passed",
-       "q": "C1",
-       "ok": true
-      },
-      "whole": {
-       "v": 82,
-       "ref": "C1.2.checked",
-       "q": "C1",
-       "ok": true
-      }
-     }
-    ]
-   },
-   "numbers": {
-    "verified": 18,
-    "total": 18,
-    "unverified": []
-   },
-   "smallest_group": 50
-  },
-  {
-   "section": "changed",
-   "stamps": [
-    {
-     "kind": "checked",
-     "text": "Checked 18/18",
-     "detail": "Every number on this card was calculated by code from your files."
-    }
-   ],
-   "evidence_queries": [
-    "Q4"
-   ],
-   "evidence_lines": [
-    128
-   ],
-   "by": "Gemini",
-   "draft": {
-    "title": "Lower pass rates in larger classes",
-    "body": "In large classes, {{Q4.2.passed}} of {{Q4.2.checked}} learners passed the skill check ({{Q4.2.pass_pct}}%). By comparison, medium classes reached {{Q4.1.pass_pct}}% ({{Q4.1.passed}} of {{Q4.1.checked}}) and small classes reached {{Q4.0.pass_pct}}% ({{Q4.0.passed}} of {{Q4.0.checked}}).",
-    "next_step": "Discuss capping batch enrolment or providing assistant facilitators for large batches.",
-    "explanations": [
-     "Facilitators in crowded rooms may find it harder to answer individual questions and guide hands-on practice.",
-     "Learners in larger groups may feel more shy or hesitant to ask for clarification when confused."
-    ]
-   },
-   "title": [
-    {
-     "t": "Lower pass rates in larger classes"
-    }
-   ],
-   "body": [
-    {
-     "t": "In large classes, "
-    },
-    {
-     "v": 33,
-     "ref": "Q4.2.passed",
-     "q": "Q4",
-     "ok": true
-    },
-    {
-     "t": " of "
-    },
-    {
-     "v": 60,
-     "ref": "Q4.2.checked",
-     "q": "Q4",
-     "ok": true
-    },
-    {
-     "t": " learners passed the skill check ("
-    },
-    {
-     "v": 55,
-     "ref": "Q4.2.pass_pct",
-     "q": "Q4",
-     "ok": true
-    },
-    {
-     "t": "%). By comparison, medium classes reached "
-    },
-    {
-     "v": 61,
-     "ref": "Q4.1.pass_pct",
-     "q": "Q4",
      "ok": true
     },
     {
      "t": "% ("
     },
     {
-     "v": 52,
-     "ref": "Q4.1.passed",
-     "q": "Q4",
+     "v": 36,
+     "ref": "C1.0.passed",
+     "q": "C1",
      "ok": true
     },
     {
      "t": " of "
     },
     {
-     "v": 85,
-     "ref": "Q4.1.checked",
-     "q": "Q4",
+     "v": 52,
+     "ref": "C1.0.checked",
+     "q": "C1",
      "ok": true
     },
     {
-     "t": ") and small classes reached "
+     "t": ") in batch 1. Across all batches, small classes passed at "
     },
     {
      "v": 74,
@@ -395,29 +277,182 @@
      "ok": true
     },
     {
-     "t": ")."
+     "t": "), medium classes at "
+    },
+    {
+     "v": 61,
+     "ref": "Q4.1.pass_pct",
+     "q": "Q4",
+     "ok": true
+    },
+    {
+     "t": "% ("
+    },
+    {
+     "v": 52,
+     "ref": "Q4.1.passed",
+     "q": "Q4",
+     "ok": true
+    },
+    {
+     "t": " of "
+    },
+    {
+     "v": 85,
+     "ref": "Q4.1.checked",
+     "q": "Q4",
+     "ok": true
+    },
+    {
+     "t": "), and large classes at "
+    },
+    {
+     "v": 55,
+     "ref": "Q4.2.pass_pct",
+     "q": "Q4",
+     "ok": true
+    },
+    {
+     "t": "% ("
+    },
+    {
+     "v": 33,
+     "ref": "Q4.2.passed",
+     "q": "Q4",
+     "ok": true
+    },
+    {
+     "t": " of "
+    },
+    {
+     "v": 60,
+     "ref": "Q4.2.checked",
+     "q": "Q4",
+     "ok": true
+    },
+    {
+     "t": "). Even among high-attending learners at Panchavati in batch 3, "
+    },
+    {
+     "v": 71,
+     "ref": "Q9.8.high_att_pass_pct",
+     "q": "Q9",
+     "ok": true
+    },
+    {
+     "t": "% ("
+    },
+    {
+     "v": 10,
+     "ref": "Q9.8.high_att_passed",
+     "q": "Q9",
+     "ok": true
+    },
+    {
+     "t": " of "
+    },
+    {
+     "v": 14,
+     "ref": "Q9.8.high_att_checked",
+     "q": "Q9",
+     "ok": true
+    },
+    {
+     "t": ") passed compared with "
+    },
+    {
+     "v": 85,
+     "ref": "Q9.7.high_att_pass_pct",
+     "q": "Q9",
+     "ok": true
+    },
+    {
+     "t": "% ("
+    },
+    {
+     "v": 11,
+     "ref": "Q9.7.high_att_passed",
+     "q": "Q9",
+     "ok": true
+    },
+    {
+     "t": " of "
+    },
+    {
+     "v": 13,
+     "ref": "Q9.7.high_att_checked",
+     "q": "Q9",
+     "ok": true
+    },
+    {
+     "t": ") in batch 2."
     }
    ],
    "next_step": [
     {
-     "t": "Discuss capping batch enrolment or providing assistant facilitators for large batches."
+     "t": "Discuss with Sunanda and Pooja whether to cap class sizes below Panchavati batch 3 ("
+    },
+    {
+     "v": 24,
+     "ref": "C2.11.enrolled",
+     "q": "C2",
+     "ok": true
+    },
+    {
+     "t": ") and Satpur batch 3 ("
+    },
+    {
+     "v": 21,
+     "ref": "C2.14.enrolled",
+     "q": "C2",
+     "ok": true
+    },
+    {
+     "t": ") or add a co-facilitator for big rooms."
     }
    ],
    "explanations": [
     [
      {
-      "t": "Facilitators in crowded rooms may find it harder to answer individual questions and guide hands-on practice."
+      "t": "With one facilitator in a crowded room—like Panchavati batch 3, which had "
+     },
+     {
+      "v": 24,
+      "ref": "C2.11.enrolled",
+      "q": "C2",
+      "ok": true
+     },
+     {
+      "t": " learners and a facilitator note about space and answering questions—learners may get less hands-on help."
      }
     ],
     [
      {
-      "t": "Learners in larger groups may feel more shy or hesitant to ask for clarification when confused."
+      "t": "Batch 3 also included "
+     },
+     {
+      "v": 12,
+      "ref": "C1.2.repeat_learners",
+      "q": "C1",
+      "ok": true
+     },
+     {
+      "t": " repeat learners (out of "
+     },
+     {
+      "v": 84,
+      "ref": "C1.2.enrolled",
+      "q": "C1",
+      "ok": true
+     },
+     {
+      "t": "), and larger batches might bring in newer learners who need extra practice."
      }
     ]
    ],
-   "rank": 2,
+   "rank": 1,
    "figure": {
-    "caption": "Pass rate by class size group",
+    "caption": "Pass rate by class size across all batches",
     "bars": [
      {
       "label": "Small classes",
@@ -488,8 +523,8 @@
     ]
    },
    "numbers": {
-    "verified": 18,
-    "total": 18,
+    "verified": 37,
+    "total": 37,
     "unverified": []
    },
    "smallest_group": 39
@@ -499,197 +534,47 @@
    "stamps": [
     {
      "kind": "checked",
-     "text": "Checked 12/12",
+     "text": "Checked 25/25",
      "detail": "Every number on this card was calculated by code from your files."
     }
    ],
    "evidence_queries": [
-    "Q10"
-   ],
-   "evidence_lines": [],
-   "by": "Gemini",
-   "draft": {
-    "title": "Consecutive missed sessions strongly lower pass rates",
-    "body": "Among learners attending five to six sessions, those with consecutive missed sessions had a pass rate of {{Q10.3.pass_pct}}% ({{Q10.3.passed}} of {{Q10.3.checked}} passed). In contrast, those with only scattered single misses achieved {{Q10.2.pass_pct}}% ({{Q10.2.passed}} of {{Q10.2.checked}} passed).",
-    "next_step": "Encourage facilitators to contact learners immediately after their first missed class.",
-    "explanations": [
-     "Missing two sessions in a row may cause learners to break continuity and forget practical smartphone steps.",
-     "Learners missing back-to-back sessions may lose confidence and feel too far behind to catch up."
-    ]
-   },
-   "title": [
-    {
-     "t": "Consecutive missed sessions strongly lower pass rates"
-    }
-   ],
-   "body": [
-    {
-     "t": "Among learners attending five to six sessions, those with consecutive missed sessions had a pass rate of "
-    },
-    {
-     "v": 28,
-     "ref": "Q10.3.pass_pct",
-     "q": "Q10",
-     "ok": true
-    },
-    {
-     "t": "% ("
-    },
-    {
-     "v": 5,
-     "ref": "Q10.3.passed",
-     "q": "Q10",
-     "ok": true
-    },
-    {
-     "t": " of "
-    },
-    {
-     "v": 18,
-     "ref": "Q10.3.checked",
-     "q": "Q10",
-     "ok": true
-    },
-    {
-     "t": " passed). In contrast, those with only scattered single misses achieved "
-    },
-    {
-     "v": 74,
-     "ref": "Q10.2.pass_pct",
-     "q": "Q10",
-     "ok": true
-    },
-    {
-     "t": "% ("
-    },
-    {
-     "v": 17,
-     "ref": "Q10.2.passed",
-     "q": "Q10",
-     "ok": true
-    },
-    {
-     "t": " of "
-    },
-    {
-     "v": 23,
-     "ref": "Q10.2.checked",
-     "q": "Q10",
-     "ok": true
-    },
-    {
-     "t": " passed)."
-    }
-   ],
-   "next_step": [
-    {
-     "t": "Encourage facilitators to contact learners immediately after their first missed class."
-    }
-   ],
-   "explanations": [
-    [
-     {
-      "t": "Missing two sessions in a row may cause learners to break continuity and forget practical smartphone steps."
-     }
-    ],
-    [
-     {
-      "t": "Learners missing back-to-back sessions may lose confidence and feel too far behind to catch up."
-     }
-    ]
-   ],
-   "rank": 3,
-   "figure": {
-    "caption": "Pass rate for five to six sessions by absence pattern",
-    "bars": [
-     {
-      "label": "Scattered misses",
-      "focus": false,
-      "pct": {
-       "v": 74,
-       "ref": "Q10.2.pass_pct",
-       "q": "Q10",
-       "ok": true
-      },
-      "part": {
-       "v": 17,
-       "ref": "Q10.2.passed",
-       "q": "Q10",
-       "ok": true
-      },
-      "whole": {
-       "v": 23,
-       "ref": "Q10.2.checked",
-       "q": "Q10",
-       "ok": true
-      }
-     },
-     {
-      "label": "Consecutive misses",
-      "focus": true,
-      "pct": {
-       "v": 28,
-       "ref": "Q10.3.pass_pct",
-       "q": "Q10",
-       "ok": true
-      },
-      "part": {
-       "v": 5,
-       "ref": "Q10.3.passed",
-       "q": "Q10",
-       "ok": true
-      },
-      "whole": {
-       "v": 18,
-       "ref": "Q10.3.checked",
-       "q": "Q10",
-       "ok": true
-      }
-     }
-    ]
-   },
-   "numbers": {
-    "verified": 12,
-    "total": 12,
-    "unverified": []
-   },
-   "smallest_group": 18
-  },
-  {
-   "section": "look",
-   "stamps": [
-    {
-     "kind": "checked",
-     "text": "Checked 24/24",
-     "detail": "Every number on this card was calculated by code from your files."
-    }
-   ],
-   "evidence_queries": [
-    "C4"
+    "C4",
+    "Q3",
+    "F5"
    ],
    "evidence_lines": [
-    53,
+    124,
     146,
     147
    ],
    "by": "Gemini",
    "draft": {
-    "title": "UPI payments and scam identification prove most difficult",
-    "body": "Across all assessed learners, independent completion was lowest for digital payments at {{C4.0.done_alone_pct}}% ({{C4.0.done_alone}} of {{C4.0.attempts}} learners) and government status at {{C4.1.done_alone_pct}}% ({{C4.1.done_alone}} of {{C4.1.attempts}} learners). Scam detection reached {{C4.2.done_alone_pct}}% ({{C4.2.done_alone}} of {{C4.2.attempts}}), while video calls reached {{C4.4.done_alone_pct}}% ({{C4.4.done_alone}} of {{C4.4.attempts}}).",
-    "next_step": "Share peer-practice ideas such as small test transfers across all centres during payment sessions.",
+    "title": "UPI payment is the hardest task, especially at Satpur",
+    "body": "Across all {{C4.0.attempts}} skill check forms, {{C4.0.done_alone_pct}}% ({{C4.0.done_alone}} of {{C4.0.attempts}}) completed the UPI payment task alone, compared with {{C4.4.done_alone_pct}}% ({{C4.4.done_alone}} of {{C4.4.attempts}}) for video calls. In Satpur batch 3, only {{Q3.13.upi_alone_pct}}% ({{Q3.13.upi_alone}} of {{Q3.13.upi_attempts}}) did UPI alone, while in Cidco overall {{F5.2.independent_pct}}% ({{F5.2.independent_count}} of {{F5.2.forms_assessed}}) did it alone.",
+    "next_step": "Ask Rekha to walk Pooja and Shabana through her small peer-transfer exercise before the next batch starts.",
     "explanations": [
-     "Learners may fear making financial errors or losing money during payment tasks.",
-     "Mobile network issues in some centres may restrict opportunities to practise transactions live."
+     "Learners at Satpur may have felt nervous about losing money during UPI practice, which Pooja mentioned on WhatsApp.",
+     "Pooja was teaching her first batch and noted she felt nervous, so she might benefit from trying Rekha's Cidco method of small peer-to-peer practice transfers."
     ]
    },
    "title": [
     {
-     "t": "UPI payments and scam identification prove most difficult"
+     "t": "UPI payment is the hardest task, especially at Satpur"
     }
    ],
    "body": [
     {
-     "t": "Across all assessed learners, independent completion was lowest for digital payments at "
+     "t": "Across all "
+    },
+    {
+     "v": 185,
+     "ref": "C4.0.attempts",
+     "q": "C4",
+     "ok": true
+    },
+    {
+     "t": " skill check forms, "
     },
     {
      "v": 60,
@@ -716,61 +601,7 @@
      "ok": true
     },
     {
-     "t": " learners) and government status at "
-    },
-    {
-     "v": 65,
-     "ref": "C4.1.done_alone_pct",
-     "q": "C4",
-     "ok": true
-    },
-    {
-     "t": "% ("
-    },
-    {
-     "v": 121,
-     "ref": "C4.1.done_alone",
-     "q": "C4",
-     "ok": true
-    },
-    {
-     "t": " of "
-    },
-    {
-     "v": 185,
-     "ref": "C4.1.attempts",
-     "q": "C4",
-     "ok": true
-    },
-    {
-     "t": " learners). Scam detection reached "
-    },
-    {
-     "v": 68,
-     "ref": "C4.2.done_alone_pct",
-     "q": "C4",
-     "ok": true
-    },
-    {
-     "t": "% ("
-    },
-    {
-     "v": 125,
-     "ref": "C4.2.done_alone",
-     "q": "C4",
-     "ok": true
-    },
-    {
-     "t": " of "
-    },
-    {
-     "v": 185,
-     "ref": "C4.2.attempts",
-     "q": "C4",
-     "ok": true
-    },
-    {
-     "t": "), while video calls reached "
+     "t": ") completed the UPI payment task alone, compared with "
     },
     {
      "v": 81,
@@ -797,126 +628,180 @@
      "ok": true
     },
     {
-     "t": ")."
+     "t": ") for video calls. In Satpur batch 3, only "
+    },
+    {
+     "v": 29,
+     "ref": "Q3.13.upi_alone_pct",
+     "q": "Q3",
+     "ok": true
+    },
+    {
+     "t": "% ("
+    },
+    {
+     "v": 6,
+     "ref": "Q3.13.upi_alone",
+     "q": "Q3",
+     "ok": true
+    },
+    {
+     "t": " of "
+    },
+    {
+     "v": 21,
+     "ref": "Q3.13.upi_attempts",
+     "q": "Q3",
+     "ok": true
+    },
+    {
+     "t": ") did UPI alone, while in Cidco overall "
+    },
+    {
+     "v": 72,
+     "ref": "F5.2.independent_pct",
+     "q": "F5",
+     "ok": true
+    },
+    {
+     "t": "% ("
+    },
+    {
+     "v": 28,
+     "ref": "F5.2.independent_count",
+     "q": "F5",
+     "ok": true
+    },
+    {
+     "t": " of "
+    },
+    {
+     "v": 39,
+     "ref": "F5.2.forms_assessed",
+     "q": "F5",
+     "ok": true
+    },
+    {
+     "t": ") did it alone."
     }
    ],
    "next_step": [
     {
-     "t": "Share peer-practice ideas such as small test transfers across all centres during payment sessions."
+     "t": "Ask Rekha to walk Pooja and Shabana through her small peer-transfer exercise before the next batch starts."
     }
    ],
    "explanations": [
     [
      {
-      "t": "Learners may fear making financial errors or losing money during payment tasks."
+      "t": "Learners at Satpur may have felt nervous about losing money during UPI practice, which Pooja mentioned on WhatsApp."
      }
     ],
     [
      {
-      "t": "Mobile network issues in some centres may restrict opportunities to practise transactions live."
+      "t": "Pooja was teaching her first batch and noted she felt nervous, so she might benefit from trying Rekha's Cidco method of small peer-to-peer practice transfers."
      }
     ]
    ],
-   "rank": 4,
+   "rank": 2,
    "figure": {
-    "caption": "Independent completion rate by task",
+    "caption": "Share completing UPI payment alone in batch 3 across the four larger centres",
     "bars": [
      {
-      "label": "UPI payment",
+      "label": "Cidco batch 3",
+      "focus": false,
+      "pct": {
+       "v": 69,
+       "ref": "Q3.2.upi_alone_pct",
+       "q": "Q3",
+       "ok": true
+      },
+      "part": {
+       "v": 11,
+       "ref": "Q3.2.upi_alone",
+       "q": "Q3",
+       "ok": true
+      },
+      "whole": {
+       "v": 16,
+       "ref": "Q3.2.upi_attempts",
+       "q": "Q3",
+       "ok": true
+      }
+     },
+     {
+      "label": "Panchavati batch 3",
+      "focus": false,
+      "pct": {
+       "v": 59,
+       "ref": "Q3.11.upi_alone_pct",
+       "q": "Q3",
+       "ok": true
+      },
+      "part": {
+       "v": 13,
+       "ref": "Q3.11.upi_alone",
+       "q": "Q3",
+       "ok": true
+      },
+      "whole": {
+       "v": 22,
+       "ref": "Q3.11.upi_attempts",
+       "q": "Q3",
+       "ok": true
+      }
+     },
+     {
+      "label": "Deolali batch 3",
+      "focus": false,
+      "pct": {
+       "v": 56,
+       "ref": "Q3.5.upi_alone_pct",
+       "q": "Q3",
+       "ok": true
+      },
+      "part": {
+       "v": 9,
+       "ref": "Q3.5.upi_alone",
+       "q": "Q3",
+       "ok": true
+      },
+      "whole": {
+       "v": 16,
+       "ref": "Q3.5.upi_attempts",
+       "q": "Q3",
+       "ok": true
+      }
+     },
+     {
+      "label": "Satpur batch 3",
       "focus": true,
       "pct": {
-       "v": 60,
-       "ref": "C4.0.done_alone_pct",
-       "q": "C4",
+       "v": 29,
+       "ref": "Q3.13.upi_alone_pct",
+       "q": "Q3",
        "ok": true
       },
       "part": {
-       "v": 111,
-       "ref": "C4.0.done_alone",
-       "q": "C4",
+       "v": 6,
+       "ref": "Q3.13.upi_alone",
+       "q": "Q3",
        "ok": true
       },
       "whole": {
-       "v": 185,
-       "ref": "C4.0.attempts",
-       "q": "C4",
-       "ok": true
-      }
-     },
-     {
-      "label": "Govt status",
-      "focus": false,
-      "pct": {
-       "v": 65,
-       "ref": "C4.1.done_alone_pct",
-       "q": "C4",
-       "ok": true
-      },
-      "part": {
-       "v": 121,
-       "ref": "C4.1.done_alone",
-       "q": "C4",
-       "ok": true
-      },
-      "whole": {
-       "v": 185,
-       "ref": "C4.1.attempts",
-       "q": "C4",
-       "ok": true
-      }
-     },
-     {
-      "label": "Spot a scam",
-      "focus": false,
-      "pct": {
-       "v": 68,
-       "ref": "C4.2.done_alone_pct",
-       "q": "C4",
-       "ok": true
-      },
-      "part": {
-       "v": 125,
-       "ref": "C4.2.done_alone",
-       "q": "C4",
-       "ok": true
-      },
-      "whole": {
-       "v": 185,
-       "ref": "C4.2.attempts",
-       "q": "C4",
-       "ok": true
-      }
-     },
-     {
-      "label": "Video call",
-      "focus": false,
-      "pct": {
-       "v": 81,
-       "ref": "C4.4.done_alone_pct",
-       "q": "C4",
-       "ok": true
-      },
-      "part": {
-       "v": 150,
-       "ref": "C4.4.done_alone",
-       "q": "C4",
-       "ok": true
-      },
-      "whole": {
-       "v": 185,
-       "ref": "C4.4.attempts",
-       "q": "C4",
+       "v": 21,
+       "ref": "Q3.13.upi_attempts",
+       "q": "Q3",
        "ok": true
       }
      }
     ]
    },
    "numbers": {
-    "verified": 24,
-    "total": 24,
+    "verified": 25,
+    "total": 25,
     "unverified": []
    },
-   "smallest_group": 185
+   "smallest_group": 21
   },
   {
    "section": "look",
@@ -928,7 +813,273 @@
     }
    ],
    "evidence_queries": [
-    "Q6"
+    "Q1",
+    "Q10"
+   ],
+   "evidence_lines": [],
+   "by": "Gemini",
+   "draft": {
+    "title": "Missing two sessions in a row goes with lower pass rates",
+    "body": "In the three centres that track each learner, {{Q1.2.pass_pct}}% ({{Q1.2.passed}} of {{Q1.2.checked}}) of learners attending nearly every session passed, compared with {{Q1.0.pass_pct}}% ({{Q1.0.passed}} of {{Q1.0.checked}}) among the lowest-attending group, where {{Q1.0.not_checked_pct}}% ({{Q1.0.not_checked}} of {{Q1.0.enrolled}}) skipped the check. Even among learners with medium attendance, {{Q10.2.pass_pct}}% ({{Q10.2.passed}} of {{Q10.2.checked}}) passed when missing at most one session at a time, compared with {{Q10.3.pass_pct}}% ({{Q10.3.passed}} of {{Q10.3.checked}}) when missing two or more sessions in a row.",
+    "next_step": "Ask facilitators to flag anyone who misses two sessions in a row and offer a short recap before the next class.",
+    "explanations": [
+     "Each session builds on the last, so missing a full week of classes may leave a gap that is hard to catch up on before the skill check.",
+     "Learners who missed two or more sessions in a row might also have faced ongoing home or work pressures that reduced their practice time."
+    ]
+   },
+   "title": [
+    {
+     "t": "Missing two sessions in a row goes with lower pass rates"
+    }
+   ],
+   "body": [
+    {
+     "t": "In the three centres that track each learner, "
+    },
+    {
+     "v": 81,
+     "ref": "Q1.2.pass_pct",
+     "q": "Q1",
+     "ok": true
+    },
+    {
+     "t": "% ("
+    },
+    {
+     "v": 54,
+     "ref": "Q1.2.passed",
+     "q": "Q1",
+     "ok": true
+    },
+    {
+     "t": " of "
+    },
+    {
+     "v": 67,
+     "ref": "Q1.2.checked",
+     "q": "Q1",
+     "ok": true
+    },
+    {
+     "t": ") of learners attending nearly every session passed, compared with "
+    },
+    {
+     "v": 20,
+     "ref": "Q1.0.pass_pct",
+     "q": "Q1",
+     "ok": true
+    },
+    {
+     "t": "% ("
+    },
+    {
+     "v": 1,
+     "ref": "Q1.0.passed",
+     "q": "Q1",
+     "ok": true
+    },
+    {
+     "t": " of "
+    },
+    {
+     "v": 5,
+     "ref": "Q1.0.checked",
+     "q": "Q1",
+     "ok": true
+    },
+    {
+     "t": ") among the lowest-attending group, where "
+    },
+    {
+     "v": 69,
+     "ref": "Q1.0.not_checked_pct",
+     "q": "Q1",
+     "ok": true
+    },
+    {
+     "t": "% ("
+    },
+    {
+     "v": 11,
+     "ref": "Q1.0.not_checked",
+     "q": "Q1",
+     "ok": true
+    },
+    {
+     "t": " of "
+    },
+    {
+     "v": 16,
+     "ref": "Q1.0.enrolled",
+     "q": "Q1",
+     "ok": true
+    },
+    {
+     "t": ") skipped the check. Even among learners with medium attendance, "
+    },
+    {
+     "v": 74,
+     "ref": "Q10.2.pass_pct",
+     "q": "Q10",
+     "ok": true
+    },
+    {
+     "t": "% ("
+    },
+    {
+     "v": 17,
+     "ref": "Q10.2.passed",
+     "q": "Q10",
+     "ok": true
+    },
+    {
+     "t": " of "
+    },
+    {
+     "v": 23,
+     "ref": "Q10.2.checked",
+     "q": "Q10",
+     "ok": true
+    },
+    {
+     "t": ") passed when missing at most one session at a time, compared with "
+    },
+    {
+     "v": 28,
+     "ref": "Q10.3.pass_pct",
+     "q": "Q10",
+     "ok": true
+    },
+    {
+     "t": "% ("
+    },
+    {
+     "v": 5,
+     "ref": "Q10.3.passed",
+     "q": "Q10",
+     "ok": true
+    },
+    {
+     "t": " of "
+    },
+    {
+     "v": 18,
+     "ref": "Q10.3.checked",
+     "q": "Q10",
+     "ok": true
+    },
+    {
+     "t": ") when missing two or more sessions in a row."
+    }
+   ],
+   "next_step": [
+    {
+     "t": "Ask facilitators to flag anyone who misses two sessions in a row and offer a short recap before the next class."
+    }
+   ],
+   "explanations": [
+    [
+     {
+      "t": "Each session builds on the last, so missing a full week of classes may leave a gap that is hard to catch up on before the skill check."
+     }
+    ],
+    [
+     {
+      "t": "Learners who missed two or more sessions in a row might also have faced ongoing home or work pressures that reduced their practice time."
+     }
+    ]
+   ],
+   "rank": 3,
+   "figure": {
+    "caption": "Pass rates by attendance and consecutive absences in per-learner centres",
+    "bars": [
+     {
+      "label": "High attendance",
+      "focus": false,
+      "pct": {
+       "v": 81,
+       "ref": "Q10.4.pass_pct",
+       "q": "Q10",
+       "ok": true
+      },
+      "part": {
+       "v": 54,
+       "ref": "Q10.4.passed",
+       "q": "Q10",
+       "ok": true
+      },
+      "whole": {
+       "v": 67,
+       "ref": "Q10.4.checked",
+       "q": "Q10",
+       "ok": true
+      }
+     },
+     {
+      "label": "Medium att., steady",
+      "focus": false,
+      "pct": {
+       "v": 74,
+       "ref": "Q10.2.pass_pct",
+       "q": "Q10",
+       "ok": true
+      },
+      "part": {
+       "v": 17,
+       "ref": "Q10.2.passed",
+       "q": "Q10",
+       "ok": true
+      },
+      "whole": {
+       "v": 23,
+       "ref": "Q10.2.checked",
+       "q": "Q10",
+       "ok": true
+      }
+     },
+     {
+      "label": "Medium att., missed two in a row",
+      "focus": true,
+      "pct": {
+       "v": 28,
+       "ref": "Q10.3.pass_pct",
+       "q": "Q10",
+       "ok": true
+      },
+      "part": {
+       "v": 5,
+       "ref": "Q10.3.passed",
+       "q": "Q10",
+       "ok": true
+      },
+      "whole": {
+       "v": 18,
+       "ref": "Q10.3.checked",
+       "q": "Q10",
+       "ok": true
+      }
+     }
+    ]
+   },
+   "numbers": {
+    "verified": 24,
+    "total": 24,
+    "unverified": []
+   },
+   "smallest_group": 18
+  },
+  {
+   "section": "changed",
+   "stamps": [
+    {
+     "kind": "checked",
+     "text": "Checked 30/30",
+     "detail": "Every number on this card was calculated by code from your files."
+    }
+   ],
+   "evidence_queries": [
+    "Q6",
+    "C2"
    ],
    "evidence_lines": [
     73,
@@ -937,76 +1088,22 @@
    ],
    "by": "Gemini",
    "draft": {
-    "title": "Attendance dropped in later sessions at Panchavati and Satpur",
-    "body": "During the second batch at Panchavati, attendance declined from {{Q6.10.early_att_pct}}% ({{Q6.10.early_present}} of {{Q6.10.early_slots}} slots) in early sessions to {{Q6.10.late_att_pct}}% ({{Q6.10.late_present}} of {{Q6.10.late_slots}} slots) in later sessions. In Satpur during that same batch, attendance fell from {{Q6.13.early_att_pct}}% ({{Q6.13.early_present}} of {{Q6.13.early_slots}} slots) to {{Q6.13.late_att_pct}}% ({{Q6.13.late_present}} of {{Q6.13.late_slots}} slots).",
-    "next_step": "Check in with facilitators at mid-point to support learners before attendance drops.",
+    "title": "Second-half attendance dipped in batch 2 before steadying in batch 3",
+    "body": "In Satpur batch 2, attendance moved from {{Q6.13.early_att_pct}}% ({{Q6.13.early_present}} of {{Q6.13.early_slots}} slots) in the first half to {{Q6.13.late_att_pct}}% ({{Q6.13.late_present}} of {{Q6.13.late_slots}} slots) in the second half; Panchavati batch 2 showed a similar shift from {{Q6.10.early_att_pct}}% ({{Q6.10.early_present}} of {{Q6.10.early_slots}}) to {{Q6.10.late_att_pct}}% ({{Q6.10.late_present}} of {{Q6.10.late_slots}}). In batch 3, both Satpur ({{Q6.14.late_att_pct}}%, {{Q6.14.late_present}} of {{Q6.14.late_slots}}) and Panchavati ({{Q6.11.late_att_pct}}%, {{Q6.11.late_present}} of {{Q6.11.late_slots}}) held steady in the second half.",
+    "next_step": "Keep a backup facilitator plan ready so an unexpected absence does not leave learners waiting or cancel classes.",
     "explanations": [
-     "Cancellations and facilitator turnover mid-batch may have disrupted learner momentum.",
-     "Later curriculum topics may have felt more complex, discouraging learners who struggled earlier."
+     "In Satpur batch 2, two cancelled sessions and a sudden facilitator change mid-batch may have disrupted learners' routine.",
+     "Seasonal work or local commitments during September could also have pulled learners away in the second half of batch 2 across centres."
     ]
    },
    "title": [
     {
-     "t": "Attendance dropped in later sessions at Panchavati and Satpur"
+     "t": "Second-half attendance dipped in batch 2 before steadying in batch 3"
     }
    ],
    "body": [
     {
-     "t": "During the second batch at Panchavati, attendance declined from "
-    },
-    {
-     "v": 92,
-     "ref": "Q6.10.early_att_pct",
-     "q": "Q6",
-     "ok": true
-    },
-    {
-     "t": "% ("
-    },
-    {
-     "v": 77,
-     "ref": "Q6.10.early_present",
-     "q": "Q6",
-     "ok": true
-    },
-    {
-     "t": " of "
-    },
-    {
-     "v": 84,
-     "ref": "Q6.10.early_slots",
-     "q": "Q6",
-     "ok": true
-    },
-    {
-     "t": " slots) in early sessions to "
-    },
-    {
-     "v": 67,
-     "ref": "Q6.10.late_att_pct",
-     "q": "Q6",
-     "ok": true
-    },
-    {
-     "t": "% ("
-    },
-    {
-     "v": 56,
-     "ref": "Q6.10.late_present",
-     "q": "Q6",
-     "ok": true
-    },
-    {
-     "t": " of "
-    },
-    {
-     "v": 84,
-     "ref": "Q6.10.late_slots",
-     "q": "Q6",
-     "ok": true
-    },
-    {
-     "t": " slots) in later sessions. In Satpur during that same batch, attendance fell from "
+     "t": "In Satpur batch 2, attendance moved from "
     },
     {
      "v": 92,
@@ -1033,7 +1130,7 @@
      "ok": true
     },
     {
-     "t": " slots) to "
+     "t": " slots) in the first half to "
     },
     {
      "v": 64,
@@ -1060,54 +1157,184 @@
      "ok": true
     },
     {
-     "t": " slots)."
+     "t": " slots) in the second half; Panchavati batch 2 showed a similar shift from "
+    },
+    {
+     "v": 92,
+     "ref": "Q6.10.early_att_pct",
+     "q": "Q6",
+     "ok": true
+    },
+    {
+     "t": "% ("
+    },
+    {
+     "v": 77,
+     "ref": "Q6.10.early_present",
+     "q": "Q6",
+     "ok": true
+    },
+    {
+     "t": " of "
+    },
+    {
+     "v": 84,
+     "ref": "Q6.10.early_slots",
+     "q": "Q6",
+     "ok": true
+    },
+    {
+     "t": ") to "
+    },
+    {
+     "v": 67,
+     "ref": "Q6.10.late_att_pct",
+     "q": "Q6",
+     "ok": true
+    },
+    {
+     "t": "% ("
+    },
+    {
+     "v": 56,
+     "ref": "Q6.10.late_present",
+     "q": "Q6",
+     "ok": true
+    },
+    {
+     "t": " of "
+    },
+    {
+     "v": 84,
+     "ref": "Q6.10.late_slots",
+     "q": "Q6",
+     "ok": true
+    },
+    {
+     "t": "). In batch 3, both Satpur ("
+    },
+    {
+     "v": 86,
+     "ref": "Q6.14.late_att_pct",
+     "q": "Q6",
+     "ok": true
+    },
+    {
+     "t": "%, "
+    },
+    {
+     "v": 72,
+     "ref": "Q6.14.late_present",
+     "q": "Q6",
+     "ok": true
+    },
+    {
+     "t": " of "
+    },
+    {
+     "v": 84,
+     "ref": "Q6.14.late_slots",
+     "q": "Q6",
+     "ok": true
+    },
+    {
+     "t": ") and Panchavati ("
+    },
+    {
+     "v": 82,
+     "ref": "Q6.11.late_att_pct",
+     "q": "Q6",
+     "ok": true
+    },
+    {
+     "t": "%, "
+    },
+    {
+     "v": 79,
+     "ref": "Q6.11.late_present",
+     "q": "Q6",
+     "ok": true
+    },
+    {
+     "t": " of "
+    },
+    {
+     "v": 96,
+     "ref": "Q6.11.late_slots",
+     "q": "Q6",
+     "ok": true
+    },
+    {
+     "t": ") held steady in the second half."
     }
    ],
    "next_step": [
     {
-     "t": "Check in with facilitators at mid-point to support learners before attendance drops."
+     "t": "Keep a backup facilitator plan ready so an unexpected absence does not leave learners waiting or cancel classes."
     }
    ],
    "explanations": [
     [
      {
-      "t": "Cancellations and facilitator turnover mid-batch may have disrupted learner momentum."
+      "t": "In Satpur batch 2, two cancelled sessions and a sudden facilitator change mid-batch may have disrupted learners' routine."
      }
     ],
     [
      {
-      "t": "Later curriculum topics may have felt more complex, discouraging learners who struggled earlier."
+      "t": "Seasonal work or local commitments during September could also have pulled learners away in the second half of batch 2 across centres."
      }
     ]
    ],
-   "rank": 5,
+   "rank": 4,
    "figure": {
-    "caption": "Early versus late attendance in Batch Two",
+    "caption": "Second-half attendance in Satpur and Panchavati (batch 2 vs batch 3)",
     "bars": [
      {
-      "label": "Panchavati Early",
-      "focus": false,
+      "label": "Satpur batch 2 (late)",
+      "focus": true,
       "pct": {
-       "v": 92,
-       "ref": "Q6.10.early_att_pct",
+       "v": 64,
+       "ref": "Q6.13.late_att_pct",
        "q": "Q6",
        "ok": true
       },
       "part": {
-       "v": 77,
-       "ref": "Q6.10.early_present",
+       "v": 46,
+       "ref": "Q6.13.late_present",
        "q": "Q6",
        "ok": true
       },
       "whole": {
-       "v": 84,
-       "ref": "Q6.10.early_slots",
+       "v": 72,
+       "ref": "Q6.13.late_slots",
        "q": "Q6",
        "ok": true
       }
      },
      {
-      "label": "Panchavati Late",
+      "label": "Satpur batch 3 (late)",
+      "focus": false,
+      "pct": {
+       "v": 86,
+       "ref": "Q6.14.late_att_pct",
+       "q": "Q6",
+       "ok": true
+      },
+      "part": {
+       "v": 72,
+       "ref": "Q6.14.late_present",
+       "q": "Q6",
+       "ok": true
+      },
+      "whole": {
+       "v": 84,
+       "ref": "Q6.14.late_slots",
+       "q": "Q6",
+       "ok": true
+      }
+     },
+     {
+      "label": "Panchavati batch 2 (late)",
       "focus": true,
       "pct": {
        "v": 67,
@@ -1129,45 +1356,23 @@
       }
      },
      {
-      "label": "Satpur Early",
+      "label": "Panchavati batch 3 (late)",
       "focus": false,
       "pct": {
-       "v": 92,
-       "ref": "Q6.13.early_att_pct",
+       "v": 82,
+       "ref": "Q6.11.late_att_pct",
        "q": "Q6",
        "ok": true
       },
       "part": {
-       "v": 33,
-       "ref": "Q6.13.early_present",
+       "v": 79,
+       "ref": "Q6.11.late_present",
        "q": "Q6",
        "ok": true
       },
       "whole": {
-       "v": 36,
-       "ref": "Q6.13.early_slots",
-       "q": "Q6",
-       "ok": true
-      }
-     },
-     {
-      "label": "Satpur Late",
-      "focus": true,
-      "pct": {
-       "v": 64,
-       "ref": "Q6.13.late_att_pct",
-       "q": "Q6",
-       "ok": true
-      },
-      "part": {
-       "v": 46,
-       "ref": "Q6.13.late_present",
-       "q": "Q6",
-       "ok": true
-      },
-      "whole": {
-       "v": 72,
-       "ref": "Q6.13.late_slots",
+       "v": 96,
+       "ref": "Q6.11.late_slots",
        "q": "Q6",
        "ok": true
       }
@@ -1175,20 +1380,15 @@
     ]
    },
    "numbers": {
-    "verified": 24,
-    "total": 24,
+    "verified": 30,
+    "total": 30,
     "unverified": []
    },
-   "smallest_group": 36
+   "smallest_group": 72
   },
   {
-   "section": "cant_tell",
+   "section": "look",
    "stamps": [
-    {
-     "kind": "too_few",
-     "text": "Too few to tell",
-     "detail": "The smallest group here has 3 people. Below 10, a pattern can easily be chance."
-    },
     {
      "kind": "checked",
      "text": "Checked 6/6",
@@ -1196,7 +1396,131 @@
     }
    ],
    "evidence_queries": [
+    "Q7",
+    "Q8"
+   ],
+   "evidence_lines": [
+    1,
+    2,
+    52,
+    169
+   ],
+   "by": "Gemini",
+   "draft": {
+    "title": "Many sessions lacked WhatsApp photos and one test form was unlinked",
+    "body": "Across all centres, many held sessions were missing WhatsApp attendance posts, including {{Q8.0.dated_sessions_missing_wa}} at Cidco, {{Q8.3.dated_sessions_missing_wa}} at Panchavati, and {{Q8.4.dated_sessions_missing_wa}} at Satpur, while Panchavati also had {{Q8.3.count_mismatches}} count mismatch. In addition, Deolali and Satpur matched skill check forms by name rather than learner ID, leaving {{Q7.12.unlinked_forms}} unlinked form out of {{Q7.12.forms_submitted}} submitted in Satpur batch 1.",
+    "next_step": "Ask Shabana and Pooja to write each learner's ID on paper registers and confirm every session gets a same-day WhatsApp photo.",
+    "explanations": [
+     "Facilitators at busy centres or those handing papers in later may forget to post the attendance photo on the same day.",
+     "Paper registers without learner IDs might make matching test forms harder when names are spelled differently."
+    ]
+   },
+   "title": [
+    {
+     "t": "Many sessions lacked WhatsApp photos and one test form was unlinked"
+    }
+   ],
+   "body": [
+    {
+     "t": "Across all centres, many held sessions were missing WhatsApp attendance posts, including "
+    },
+    {
+     "v": 13,
+     "ref": "Q8.0.dated_sessions_missing_wa",
+     "q": "Q8",
+     "ok": true
+    },
+    {
+     "t": " at Cidco, "
+    },
+    {
+     "v": 10,
+     "ref": "Q8.3.dated_sessions_missing_wa",
+     "q": "Q8",
+     "ok": true
+    },
+    {
+     "t": " at Panchavati, and "
+    },
+    {
+     "v": 10,
+     "ref": "Q8.4.dated_sessions_missing_wa",
+     "q": "Q8",
+     "ok": true
+    },
+    {
+     "t": " at Satpur, while Panchavati also had "
+    },
+    {
+     "v": 1,
+     "ref": "Q8.3.count_mismatches",
+     "q": "Q8",
+     "ok": true
+    },
+    {
+     "t": " count mismatch. In addition, Deolali and Satpur matched skill check forms by name rather than learner ID, leaving "
+    },
+    {
+     "v": 1,
+     "ref": "Q7.12.unlinked_forms",
+     "q": "Q7",
+     "ok": true
+    },
+    {
+     "t": " unlinked form out of "
+    },
+    {
+     "v": 13,
+     "ref": "Q7.12.forms_submitted",
+     "q": "Q7",
+     "ok": true
+    },
+    {
+     "t": " submitted in Satpur batch 1."
+    }
+   ],
+   "next_step": [
+    {
+     "t": "Ask Shabana and Pooja to write each learner's ID on paper registers and confirm every session gets a same-day WhatsApp photo."
+    }
+   ],
+   "explanations": [
+    [
+     {
+      "t": "Facilitators at busy centres or those handing papers in later may forget to post the attendance photo on the same day."
+     }
+    ],
+    [
+     {
+      "t": "Paper registers without learner IDs might make matching test forms harder when names are spelled differently."
+     }
+    ]
+   ],
+   "rank": 5,
+   "numbers": {
+    "verified": 6,
+    "total": 6,
+    "unverified": []
+   },
+   "smallest_group": 11
+  },
+  {
+   "section": "cant_tell",
+   "stamps": [
+    {
+     "kind": "too_few",
+     "text": "Too few to tell",
+     "detail": "The smallest group here has 2 people. Below 10, a pattern can easily be chance."
+    },
+    {
+     "kind": "checked",
+     "text": "Checked 10/10",
+     "detail": "Every number on this card was calculated by code from your files."
+    }
+   ],
+   "evidence_queries": [
     "Q2",
+    "Q11",
     "C3"
    ],
    "evidence_lines": [
@@ -1205,22 +1529,22 @@
    ],
    "by": "Gemini",
    "draft": {
-    "title": "Outcomes for repeating learners remain unclear due to small counts",
-    "body": "Across all centres, {{C3.0.repeat_enrolments}} repeat enrolments occurred. While all repeating learners passed in Panchavati during the third batch ({{Q2.3.passed}} of {{Q2.3.checked}}), only {{Q2.4.passed}} of {{Q2.4.checked}} passed in Satpur ({{Q2.4.pass_pct}}%), making general conclusions difficult given the small numbers.",
-    "next_step": "Note the specific reasons when learners repeat a batch to understand what extra help they require.",
+    "title": "Mixed results for repeat learners in small groups",
+    "body": "All {{C3.0.repeat_enrolments}} repeat learners had missed the skill check in their earlier batch, and their repeat pass rates varied from {{Q2.4.pass_pct}}% ({{Q2.4.passed}} of {{Q2.4.checked}}) in Satpur batch 3 to {{Q2.3.pass_pct}}% ({{Q2.3.passed}} of {{Q2.3.checked}}) in Panchavati batch 3. The groups at each centre are smaller than the minimum sample size, making it hard to tell whether repeating helps on its own.",
+    "next_step": "Check in briefly with repeaters mid-batch to see what held them back the first time.",
     "explanations": [
-     "Learners re-enrolled for different personal reasons, such as household events or missing previous tests.",
-     "Class size and facilitator attention in the second attempt varied substantially between centres."
+     "Satpur batch 2 did not hold its final test, so its repeat group in batch 3 may include learners who would have passed earlier alongside learners still struggling with UPI ({{Q11.9.upi_alone_pct}}%, {{Q11.9.upi_alone}} of {{Q11.9.upi_attempts}}).",
+     "Facilitator differences between centres or personal reasons for missing the earlier batch might also shape how repeaters do the second time."
     ]
    },
    "title": [
     {
-     "t": "Outcomes for repeating learners remain unclear due to small counts"
+     "t": "Mixed results for repeat learners in small groups"
     }
    ],
    "body": [
     {
-     "t": "Across all centres, "
+     "t": "All "
     },
     {
      "v": 16,
@@ -1229,25 +1553,16 @@
      "ok": true
     },
     {
-     "t": " repeat enrolments occurred. While all repeating learners passed in Panchavati during the third batch ("
+     "t": " repeat learners had missed the skill check in their earlier batch, and their repeat pass rates varied from "
     },
     {
-     "v": 3,
-     "ref": "Q2.3.passed",
+     "v": 38,
+     "ref": "Q2.4.pass_pct",
      "q": "Q2",
      "ok": true
     },
     {
-     "t": " of "
-    },
-    {
-     "v": 3,
-     "ref": "Q2.3.checked",
-     "q": "Q2",
-     "ok": true
-    },
-    {
-     "t": "), only "
+     "t": "% ("
     },
     {
      "v": 3,
@@ -1265,113 +1580,290 @@
      "ok": true
     },
     {
-     "t": " passed in Satpur ("
+     "t": ") in Satpur batch 3 to "
     },
     {
-     "v": 38,
-     "ref": "Q2.4.pass_pct",
+     "v": 100,
+     "ref": "Q2.3.pass_pct",
      "q": "Q2",
      "ok": true
     },
     {
-     "t": "%), making general conclusions difficult given the small numbers."
+     "t": "% ("
+    },
+    {
+     "v": 3,
+     "ref": "Q2.3.passed",
+     "q": "Q2",
+     "ok": true
+    },
+    {
+     "t": " of "
+    },
+    {
+     "v": 3,
+     "ref": "Q2.3.checked",
+     "q": "Q2",
+     "ok": true
+    },
+    {
+     "t": ") in Panchavati batch 3. The groups at each centre are smaller than the minimum sample size, making it hard to tell whether repeating helps on its own."
     }
    ],
    "next_step": [
     {
-     "t": "Note the specific reasons when learners repeat a batch to understand what extra help they require."
+     "t": "Check in briefly with repeaters mid-batch to see what held them back the first time."
     }
    ],
    "explanations": [
     [
      {
-      "t": "Learners re-enrolled for different personal reasons, such as household events or missing previous tests."
+      "t": "Satpur batch 2 did not hold its final test, so its repeat group in batch 3 may include learners who would have passed earlier alongside learners still struggling with UPI ("
+     },
+     {
+      "v": 25,
+      "ref": "Q11.9.upi_alone_pct",
+      "q": "Q11",
+      "ok": true
+     },
+     {
+      "t": "%, "
+     },
+     {
+      "v": 2,
+      "ref": "Q11.9.upi_alone",
+      "q": "Q11",
+      "ok": true
+     },
+     {
+      "t": " of "
+     },
+     {
+      "v": 8,
+      "ref": "Q11.9.upi_attempts",
+      "q": "Q11",
+      "ok": true
+     },
+     {
+      "t": ")."
      }
     ],
     [
      {
-      "t": "Class size and facilitator attention in the second attempt varied substantially between centres."
+      "t": "Facilitator differences between centres or personal reasons for missing the earlier batch might also shape how repeaters do the second time."
      }
     ]
    ],
    "rank": null,
    "numbers": {
-    "verified": 6,
-    "total": 6,
+    "verified": 10,
+    "total": 10,
     "unverified": []
    },
-   "smallest_group": 3
+   "smallest_group": 2
   },
   {
    "section": "cant_tell",
    "stamps": [
     {
+     "kind": "too_few",
+     "text": "Too few to tell",
+     "detail": "The smallest group here has 6 people. Below 10, a pattern can easily be chance."
+    },
+    {
      "kind": "checked",
-     "text": "Checked 1/1",
+     "text": "Checked 15/15",
      "detail": "Every number on this card was calculated by code from your files."
     }
    ],
    "evidence_queries": [
-    "Q7",
-    "Q12"
+    "C2",
+    "Q6",
+    "Q9"
    ],
    "evidence_lines": [
-    2,
-    169
+    53,
+    66
    ],
    "by": "Gemini",
    "draft": {
-    "title": "Unlinked assessment form in Satpur first batch",
-    "body": "One skill check submission in Satpur from the first batch was not linked to an enrolled learner profile. The recorded name corresponds to two possible enrolled learners who were marked unchecked, both having completed {{Q12.0.independent_tasks}} tasks independently.",
-    "next_step": "Ask the Satpur facilitator to clarify which learner took the assessment.",
+    "title": "Ozar batches passed often despite lower attendance, on tiny groups",
+    "body": "At Ozar, almost every learner had lower attendance—{{Q9.3.low_att_enrolled}} of {{Q9.3.enrolled}} in batch 1, {{Q9.4.low_att_enrolled}} of {{Q9.4.enrolled}} in batch 2, and {{Q9.5.low_att_enrolled}} of {{Q9.5.enrolled}} in batch 3—with {{Q6.8.late_att_pct}}% ({{Q6.8.late_present}} of {{Q6.8.late_slots}} slots) attending in the second half of batch 3. Over those batches, pass rates moved from {{C2.6.pass_pct}}% ({{C2.6.passed}} of {{C2.6.checked}}) in batch 1 to {{C2.8.pass_pct}}% ({{C2.8.passed}} of {{C2.8.checked}}) in batch 3, on very small groups.",
+    "next_step": "Keep watching Ozar's numbers over more batches before drawing conclusions, and check with Vaishali how live UPI practice works there.",
     "explanations": [
-     "Use of paper registers may have led to transcription discrepancies during electronic record entry.",
-     "Learners with similar family names may have been mixed up on the test sheet."
+     "Vaishali noted on WhatsApp that harvest work kept people tired and absent, yet the small group size may have let her give extra individual attention to each learner.",
+     "With only a handful of learners per batch, one or two people passing or missing can swing the percentage sharply, and using a demo app for UPI might have felt easier than live transfers."
     ]
    },
    "title": [
     {
-     "t": "Unlinked assessment form in Satpur first batch"
+     "t": "Ozar batches passed often despite lower attendance, on tiny groups"
     }
    ],
    "body": [
     {
-     "t": "One skill check submission in Satpur from the first batch was not linked to an enrolled learner profile. The recorded name corresponds to two possible enrolled learners who were marked unchecked, both having completed "
+     "t": "At Ozar, almost every learner had lower attendance—"
     },
     {
-     "v": 3,
-     "ref": "Q12.0.independent_tasks",
-     "q": "Q12",
+     "v": 6,
+     "ref": "Q9.3.low_att_enrolled",
+     "q": "Q9",
      "ok": true
     },
     {
-     "t": " tasks independently."
+     "t": " of "
+    },
+    {
+     "v": 6,
+     "ref": "Q9.3.enrolled",
+     "q": "Q9",
+     "ok": true
+    },
+    {
+     "t": " in batch 1, "
+    },
+    {
+     "v": 6,
+     "ref": "Q9.4.low_att_enrolled",
+     "q": "Q9",
+     "ok": true
+    },
+    {
+     "t": " of "
+    },
+    {
+     "v": 7,
+     "ref": "Q9.4.enrolled",
+     "q": "Q9",
+     "ok": true
+    },
+    {
+     "t": " in batch 2, and "
+    },
+    {
+     "v": 7,
+     "ref": "Q9.5.low_att_enrolled",
+     "q": "Q9",
+     "ok": true
+    },
+    {
+     "t": " of "
+    },
+    {
+     "v": 7,
+     "ref": "Q9.5.enrolled",
+     "q": "Q9",
+     "ok": true
+    },
+    {
+     "t": " in batch 3—with "
+    },
+    {
+     "v": 68,
+     "ref": "Q6.8.late_att_pct",
+     "q": "Q6",
+     "ok": true
+    },
+    {
+     "t": "% ("
+    },
+    {
+     "v": 19,
+     "ref": "Q6.8.late_present",
+     "q": "Q6",
+     "ok": true
+    },
+    {
+     "t": " of "
+    },
+    {
+     "v": 28,
+     "ref": "Q6.8.late_slots",
+     "q": "Q6",
+     "ok": true
+    },
+    {
+     "t": " slots) attending in the second half of batch 3. Over those batches, pass rates moved from "
+    },
+    {
+     "v": 67,
+     "ref": "C2.6.pass_pct",
+     "q": "C2",
+     "ok": true
+    },
+    {
+     "t": "% ("
+    },
+    {
+     "v": 4,
+     "ref": "C2.6.passed",
+     "q": "C2",
+     "ok": true
+    },
+    {
+     "t": " of "
+    },
+    {
+     "v": 6,
+     "ref": "C2.6.checked",
+     "q": "C2",
+     "ok": true
+    },
+    {
+     "t": ") in batch 1 to "
+    },
+    {
+     "v": 100,
+     "ref": "C2.8.pass_pct",
+     "q": "C2",
+     "ok": true
+    },
+    {
+     "t": "% ("
+    },
+    {
+     "v": 7,
+     "ref": "C2.8.passed",
+     "q": "C2",
+     "ok": true
+    },
+    {
+     "t": " of "
+    },
+    {
+     "v": 7,
+     "ref": "C2.8.checked",
+     "q": "C2",
+     "ok": true
+    },
+    {
+     "t": ") in batch 3, on very small groups."
     }
    ],
    "next_step": [
     {
-     "t": "Ask the Satpur facilitator to clarify which learner took the assessment."
+     "t": "Keep watching Ozar's numbers over more batches before drawing conclusions, and check with Vaishali how live UPI practice works there."
     }
    ],
    "explanations": [
     [
      {
-      "t": "Use of paper registers may have led to transcription discrepancies during electronic record entry."
+      "t": "Vaishali noted on WhatsApp that harvest work kept people tired and absent, yet the small group size may have let her give extra individual attention to each learner."
      }
     ],
     [
      {
-      "t": "Learners with similar family names may have been mixed up on the test sheet."
+      "t": "With only a handful of learners per batch, one or two people passing or missing can swing the percentage sharply, and using a demo app for UPI might have felt easier than live transfers."
      }
     ]
    ],
    "rank": null,
    "numbers": {
-    "verified": 1,
-    "total": 1,
+    "verified": 15,
+    "total": 15,
     "unverified": []
    },
-   "smallest_group": 13
+   "smallest_group": 6
   },
   {
    "title": [
@@ -1456,16 +1948,25 @@
    "verdict": "overstated",
    "finding": [
     {
-     "t": "Across the entire programme, "
+     "t": "Across "
     },
     {
-     "v": 114,
-     "ref": "F1.0.unique_people_passed",
+     "v": 5,
+     "ref": "F1.0.active_centres",
      "q": "F1",
      "ok": true
     },
     {
-     "t": " of "
+     "t": " centres in all three batches, there were "
+    },
+    {
+     "v": 220,
+     "ref": "F1.0.total_enrolments",
+     "q": "F1",
+     "ok": true
+    },
+    {
+     "t": " enrolments from "
     },
     {
      "v": 204,
@@ -1474,7 +1975,43 @@
      "ok": true
     },
     {
-     "t": " unique enrolled people passed the skill check ("
+     "t": " unique people (including "
+    },
+    {
+     "v": 16,
+     "ref": "F1.0.repeat_enrolments",
+     "q": "F1",
+     "ok": true
+    },
+    {
+     "t": " repeat enrolments). Out of "
+    },
+    {
+     "v": 184,
+     "ref": "F1.0.enrolments_checked",
+     "q": "F1",
+     "ok": true
+    },
+    {
+     "t": " checked enrolments, "
+    },
+    {
+     "v": 114,
+     "ref": "F1.0.enrolments_passed",
+     "q": "F1",
+     "ok": true
+    },
+    {
+     "t": " passed ("
+    },
+    {
+     "v": 62,
+     "ref": "F1.0.passed_of_checked_pct",
+     "q": "F1",
+     "ok": true
+    },
+    {
+     "t": "% of checked, or "
     },
     {
      "v": 56,
@@ -1483,21 +2020,30 @@
      "ok": true
     },
     {
-     "t": "%). The reported figure reflects total enrolments across the first two batches rather than learners who completed the skill check."
-    }
-   ],
-   "suggested_wording": [
-    {
-     "t": "Across the five centres, "
+     "t": "% of all "
     },
     {
-     "v": 114,
-     "ref": "F1.0.unique_people_passed",
+     "v": 204,
+     "ref": "F1.0.unique_people",
      "q": "F1",
      "ok": true
     },
     {
-     "t": " learners passed the skill check out of "
+     "t": " unique people), while Satpur batch 2 had no check and repeaters were counted twice in raw enrolment totals."
+    }
+   ],
+   "suggested_wording": [
+    {
+     "t": "Across "
+    },
+    {
+     "v": 5,
+     "ref": "F1.0.active_centres",
+     "q": "F1",
+     "ok": true
+    },
+    {
+     "t": " centres, "
     },
     {
      "v": 204,
@@ -1509,13 +2055,49 @@
      "t": " unique people enrolled ("
     },
     {
+     "v": 220,
+     "ref": "F1.0.total_enrolments",
+     "q": "F1",
+     "ok": true
+    },
+    {
+     "t": " total enrolments); "
+    },
+    {
+     "v": 184,
+     "ref": "F1.0.enrolments_checked",
+     "q": "F1",
+     "ok": true
+    },
+    {
+     "t": " took the skill check and "
+    },
+    {
+     "v": 114,
+     "ref": "F1.0.unique_people_passed",
+     "q": "F1",
+     "ok": true
+    },
+    {
+     "t": " passed ("
+    },
+    {
      "v": 56,
      "ref": "F1.0.unique_people_passed_pct",
      "q": "F1",
      "ok": true
     },
     {
-     "t": "%)."
+     "t": "% of unique people; "
+    },
+    {
+     "v": 62,
+     "ref": "F1.0.passed_of_checked_pct",
+     "q": "F1",
+     "ok": true
+    },
+    {
+     "t": "% of those checked)."
     }
    ]
   },
@@ -1525,48 +2107,16 @@
    "verdict": "overstated",
    "finding": [
     {
-     "t": "Not all planned sessions were delivered, as "
+     "t": "Across all "
     },
     {
-     "v": 3,
-     "ref": "F2.15.cancelled_sessions",
+     "v": 15,
+     "ref": "F2.15.batches_count",
      "q": "F2",
      "ok": true
     },
     {
-     "t": " of "
-    },
-    {
-     "v": 120,
-     "ref": "F2.15.planned_sessions",
-     "q": "F2",
-     "ok": true
-    },
-    {
-     "t": " planned sessions were cancelled programme-wide, resulting in "
-    },
-    {
-     "v": 117,
-     "ref": "F2.15.delivered_sessions",
-     "q": "F2",
-     "ok": true
-    },
-    {
-     "t": " sessions held ("
-    },
-    {
-     "v": 98,
-     "ref": "F2.15.delivered_pct",
-     "q": "F2",
-     "ok": true
-    },
-    {
-     "t": "%)."
-    }
-   ],
-   "suggested_wording": [
-    {
-     "t": "Across all centres, "
+     "t": " batches, "
     },
     {
      "v": 117,
@@ -1593,7 +2143,7 @@
      "ok": true
     },
     {
-     "t": "%), while "
+     "t": "%), with "
     },
     {
      "v": 3,
@@ -1602,7 +2152,138 @@
      "ok": true
     },
     {
-     "t": " sessions were cancelled."
+     "t": " cancelled: "
+    },
+    {
+     "v": 1,
+     "ref": "F2.3.cancelled_sessions",
+     "q": "F2",
+     "ok": true
+    },
+    {
+     "t": " of "
+    },
+    {
+     "v": 8,
+     "ref": "F2.3.planned_sessions",
+     "q": "F2",
+     "ok": true
+    },
+    {
+     "t": " in Deolali batch 1 ("
+    },
+    {
+     "v": 7,
+     "ref": "F2.3.delivered_sessions",
+     "q": "F2",
+     "ok": true
+    },
+    {
+     "t": " held, "
+    },
+    {
+     "v": 88,
+     "ref": "F2.3.delivered_pct",
+     "q": "F2",
+     "ok": true
+    },
+    {
+     "t": "%) and "
+    },
+    {
+     "v": 2,
+     "ref": "F2.13.cancelled_sessions",
+     "q": "F2",
+     "ok": true
+    },
+    {
+     "t": " of "
+    },
+    {
+     "v": 8,
+     "ref": "F2.13.planned_sessions",
+     "q": "F2",
+     "ok": true
+    },
+    {
+     "t": " in Satpur batch 2 ("
+    },
+    {
+     "v": 6,
+     "ref": "F2.13.delivered_sessions",
+     "q": "F2",
+     "ok": true
+    },
+    {
+     "t": " held, "
+    },
+    {
+     "v": 75,
+     "ref": "F2.13.delivered_pct",
+     "q": "F2",
+     "ok": true
+    },
+    {
+     "t": "%)."
+    }
+   ],
+   "suggested_wording": [
+    {
+     "t": "Across "
+    },
+    {
+     "v": 15,
+     "ref": "F2.15.batches_count",
+     "q": "F2",
+     "ok": true
+    },
+    {
+     "t": " batches at five centres, "
+    },
+    {
+     "v": 117,
+     "ref": "F2.15.delivered_sessions",
+     "q": "F2",
+     "ok": true
+    },
+    {
+     "t": " of "
+    },
+    {
+     "v": 120,
+     "ref": "F2.15.planned_sessions",
+     "q": "F2",
+     "ok": true
+    },
+    {
+     "t": " planned sessions were delivered ("
+    },
+    {
+     "v": 98,
+     "ref": "F2.15.delivered_pct",
+     "q": "F2",
+     "ok": true
+    },
+    {
+     "t": "%), with "
+    },
+    {
+     "v": 1,
+     "ref": "F2.3.cancelled_sessions",
+     "q": "F2",
+     "ok": true
+    },
+    {
+     "t": " cancelled in Deolali batch 1 and "
+    },
+    {
+     "v": 2,
+     "ref": "F2.13.cancelled_sessions",
+     "q": "F2",
+     "ok": true
+    },
+    {
+     "t": " cancelled in Satpur batch 2."
     }
    ]
   },
@@ -1612,7 +2293,34 @@
    "verdict": "overstated",
    "finding": [
     {
-     "t": "Among assessed learners, "
+     "t": "Of "
+    },
+    {
+     "v": 185,
+     "ref": "F3.2.forms_assessed",
+     "q": "F3",
+     "ok": true
+    },
+    {
+     "t": " assessed forms (out of "
+    },
+    {
+     "v": 220,
+     "ref": "F3.2.total_enrolments",
+     "q": "F3",
+     "ok": true
+    },
+    {
+     "t": " enrolments), "
+    },
+    {
+     "v": 60,
+     "ref": "F3.2.independent_of_assessed_pct",
+     "q": "F3",
+     "ok": true
+    },
+    {
+     "t": "% ("
     },
     {
      "v": 111,
@@ -1630,16 +2338,52 @@
      "ok": true
     },
     {
-     "t": " completed payment tasks alone ("
+     "t": ") made a UPI payment alone ("
     },
     {
-     "v": 60,
-     "ref": "F3.2.independent_of_assessed_pct",
+     "v": 50,
+     "ref": "F3.2.independent_of_enrolments_pct",
      "q": "F3",
      "ok": true
     },
     {
-     "t": "%), and "
+     "t": "% of all "
+    },
+    {
+     "v": 220,
+     "ref": "F3.2.total_enrolments",
+     "q": "F3",
+     "ok": true
+    },
+    {
+     "t": " enrolments), while "
+    },
+    {
+     "v": 38,
+     "ref": "F3.2.with_help_count",
+     "q": "F3",
+     "ok": true
+    },
+    {
+     "t": " needed help and "
+    },
+    {
+     "v": 36,
+     "ref": "F3.2.not_done_count",
+     "q": "F3",
+     "ok": true
+    },
+    {
+     "t": " did not complete it. For spotting a scam, "
+    },
+    {
+     "v": 68,
+     "ref": "F3.1.independent_of_assessed_pct",
+     "q": "F3",
+     "ok": true
+    },
+    {
+     "t": "% ("
     },
     {
      "v": 125,
@@ -1657,21 +2401,48 @@
      "ok": true
     },
     {
-     "t": " identified scams independently ("
+     "t": ") succeeded alone ("
     },
     {
-     "v": 68,
-     "ref": "F3.1.independent_of_assessed_pct",
+     "v": 57,
+     "ref": "F3.1.independent_of_enrolments_pct",
      "q": "F3",
      "ok": true
     },
     {
-     "t": "%)."
+     "t": "% of all "
+    },
+    {
+     "v": 220,
+     "ref": "F3.1.total_enrolments",
+     "q": "F3",
+     "ok": true
+    },
+    {
+     "t": " enrolments)."
     }
    ],
    "suggested_wording": [
     {
-     "t": "Of learners assessed, "
+     "t": "Among "
+    },
+    {
+     "v": 185,
+     "ref": "F3.2.forms_assessed",
+     "q": "F3",
+     "ok": true
+    },
+    {
+     "t": " assessed skill check forms, "
+    },
+    {
+     "v": 60,
+     "ref": "F3.2.independent_of_assessed_pct",
+     "q": "F3",
+     "ok": true
+    },
+    {
+     "t": "% ("
     },
     {
      "v": 111,
@@ -1689,16 +2460,16 @@
      "ok": true
     },
     {
-     "t": " completed digital payments independently ("
+     "t": ") completed a UPI payment alone and "
     },
     {
-     "v": 60,
-     "ref": "F3.2.independent_of_assessed_pct",
+     "v": 68,
+     "ref": "F3.1.independent_of_assessed_pct",
      "q": "F3",
      "ok": true
     },
     {
-     "t": "%) and "
+     "t": "% ("
     },
     {
      "v": 125,
@@ -1716,16 +2487,7 @@
      "ok": true
     },
     {
-     "t": " spotted scams alone ("
-    },
-    {
-     "v": 68,
-     "ref": "F3.1.independent_of_assessed_pct",
-     "q": "F3",
-     "ok": true
-    },
-    {
-     "t": "%)."
+     "t": ") spotted a scam alone."
     }
    ]
   },
@@ -1744,7 +2506,7 @@
      "ok": true
     },
     {
-     "t": " in the first batch to "
+     "t": " in batch 1 to "
     },
     {
      "v": 21,
@@ -1753,7 +2515,16 @@
      "ok": true
     },
     {
-     "t": " in the second batch and "
+     "t": " in batch 2 (including "
+    },
+    {
+     "v": 2,
+     "ref": "F4.1.repeat_enrolments",
+     "q": "F4",
+     "ok": true
+    },
+    {
+     "t": " repeaters) and "
     },
     {
      "v": 24,
@@ -1762,7 +2533,16 @@
      "ok": true
     },
     {
-     "t": " in the third batch, while average attendance increased from "
+     "t": " in batch 3 (including "
+    },
+    {
+     "v": 3,
+     "ref": "F4.2.repeat_enrolments",
+     "q": "F4",
+     "ok": true
+    },
+    {
+     "t": " repeaters). Average attendance per session rose from "
     },
     {
      "v": 13,
@@ -1771,7 +2551,16 @@
      "ok": true
     },
     {
-     "t": " to "
+     "t": " in batch 1 to "
+    },
+    {
+     "v": 16.6,
+     "ref": "F4.1.avg_present",
+     "q": "F4",
+     "ok": true
+    },
+    {
+     "t": " in batch 2 and "
     },
     {
      "v": 19.8,
@@ -1780,7 +2569,7 @@
      "ok": true
     },
     {
-     "t": " learners per session."
+     "t": " in batch 3."
     }
    ],
    "suggested_wording": [
@@ -1794,7 +2583,16 @@
      "ok": true
     },
     {
-     "t": " in the first batch to "
+     "t": " in batch 1 to "
+    },
+    {
+     "v": 21,
+     "ref": "F4.1.enrolments",
+     "q": "F4",
+     "ok": true
+    },
+    {
+     "t": " in batch 2 and "
     },
     {
      "v": 24,
@@ -1803,7 +2601,7 @@
      "ok": true
     },
     {
-     "t": " in the third batch, with average attendance rising from "
+     "t": " in batch 3, with average session attendance rising from "
     },
     {
      "v": 13,
@@ -1821,7 +2619,7 @@
      "ok": true
     },
     {
-     "t": " learners per session."
+     "t": "."
     }
    ]
   },
@@ -1831,7 +2629,34 @@
    "verdict": "cannot_check",
    "finding": [
     {
-     "t": "Individual quotes cannot be verified through quantitative records, though "
+     "t": "Individual learner quotes cannot be checked in the programme data. At Cidco, "
+    },
+    {
+     "v": 27,
+     "ref": "F5.3.cidco_female_enrolments",
+     "q": "F5",
+     "ok": true
+    },
+    {
+     "t": " of "
+    },
+    {
+     "v": 42,
+     "ref": "F5.3.cidco_enrolments",
+     "q": "F5",
+     "ok": true
+    },
+    {
+     "t": " enrolments were women, and "
+    },
+    {
+     "v": 87,
+     "ref": "F5.3.independent_pct",
+     "q": "F5",
+     "ok": true
+    },
+    {
+     "t": "% ("
     },
     {
      "v": 34,
@@ -1849,21 +2674,21 @@
      "ok": true
     },
     {
-     "t": " assessed learners at Cidco completed video calls independently ("
-    },
-    {
-     "v": 87,
-     "ref": "F5.3.independent_pct",
-     "q": "F5",
-     "ok": true
-    },
-    {
-     "t": "%)."
+     "t": ") of assessed learners completed a video call alone."
     }
    ],
    "suggested_wording": [
     {
-     "t": "At Cidco, "
+     "t": "Note that this is one learner's personal story; data shows "
+    },
+    {
+     "v": 87,
+     "ref": "F5.3.independent_pct",
+     "q": "F5",
+     "ok": true
+    },
+    {
+     "t": "% ("
     },
     {
      "v": 34,
@@ -1881,23 +2706,14 @@
      "ok": true
     },
     {
-     "t": " assessed learners ("
-    },
-    {
-     "v": 87,
-     "ref": "F5.3.independent_pct",
-     "q": "F5",
-     "ok": true
-    },
-    {
-     "t": "%) completed video calls without assistance during the skill check."
+     "t": ") of checked learners at Cidco completed a video call alone."
     }
    ]
   }
  ],
  "numbers": {
-  "verified": 103,
-  "total": 103
+  "verified": 147,
+  "total": 147
  },
  "writer_problems": [],
  "queries": {
@@ -3049,7 +3865,7 @@
      "duplicate_linked_forms": 0,
      "forms_passed": 9,
      "form_pass_pct": 69,
-     "match_methods": "unmatched, name match"
+     "match_methods": "name match, unmatched"
     },
     {
      "centre": "Satpur",
@@ -3123,256 +3939,153 @@
   },
   "Q9": {
    "id": "Q9",
-   "title": "When we separate repeat learners from first-time learners and check the share of learners aged 55+, does the Batch 3 pass-rate drop at Cidco, Panchavati, and Satpur hold among new learners too?",
-   "why": "In C1 and C2, pass rates fell from Batch 1 to Batch 3 at Cidco (80% to 63%), Panchavati (67% to 55%), and Satpur (75% to 48%) even though attendance rose. Splitting by repeat status and checking age 55+ tests whether repeaters from Satpur/Deolali/Panchavati B2 or an older cohort explain the drop, or whether new learners also struggled.",
-   "sql": "SELECT centre, batch, is_repeat, COUNT(*) AS enrolled, COUNT(*) FILTER (WHERE age >= 55) AS age_55_plus, ROUND(100.0 * COUNT(*) FILTER (WHERE age >= 55) / NULLIF(COUNT(*), 0)) AS age_55_plus_pct, COUNT(*) FILTER (WHERE check_status <> 'not_checked') AS checked, COUNT(*) FILTER (WHERE check_status = 'passed') AS passed, ROUND(100.0 * COUNT(*) FILTER (WHERE check_status = 'passed') / NULLIF(COUNT(*) FILTER (WHERE check_status <> 'not_checked'), 0)) AS pass_pct FROM learners GROUP BY centre, batch, is_repeat ORDER BY centre, batch, is_repeat",
+   "title": "In the 3 per-learner centres, did pass rates drop in Batch 3 (especially in large Panchavati Batch 3) even among learners who attended 7-8 sessions, or was the drop driven by lower-attendance learners?",
+   "why": "Q4 showed Large (18+) batches had a 55% pass rate and Event 128 noted Sunanda could not give time to everyone in Panchavati Batch 3 (24 learners). Checking pass rates separately for 7-8 session attendees vs <7 session attendees tests whether class crowding or teaching quality lowered outcomes even for regular attendees.",
+   "sql": "SELECT centre, batch, COUNT(*) AS enrolled, COUNT(*) FILTER (WHERE sessions_attended >= 7) AS high_att_enrolled, COUNT(*) FILTER (WHERE sessions_attended >= 7 AND check_status <> 'not_checked') AS high_att_checked, COUNT(*) FILTER (WHERE sessions_attended >= 7 AND check_status = 'passed') AS high_att_passed, ROUND(100.0 * COUNT(*) FILTER (WHERE sessions_attended >= 7 AND check_status = 'passed') / NULLIF(COUNT(*) FILTER (WHERE sessions_attended >= 7 AND check_status <> 'not_checked'), 0)) AS high_att_pass_pct, COUNT(*) FILTER (WHERE sessions_attended < 7) AS low_att_enrolled, COUNT(*) FILTER (WHERE sessions_attended < 7 AND check_status <> 'not_checked') AS low_att_checked, COUNT(*) FILTER (WHERE sessions_attended < 7 AND check_status = 'passed') AS low_att_passed, ROUND(100.0 * COUNT(*) FILTER (WHERE sessions_attended < 7 AND check_status = 'passed') / NULLIF(COUNT(*) FILTER (WHERE sessions_attended < 7 AND check_status <> 'not_checked'), 0)) AS low_att_pass_pct FROM learners WHERE attendance_tracking = 'per_learner' GROUP BY centre, batch ORDER BY centre, batch",
    "by": "Gemini (round 2)",
    "columns": [
     "centre",
     "batch",
-    "is_repeat",
     "enrolled",
-    "age_55_plus",
-    "age_55_plus_pct",
-    "checked",
-    "passed",
-    "pass_pct"
+    "high_att_enrolled",
+    "high_att_checked",
+    "high_att_passed",
+    "high_att_pass_pct",
+    "low_att_enrolled",
+    "low_att_checked",
+    "low_att_passed",
+    "low_att_pass_pct"
    ],
    "rows": [
     {
      "centre": "Cidco",
      "batch": 1,
-     "is_repeat": false,
      "enrolled": 12,
-     "age_55_plus": 5,
-     "age_55_plus_pct": 42,
-     "checked": 10,
-     "passed": 8,
-     "pass_pct": 80
+     "high_att_enrolled": 6,
+     "high_att_checked": 6,
+     "high_att_passed": 6,
+     "high_att_pass_pct": 100,
+     "low_att_enrolled": 6,
+     "low_att_checked": 4,
+     "low_att_passed": 2,
+     "low_att_pass_pct": 50
     },
     {
      "centre": "Cidco",
      "batch": 2,
-     "is_repeat": false,
      "enrolled": 14,
-     "age_55_plus": 3,
-     "age_55_plus_pct": 21,
-     "checked": 13,
-     "passed": 10,
-     "pass_pct": 77
+     "high_att_enrolled": 10,
+     "high_att_checked": 10,
+     "high_att_passed": 9,
+     "high_att_pass_pct": 90,
+     "low_att_enrolled": 4,
+     "low_att_checked": 3,
+     "low_att_passed": 1,
+     "low_att_pass_pct": 33
     },
     {
      "centre": "Cidco",
      "batch": 3,
-     "is_repeat": false,
      "enrolled": 16,
-     "age_55_plus": 7,
-     "age_55_plus_pct": 44,
-     "checked": 16,
-     "passed": 10,
-     "pass_pct": 63
-    },
-    {
-     "centre": "Deolali",
-     "batch": 1,
-     "is_repeat": false,
-     "enrolled": 12,
-     "age_55_plus": 2,
-     "age_55_plus_pct": 17,
-     "checked": 9,
-     "passed": 5,
-     "pass_pct": 56
-    },
-    {
-     "centre": "Deolali",
-     "batch": 2,
-     "is_repeat": false,
-     "enrolled": 12,
-     "age_55_plus": 3,
-     "age_55_plus_pct": 25,
-     "checked": 11,
-     "passed": 5,
-     "pass_pct": 45
-    },
-    {
-     "centre": "Deolali",
-     "batch": 2,
-     "is_repeat": true,
-     "enrolled": 2,
-     "age_55_plus": 0,
-     "age_55_plus_pct": 0,
-     "checked": 2,
-     "passed": 0,
-     "pass_pct": 0
-    },
-    {
-     "centre": "Deolali",
-     "batch": 3,
-     "is_repeat": false,
-     "enrolled": 15,
-     "age_55_plus": 3,
-     "age_55_plus_pct": 20,
-     "checked": 15,
-     "passed": 7,
-     "pass_pct": 47
-    },
-    {
-     "centre": "Deolali",
-     "batch": 3,
-     "is_repeat": true,
-     "enrolled": 1,
-     "age_55_plus": 0,
-     "age_55_plus_pct": 0,
-     "checked": 1,
-     "passed": 1,
-     "pass_pct": 100
+     "high_att_enrolled": 12,
+     "high_att_checked": 12,
+     "high_att_passed": 8,
+     "high_att_pass_pct": 67,
+     "low_att_enrolled": 4,
+     "low_att_checked": 4,
+     "low_att_passed": 2,
+     "low_att_pass_pct": 50
     },
     {
      "centre": "Ozar",
      "batch": 1,
-     "is_repeat": false,
      "enrolled": 6,
-     "age_55_plus": 1,
-     "age_55_plus_pct": 17,
-     "checked": 6,
-     "passed": 4,
-     "pass_pct": 67
+     "high_att_enrolled": 0,
+     "high_att_checked": 0,
+     "high_att_passed": 0,
+     "high_att_pass_pct": null,
+     "low_att_enrolled": 6,
+     "low_att_checked": 6,
+     "low_att_passed": 4,
+     "low_att_pass_pct": 67
     },
     {
      "centre": "Ozar",
      "batch": 2,
-     "is_repeat": false,
      "enrolled": 7,
-     "age_55_plus": 2,
-     "age_55_plus_pct": 29,
-     "checked": 7,
-     "passed": 5,
-     "pass_pct": 71
+     "high_att_enrolled": 1,
+     "high_att_checked": 1,
+     "high_att_passed": 1,
+     "high_att_pass_pct": 100,
+     "low_att_enrolled": 6,
+     "low_att_checked": 6,
+     "low_att_passed": 4,
+     "low_att_pass_pct": 67
     },
     {
      "centre": "Ozar",
      "batch": 3,
-     "is_repeat": false,
      "enrolled": 7,
-     "age_55_plus": 3,
-     "age_55_plus_pct": 43,
-     "checked": 7,
-     "passed": 7,
-     "pass_pct": 100
+     "high_att_enrolled": 0,
+     "high_att_checked": 0,
+     "high_att_passed": 0,
+     "high_att_pass_pct": null,
+     "low_att_enrolled": 7,
+     "low_att_checked": 7,
+     "low_att_passed": 7,
+     "low_att_pass_pct": 100
     },
     {
      "centre": "Panchavati",
      "batch": 1,
-     "is_repeat": false,
      "enrolled": 17,
-     "age_55_plus": 5,
-     "age_55_plus_pct": 29,
-     "checked": 15,
-     "passed": 10,
-     "pass_pct": 67
+     "high_att_enrolled": 11,
+     "high_att_checked": 11,
+     "high_att_passed": 9,
+     "high_att_pass_pct": 82,
+     "low_att_enrolled": 6,
+     "low_att_checked": 4,
+     "low_att_passed": 1,
+     "low_att_pass_pct": 25
     },
     {
      "centre": "Panchavati",
      "batch": 2,
-     "is_repeat": false,
-     "enrolled": 19,
-     "age_55_plus": 6,
-     "age_55_plus_pct": 32,
-     "checked": 15,
-     "passed": 10,
-     "pass_pct": 67
-    },
-    {
-     "centre": "Panchavati",
-     "batch": 2,
-     "is_repeat": true,
-     "enrolled": 2,
-     "age_55_plus": 0,
-     "age_55_plus_pct": 0,
-     "checked": 2,
-     "passed": 1,
-     "pass_pct": 50
-    },
-    {
-     "centre": "Panchavati",
-     "batch": 3,
-     "is_repeat": false,
      "enrolled": 21,
-     "age_55_plus": 7,
-     "age_55_plus_pct": 33,
-     "checked": 19,
-     "passed": 9,
-     "pass_pct": 47
+     "high_att_enrolled": 13,
+     "high_att_checked": 13,
+     "high_att_passed": 11,
+     "high_att_pass_pct": 85,
+     "low_att_enrolled": 8,
+     "low_att_checked": 4,
+     "low_att_passed": 0,
+     "low_att_pass_pct": 0
     },
     {
      "centre": "Panchavati",
      "batch": 3,
-     "is_repeat": true,
-     "enrolled": 3,
-     "age_55_plus": 2,
-     "age_55_plus_pct": 67,
-     "checked": 3,
-     "passed": 3,
-     "pass_pct": 100
-    },
-    {
-     "centre": "Satpur",
-     "batch": 1,
-     "is_repeat": false,
-     "enrolled": 15,
-     "age_55_plus": 2,
-     "age_55_plus_pct": 13,
-     "checked": 12,
-     "passed": 9,
-     "pass_pct": 75
-    },
-    {
-     "centre": "Satpur",
-     "batch": 2,
-     "is_repeat": false,
-     "enrolled": 18,
-     "age_55_plus": 1,
-     "age_55_plus_pct": 6,
-     "checked": 0,
-     "passed": 0,
-     "pass_pct": null
-    },
-    {
-     "centre": "Satpur",
-     "batch": 3,
-     "is_repeat": false,
-     "enrolled": 13,
-     "age_55_plus": 3,
-     "age_55_plus_pct": 23,
-     "checked": 13,
-     "passed": 7,
-     "pass_pct": 54
-    },
-    {
-     "centre": "Satpur",
-     "batch": 3,
-     "is_repeat": true,
-     "enrolled": 8,
-     "age_55_plus": 0,
-     "age_55_plus_pct": 0,
-     "checked": 8,
-     "passed": 3,
-     "pass_pct": 38
+     "enrolled": 24,
+     "high_att_enrolled": 14,
+     "high_att_checked": 14,
+     "high_att_passed": 10,
+     "high_att_pass_pct": 71,
+     "low_att_enrolled": 10,
+     "low_att_checked": 8,
+     "low_att_passed": 2,
+     "low_att_pass_pct": 25
     }
    ]
   },
   "Q10": {
    "id": "Q10",
-   "title": "In the 3 per-learner centres, do consecutive absences (2+ missed sessions in a row) hurt skill-check completion and pass rates more than scattered absences within the same attendance band?",
-   "why": "Q1 showed that learners attending 5–6 sessions pass at 54% vs 81% for 7–8 sessions. Checking consecutive absences tests whether missing a continuous block of classes—rather than just total sessions missed—drives lower pass rates.",
-   "sql": "SELECT CASE WHEN sessions_attended <= 4 THEN '0-4 sessions' WHEN sessions_attended <= 6 THEN '5-6 sessions' ELSE '7-8 sessions' END AS attendance_band, CASE WHEN max_consecutive_absences <= 1 THEN '0-1 consecutive missed' ELSE '2+ consecutive missed' END AS consecutive_absence_band, COUNT(*) AS enrolled, COUNT(*) FILTER (WHERE check_status = 'not_checked') AS not_checked, ROUND(100.0 * COUNT(*) FILTER (WHERE check_status = 'not_checked') / NULLIF(COUNT(*), 0)) AS not_checked_pct, COUNT(*) FILTER (WHERE check_status <> 'not_checked') AS checked, COUNT(*) FILTER (WHERE check_status = 'passed') AS passed, ROUND(100.0 * COUNT(*) FILTER (WHERE check_status = 'passed') / NULLIF(COUNT(*) FILTER (WHERE check_status <> 'not_checked'), 0)) AS pass_pct FROM learners WHERE attendance_tracking = 'per_learner' GROUP BY 1, 2 ORDER BY 1, 2",
+   "title": "Controlling for total sessions attended (such as 5-6 sessions), does missing 2 or more consecutive sessions predict lower check completion or lower pass rates?",
+   "why": "Q1 showed learners with 5-6 sessions passed at 54% vs 81% for 7-8 sessions. Testing max_consecutive_absences checks whether consecutive gaps hurt learning more than scattered single absences.",
+   "sql": "SELECT CASE WHEN sessions_attended >= 7 THEN '7-8 sessions' WHEN sessions_attended BETWEEN 5 AND 6 THEN '5-6 sessions' ELSE '0-4 sessions' END AS attendance_band, CASE WHEN max_consecutive_absences >= 2 THEN '2+ missed in a row' ELSE '0-1 missed in a row' END AS consecutive_absence_band, COUNT(*) AS enrolled, COUNT(*) FILTER (WHERE check_status <> 'not_checked') AS checked, COUNT(*) FILTER (WHERE check_status = 'passed') AS passed, ROUND(100.0 * COUNT(*) FILTER (WHERE check_status = 'passed') / NULLIF(COUNT(*) FILTER (WHERE check_status <> 'not_checked'), 0)) AS pass_pct FROM learners WHERE attendance_tracking = 'per_learner' GROUP BY 1, 2 ORDER BY 1, 2",
    "by": "Gemini (round 2)",
    "columns": [
     "attendance_band",
     "consecutive_absence_band",
     "enrolled",
-    "not_checked",
-    "not_checked_pct",
     "checked",
     "passed",
     "pass_pct"
@@ -3380,50 +4093,40 @@
    "rows": [
     {
      "attendance_band": "0-4 sessions",
-     "consecutive_absence_band": "0-1 consecutive missed",
+     "consecutive_absence_band": "0-1 missed in a row",
      "enrolled": 1,
-     "not_checked": 0,
-     "not_checked_pct": 0,
      "checked": 1,
      "passed": 1,
      "pass_pct": 100
     },
     {
      "attendance_band": "0-4 sessions",
-     "consecutive_absence_band": "2+ consecutive missed",
+     "consecutive_absence_band": "2+ missed in a row",
      "enrolled": 15,
-     "not_checked": 11,
-     "not_checked_pct": 73,
      "checked": 4,
      "passed": 0,
      "pass_pct": 0
     },
     {
      "attendance_band": "5-6 sessions",
-     "consecutive_absence_band": "0-1 consecutive missed",
+     "consecutive_absence_band": "0-1 missed in a row",
      "enrolled": 23,
-     "not_checked": 0,
-     "not_checked_pct": 0,
      "checked": 23,
      "passed": 17,
      "pass_pct": 74
     },
     {
      "attendance_band": "5-6 sessions",
-     "consecutive_absence_band": "2+ consecutive missed",
+     "consecutive_absence_band": "2+ missed in a row",
      "enrolled": 18,
-     "not_checked": 0,
-     "not_checked_pct": 0,
      "checked": 18,
      "passed": 5,
      "pass_pct": 28
     },
     {
      "attendance_band": "7-8 sessions",
-     "consecutive_absence_band": "0-1 consecutive missed",
+     "consecutive_absence_band": "0-1 missed in a row",
      "enrolled": 67,
-     "not_checked": 0,
-     "not_checked_pct": 0,
      "checked": 67,
      "passed": 54,
      "pass_pct": 81
@@ -3432,357 +4135,187 @@
   },
   "Q11": {
    "id": "Q11",
-   "title": "Across centres and tasks, when learners fail to complete a task independently, are they completing it with help or not doing it at all?",
-   "why": "C4 and Q3 only looked at independent completion, leaving open whether low scores (such as UPI in Satpur or Govt service status and Spot a scam in Deolali) reflect learners needing reassurance/guidance ('with_help') versus being unable to attempt the task ('not_done').",
-   "sql": "SELECT centre, task, COUNT(*) AS attempts, COUNT(*) FILTER (WHERE outcome = 'independent') AS independent, ROUND(100.0 * COUNT(*) FILTER (WHERE outcome = 'independent') / NULLIF(COUNT(*), 0)) AS independent_pct, COUNT(*) FILTER (WHERE outcome = 'with_help') AS with_help, ROUND(100.0 * COUNT(*) FILTER (WHERE outcome = 'with_help') / NULLIF(COUNT(*), 0)) AS with_help_pct, COUNT(*) FILTER (WHERE outcome = 'not_done') AS not_done, ROUND(100.0 * COUNT(*) FILTER (WHERE outcome = 'not_done') / NULLIF(COUNT(*), 0)) AS not_done_pct FROM skill_results GROUP BY centre, task ORDER BY centre, independent_pct ASC, task",
+   "title": "In the batches with repeat learners (including Satpur Batch 3 under a new facilitator), did repeat learners pass or master UPI at different rates than first-time learners in the same classroom?",
+   "why": "Satpur Batch 3 had a 48% pass rate, only 29% independent UPI completion, a new nervous facilitator (Pooja), and 8 repeaters from cancelled Batch 2 who passed at 38% (Q2). Comparing repeat vs first-time learners inside each of those classrooms tests whether repeaters struggled specifically or whether the whole class struggled.",
+   "sql": "SELECT l.centre, l.batch, l.is_repeat, COUNT(DISTINCT l.learner_id) AS enrolled, COUNT(DISTINCT l.learner_id) FILTER (WHERE l.check_status <> 'not_checked') AS checked, COUNT(DISTINCT l.learner_id) FILTER (WHERE l.check_status = 'passed') AS passed, ROUND(100.0 * COUNT(DISTINCT l.learner_id) FILTER (WHERE l.check_status = 'passed') / NULLIF(COUNT(DISTINCT l.learner_id) FILTER (WHERE l.check_status <> 'not_checked'), 0)) AS pass_pct, COUNT(sr.learner_id) FILTER (WHERE sr.task = 'UPI payment') AS upi_attempts, COUNT(sr.learner_id) FILTER (WHERE sr.task = 'UPI payment' AND sr.outcome = 'independent') AS upi_alone, ROUND(100.0 * COUNT(sr.learner_id) FILTER (WHERE sr.task = 'UPI payment' AND sr.outcome = 'independent') / NULLIF(COUNT(sr.learner_id) FILTER (WHERE sr.task = 'UPI payment'), 0)) AS upi_alone_pct FROM learners l LEFT JOIN skill_results sr ON l.learner_id = sr.learner_id WHERE (l.centre = 'Deolali' AND l.batch IN (2, 3)) OR (l.centre = 'Panchavati' AND l.batch IN (2, 3)) OR (l.centre = 'Satpur' AND l.batch = 3) GROUP BY l.centre, l.batch, l.is_repeat ORDER BY l.centre, l.batch, l.is_repeat",
    "by": "Gemini (round 2)",
    "columns": [
     "centre",
-    "task",
-    "attempts",
-    "independent",
-    "independent_pct",
-    "with_help",
-    "with_help_pct",
-    "not_done",
-    "not_done_pct"
+    "batch",
+    "is_repeat",
+    "enrolled",
+    "checked",
+    "passed",
+    "pass_pct",
+    "upi_attempts",
+    "upi_alone",
+    "upi_alone_pct"
    ],
    "rows": [
     {
-     "centre": "Cidco",
-     "task": "Govt service status",
-     "attempts": 39,
-     "independent": 27,
-     "independent_pct": 69,
-     "with_help": 8,
-     "with_help_pct": 21,
-     "not_done": 4,
-     "not_done_pct": 10
-    },
-    {
-     "centre": "Cidco",
-     "task": "UPI payment",
-     "attempts": 39,
-     "independent": 28,
-     "independent_pct": 72,
-     "with_help": 7,
-     "with_help_pct": 18,
-     "not_done": 4,
-     "not_done_pct": 10
-    },
-    {
-     "centre": "Cidco",
-     "task": "Spot a scam",
-     "attempts": 39,
-     "independent": 31,
-     "independent_pct": 79,
-     "with_help": 3,
-     "with_help_pct": 8,
-     "not_done": 5,
-     "not_done_pct": 13
-    },
-    {
-     "centre": "Cidco",
-     "task": "WhatsApp voice note and photo",
-     "attempts": 39,
-     "independent": 32,
-     "independent_pct": 82,
-     "with_help": 5,
-     "with_help_pct": 13,
-     "not_done": 2,
-     "not_done_pct": 5
-    },
-    {
-     "centre": "Cidco",
-     "task": "Video call",
-     "attempts": 39,
-     "independent": 34,
-     "independent_pct": 87,
-     "with_help": 2,
-     "with_help_pct": 5,
-     "not_done": 3,
-     "not_done_pct": 8
+     "centre": "Deolali",
+     "batch": 2,
+     "is_repeat": false,
+     "enrolled": 12,
+     "checked": 11,
+     "passed": 5,
+     "pass_pct": 45,
+     "upi_attempts": 11,
+     "upi_alone": 6,
+     "upi_alone_pct": 55
     },
     {
      "centre": "Deolali",
-     "task": "Spot a scam",
-     "attempts": 38,
-     "independent": 20,
-     "independent_pct": 53,
-     "with_help": 9,
-     "with_help_pct": 24,
-     "not_done": 9,
-     "not_done_pct": 24
+     "batch": 2,
+     "is_repeat": true,
+     "enrolled": 2,
+     "checked": 2,
+     "passed": 0,
+     "pass_pct": 0,
+     "upi_attempts": 2,
+     "upi_alone": 1,
+     "upi_alone_pct": 50
     },
     {
      "centre": "Deolali",
-     "task": "Govt service status",
-     "attempts": 38,
-     "independent": 21,
-     "independent_pct": 55,
-     "with_help": 7,
-     "with_help_pct": 18,
-     "not_done": 10,
-     "not_done_pct": 26
+     "batch": 3,
+     "is_repeat": false,
+     "enrolled": 15,
+     "checked": 15,
+     "passed": 7,
+     "pass_pct": 47,
+     "upi_attempts": 15,
+     "upi_alone": 8,
+     "upi_alone_pct": 53
     },
     {
      "centre": "Deolali",
-     "task": "UPI payment",
-     "attempts": 38,
-     "independent": 23,
-     "independent_pct": 61,
-     "with_help": 9,
-     "with_help_pct": 24,
-     "not_done": 6,
-     "not_done_pct": 16
-    },
-    {
-     "centre": "Deolali",
-     "task": "WhatsApp voice note and photo",
-     "attempts": 38,
-     "independent": 23,
-     "independent_pct": 61,
-     "with_help": 7,
-     "with_help_pct": 18,
-     "not_done": 8,
-     "not_done_pct": 21
-    },
-    {
-     "centre": "Deolali",
-     "task": "Video call",
-     "attempts": 38,
-     "independent": 30,
-     "independent_pct": 79,
-     "with_help": 3,
-     "with_help_pct": 8,
-     "not_done": 5,
-     "not_done_pct": 13
-    },
-    {
-     "centre": "Ozar",
-     "task": "UPI payment",
-     "attempts": 20,
-     "independent": 15,
-     "independent_pct": 75,
-     "with_help": 5,
-     "with_help_pct": 25,
-     "not_done": 0,
-     "not_done_pct": 0
-    },
-    {
-     "centre": "Ozar",
-     "task": "Govt service status",
-     "attempts": 20,
-     "independent": 16,
-     "independent_pct": 80,
-     "with_help": 3,
-     "with_help_pct": 15,
-     "not_done": 1,
-     "not_done_pct": 5
-    },
-    {
-     "centre": "Ozar",
-     "task": "Spot a scam",
-     "attempts": 20,
-     "independent": 16,
-     "independent_pct": 80,
-     "with_help": 2,
-     "with_help_pct": 10,
-     "not_done": 2,
-     "not_done_pct": 10
-    },
-    {
-     "centre": "Ozar",
-     "task": "Video call",
-     "attempts": 20,
-     "independent": 17,
-     "independent_pct": 85,
-     "with_help": 1,
-     "with_help_pct": 5,
-     "not_done": 2,
-     "not_done_pct": 10
-    },
-    {
-     "centre": "Ozar",
-     "task": "WhatsApp voice note and photo",
-     "attempts": 20,
-     "independent": 18,
-     "independent_pct": 90,
-     "with_help": 1,
-     "with_help_pct": 5,
-     "not_done": 1,
-     "not_done_pct": 5
+     "batch": 3,
+     "is_repeat": true,
+     "enrolled": 1,
+     "checked": 1,
+     "passed": 1,
+     "pass_pct": 100,
+     "upi_attempts": 1,
+     "upi_alone": 1,
+     "upi_alone_pct": 100
     },
     {
      "centre": "Panchavati",
-     "task": "UPI payment",
-     "attempts": 54,
-     "independent": 33,
-     "independent_pct": 61,
-     "with_help": 9,
-     "with_help_pct": 17,
-     "not_done": 12,
-     "not_done_pct": 22
+     "batch": 2,
+     "is_repeat": false,
+     "enrolled": 19,
+     "checked": 15,
+     "passed": 10,
+     "pass_pct": 67,
+     "upi_attempts": 15,
+     "upi_alone": 7,
+     "upi_alone_pct": 47
     },
     {
      "centre": "Panchavati",
-     "task": "Govt service status",
-     "attempts": 54,
-     "independent": 34,
-     "independent_pct": 63,
-     "with_help": 13,
-     "with_help_pct": 24,
-     "not_done": 7,
-     "not_done_pct": 13
+     "batch": 2,
+     "is_repeat": true,
+     "enrolled": 2,
+     "checked": 2,
+     "passed": 1,
+     "pass_pct": 50,
+     "upi_attempts": 2,
+     "upi_alone": 2,
+     "upi_alone_pct": 100
     },
     {
      "centre": "Panchavati",
-     "task": "Spot a scam",
-     "attempts": 54,
-     "independent": 36,
-     "independent_pct": 67,
-     "with_help": 8,
-     "with_help_pct": 15,
-     "not_done": 10,
-     "not_done_pct": 19
+     "batch": 3,
+     "is_repeat": false,
+     "enrolled": 21,
+     "checked": 19,
+     "passed": 9,
+     "pass_pct": 47,
+     "upi_attempts": 19,
+     "upi_alone": 11,
+     "upi_alone_pct": 58
     },
     {
      "centre": "Panchavati",
-     "task": "WhatsApp voice note and photo",
-     "attempts": 54,
-     "independent": 39,
-     "independent_pct": 72,
-     "with_help": 5,
-     "with_help_pct": 9,
-     "not_done": 10,
-     "not_done_pct": 19
-    },
-    {
-     "centre": "Panchavati",
-     "task": "Video call",
-     "attempts": 54,
-     "independent": 43,
-     "independent_pct": 80,
-     "with_help": 3,
-     "with_help_pct": 6,
-     "not_done": 8,
-     "not_done_pct": 15
+     "batch": 3,
+     "is_repeat": true,
+     "enrolled": 3,
+     "checked": 3,
+     "passed": 3,
+     "pass_pct": 100,
+     "upi_attempts": 3,
+     "upi_alone": 2,
+     "upi_alone_pct": 67
     },
     {
      "centre": "Satpur",
-     "task": "UPI payment",
-     "attempts": 34,
-     "independent": 12,
-     "independent_pct": 35,
-     "with_help": 8,
-     "with_help_pct": 24,
-     "not_done": 14,
-     "not_done_pct": 41
+     "batch": 3,
+     "is_repeat": false,
+     "enrolled": 13,
+     "checked": 13,
+     "passed": 7,
+     "pass_pct": 54,
+     "upi_attempts": 13,
+     "upi_alone": 4,
+     "upi_alone_pct": 31
     },
     {
      "centre": "Satpur",
-     "task": "Spot a scam",
-     "attempts": 34,
-     "independent": 22,
-     "independent_pct": 65,
-     "with_help": 7,
-     "with_help_pct": 21,
-     "not_done": 5,
-     "not_done_pct": 15
-    },
-    {
-     "centre": "Satpur",
-     "task": "Govt service status",
-     "attempts": 34,
-     "independent": 23,
-     "independent_pct": 68,
-     "with_help": 5,
-     "with_help_pct": 15,
-     "not_done": 6,
-     "not_done_pct": 18
-    },
-    {
-     "centre": "Satpur",
-     "task": "Video call",
-     "attempts": 34,
-     "independent": 26,
-     "independent_pct": 76,
-     "with_help": 4,
-     "with_help_pct": 12,
-     "not_done": 4,
-     "not_done_pct": 12
-    },
-    {
-     "centre": "Satpur",
-     "task": "WhatsApp voice note and photo",
-     "attempts": 34,
-     "independent": 27,
-     "independent_pct": 79,
-     "with_help": 3,
-     "with_help_pct": 9,
-     "not_done": 4,
-     "not_done_pct": 12
+     "batch": 3,
+     "is_repeat": true,
+     "enrolled": 8,
+     "checked": 8,
+     "passed": 3,
+     "pass_pct": 38,
+     "upi_attempts": 8,
+     "upi_alone": 2,
+     "upi_alone_pct": 25
     }
    ]
   },
   "Q12": {
    "id": "Q12",
-   "title": "Who is on the unlinked skill check form in Satpur Batch 1, and does the name match any of the 3 not-checked learners in that same batch?",
-   "why": "Q7 revealed 1 unlinked skill check form in Satpur Batch 1 (explaining why 185 forms exist for 184 checked learners). Checking its name against Satpur Batch 1's unchecked learners verifies whether a spelling mismatch caused a passed or checked learner to be misclassified as not_checked.",
-   "sql": "WITH unlinked AS (SELECT centre, batch, name_on_form, independent_tasks, with_help_tasks, not_done_tasks, passed FROM skill_checks WHERE learner_id IS NULL) SELECT u.centre, u.batch, u.name_on_form AS unlinked_form_name, u.independent_tasks, u.with_help_tasks, u.not_done_tasks, u.passed AS form_passed, l.learner_id AS unchecked_learner_id, l.name AS unchecked_learner_name, l.age AS unchecked_learner_age, l.enrol_date FROM unlinked u LEFT JOIN learners l ON l.centre = u.centre AND l.batch = u.batch AND l.check_status = 'not_checked' ORDER BY u.centre, u.batch, l.name",
+   "title": "For the August-September funder report (Batches 1-2) and the full August-October period, how many distinct people enrolled, took the skill check, and passed compared to total enrolments?",
+   "why": "Events 131-133 show Meera planning to report '136 people digitally empowered' for August-September based on total enrolments. Computing distinct people enrolled, checked, and passed verifies the exact figures she should report instead.",
+   "sql": "SELECT CASE WHEN batch IN (1, 2) THEN 'Aug-Sep (Batches 1-2)' ELSE 'Oct (Batch 3)' END AS report_period, COUNT(*) AS enrolments, COUNT(DISTINCT person_id) AS distinct_people, COUNT(DISTINCT person_id) FILTER (WHERE check_status <> 'not_checked') AS people_checked, COUNT(DISTINCT person_id) FILTER (WHERE check_status = 'passed') AS people_passed, ROUND(100.0 * COUNT(DISTINCT person_id) FILTER (WHERE check_status = 'passed') / NULLIF(COUNT(DISTINCT person_id) FILTER (WHERE check_status <> 'not_checked'), 0)) AS checked_pass_pct, ROUND(100.0 * COUNT(DISTINCT person_id) FILTER (WHERE check_status = 'passed') / NULLIF(COUNT(DISTINCT person_id), 0)) AS enrolled_pass_pct FROM learners GROUP BY 1 UNION ALL SELECT 'All (Batches 1-3)' AS report_period, COUNT(*) AS enrolments, COUNT(DISTINCT person_id) AS distinct_people, COUNT(DISTINCT person_id) FILTER (WHERE check_status <> 'not_checked') AS people_checked, COUNT(DISTINCT person_id) FILTER (WHERE check_status = 'passed') AS people_passed, ROUND(100.0 * COUNT(DISTINCT person_id) FILTER (WHERE check_status = 'passed') / NULLIF(COUNT(DISTINCT person_id) FILTER (WHERE check_status <> 'not_checked'), 0)) AS checked_pass_pct, ROUND(100.0 * COUNT(DISTINCT person_id) FILTER (WHERE check_status = 'passed') / NULLIF(COUNT(DISTINCT person_id), 0)) AS enrolled_pass_pct FROM learners",
    "by": "Gemini (round 2)",
    "columns": [
-    "centre",
-    "batch",
-    "unlinked_form_name",
-    "independent_tasks",
-    "with_help_tasks",
-    "not_done_tasks",
-    "form_passed",
-    "unchecked_learner_id",
-    "unchecked_learner_name",
-    "unchecked_learner_age",
-    "enrol_date"
+    "report_period",
+    "enrolments",
+    "distinct_people",
+    "people_checked",
+    "people_passed",
+    "checked_pass_pct",
+    "enrolled_pass_pct"
    ],
    "rows": [
     {
-     "centre": "Satpur",
-     "batch": 1,
-     "unlinked_form_name": "V. Borse",
-     "independent_tasks": 3,
-     "with_help_tasks": 1,
-     "not_done_tasks": 1,
-     "form_passed": false,
-     "unchecked_learner_id": "DS-0018",
-     "unchecked_learner_name": "Ganesh Borse",
-     "unchecked_learner_age": 65,
-     "enrol_date": "2026-08-01"
+     "report_period": "All (Batches 1-3)",
+     "enrolments": 220,
+     "distinct_people": 204,
+     "people_checked": 184,
+     "people_passed": 114,
+     "checked_pass_pct": 62,
+     "enrolled_pass_pct": 56
     },
     {
-     "centre": "Satpur",
-     "batch": 1,
-     "unlinked_form_name": "V. Borse",
-     "independent_tasks": 3,
-     "with_help_tasks": 1,
-     "not_done_tasks": 1,
-     "form_passed": false,
-     "unchecked_learner_id": "DS-0024",
-     "unchecked_learner_name": "Nanda Ahire",
-     "unchecked_learner_age": 34,
-     "enrol_date": "2026-08-03"
+     "report_period": "Aug-Sep (Batches 1-2)",
+     "enrolments": 136,
+     "distinct_people": 132,
+     "people_checked": 102,
+     "people_passed": 67,
+     "checked_pass_pct": 66,
+     "enrolled_pass_pct": 51
     },
     {
-     "centre": "Satpur",
-     "batch": 1,
-     "unlinked_form_name": "V. Borse",
-     "independent_tasks": 3,
-     "with_help_tasks": 1,
-     "not_done_tasks": 1,
-     "form_passed": false,
-     "unchecked_learner_id": "DS-0019",
-     "unchecked_learner_name": "Vijay Borse",
-     "unchecked_learner_age": 50,
-     "enrol_date": "2026-08-01"
+     "report_period": "Oct (Batch 3)",
+     "enrolments": 84,
+     "distinct_people": 84,
+     "people_checked": 82,
+     "people_passed": 47,
+     "checked_pass_pct": 57,
+     "enrolled_pass_pct": 56
     }
    ]
   },
@@ -4661,15 +5194,19 @@
   }
  ],
  "chat": {
+  "1": "03/08/26, 10:05 am - Meera Kulkarni: Namaskar sagle 🙏 Udya pasun navin batches suru. Pratyek session nantar attendance cha photo ithe taka please.",
   "2": "03/08/26, 10:20 am - Rahul (Coordinator): Satpur ani Deolali register paper var ahe, photo pathva. Baki sheet madhe bhara.",
+  "52": "28/08/26, 7:40 pm - Rekha Cidco: Form link not opening on 2 phones, I noted results on paper and filled the form later in evening",
   "53": "28/08/26, 8:05 pm - Vaishali Tai Ozar: Ozar la network khup weak ahe, UPI live karta ala nahi, demo app var practice kela",
   "56": "01/09/26, 6:12 pm - Sunanda Tai PNV: Sunita Pawar tai parat aalya 😊 last batch madhe ghari adchan mule sodla hota. Navin form bharla",
+  "66": "04/09/26, 7:15 pm - Vaishali Tai Ozar: Harvest suru zala, lok sakali shetat, sandhyakali thakun yetat. Attendance kami ahe pan je yetat te khup interest ne shiktat. Chhota group mule pratyekala vel deta yeto",
   "73": "08/09/26, 4:40 pm - Rahul (Coordinator): Satpur la aaj session nahi zala, Ganga tai aalya nahit. Lok thambun parat gele",
   "79": "09/09/26, 9:15 am - Ganga Tai Satpur: Sorry sagle 🙏 amchi family Pune la shift hot ahe, mala ata yeta yenar nahi. Satpur chya lokanchi khup aathvan yeil",
   "80": "09/09/26, 9:40 am - Meera Kulkarni: Kalji ghya tai, all the best 🙏 Rahul, Friday pasun Satpur tu cover karu shaktos ka?",
   "81": "09/09/26, 9:52 am - Rahul (Coordinator): Friday nahi jamnar, Tuesday 15/9 pasun gheto",
   "114": "25/09/26, 6:30 pm - Rahul (Coordinator): Satpur batch 2 cha test aaj nahi ghetla. Fakt 11 lok aale, baki lokanna next batch madhe bolavla ahe",
   "123": "26/09/26, 11:00 am - Meera Kulkarni: Pooja Satpur la navin batch pasun yetil. Welcome Pooja 🙏",
+  "124": "26/09/26, 11:20 am - Pooja Satpur: Thank you didi, first time teaching, thoda nervous hu 😅",
   "128": "29/09/26, 6:45 pm - Sunanda Tai PNV: Ya batch la 24 jan! Jaga kami padte, sagle ekdam prashna vichartat. Ekti mi saglyanna vel deu shakat nahi",
   "146": "09/10/26, 8:10 pm - Pooja Satpur: UPI wala session explain karna mushkil lag raha hai, log dar rahe hai paise chale jayenge. Kisi ke paas tips hai?",
   "147": "09/10/26, 8:25 pm - Rekha Cidco: I do a ₹1 transfer to each other first, it helps them relax",
@@ -4982,8 +5519,8 @@
   {
    "name": "explore_round2",
    "model": "gemini-4-hydrogen",
-   "cached": false,
-   "seconds": 38.2
+   "cached": true,
+   "seconds": 0.0
   },
   {
    "name": "funder_claims",
@@ -4993,15 +5530,15 @@
   },
   {
    "name": "write_findings",
-   "model": "gemini-4-hydrogen",
+   "model": "gemini-3.8-flash",
    "cached": false,
-   "seconds": 128.6
+   "seconds": 902.8
   },
   {
    "name": "write_findings",
-   "model": "gemini-3.8-flash",
+   "model": "gemini-4-hydrogen",
    "cached": false,
-   "seconds": 228.0
+   "seconds": 110.3
   }
  ]
 }

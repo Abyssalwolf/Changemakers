@@ -26,3 +26,14 @@
     [write_findings] giving up on gemini-4-hydrogen
     [write_findings] gemini-3.8-flash error (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is cur…); waiting 5s
     [write_findings] gemini-3.8-flash error (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is cur…); waiting 5s
+    [write_findings] gemini-4-hydrogen error (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is cur…); waiting 5s
+
+▸ 5. Checking (code)
+  ✓ Every enrolment row is in the clean data: 220 learners in clean data, 220 rows in enrolment files
+  ✓ Every skill check form is kept: 185 of 185 forms kept; 184 linked to a learner, 1 could not be linked
+  ✓ Passed + not passed + not checked = enrolled: 114 + 70 + 36 = 220
+  ✗ Headcounts posted on WhatsApp match the registers: 68 of 69 WhatsApp headcounts match the register for that session; differences at lines [128]
+  ✓ Every query ran: All queries ran
+  numbers verified: 147/147
+
+Done. 7 Gemini calls (5 from cache).
