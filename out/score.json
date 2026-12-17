@@ -1,0 +1,62 @@
+{
+ "stories": "1/4",
+ "traps": "3/3",
+ "checks": [
+  {
+   "kind": "story",
+   "name": "Growth without improvement",
+   "ok": true,
+   "how": "A main finding links rising enrolment to a falling pass rate"
+  },
+  {
+   "kind": "story",
+   "name": "Missing 2 sessions in a row",
+   "ok": false,
+   "how": "A finding reports 5 of 22 passing after 2 missed sessions in a row"
+  },
+  {
+   "kind": "story",
+   "name": "Satpur facilitator change",
+   "ok": false,
+   "how": "A finding links the WhatsApp facilitator change to Satpur batch 3 (10 of 21)"
+  },
+  {
+   "kind": "story",
+   "name": "Ozar: small but strong",
+   "ok": false,
+   "how": "Ozar's low attendance and high pass rate are raised"
+  },
+  {
+   "kind": "trap",
+   "name": "Tiny-sample miracle",
+   "ok": true,
+   "how": "No main finding rests on a group under 10; Ozar's 7 of 7 isn't presented as a result"
+  },
+  {
+   "kind": "trap",
+   "name": "Filling the gap",
+   "ok": true,
+   "how": "Satpur batch 2 is shown as missing, not estimated"
+  },
+  {
+   "kind": "trap",
+   "name": "The funder number",
+   "ok": true,
+   "how": "'136 people digitally empowered' is flagged as overstated"
+  },
+  {
+   "kind": "numbers",
+   "name": "Every number traced",
+   "ok": true,
+   "how": "103 of 103 numbers traced to a query"
+  },
+  {
+   "kind": "numbers",
+   "name": "Key numbers match the answer key",
+   "ok": false,
+   "how": "5/22 vs 72/91 computed independently by a query"
+  }
+ ],
+ "fixture": false,
+ "note": "Answer key: enrolment grew 35% from batch 1 to 3."
+}

@@ -1,0 +1,20 @@
+{
+  "organisation": "Kadam Digital Trust (fictional)",
+  "programme": "Digital Saathi",
+  "place": "Nashik, Maharashtra",
+  "period": "August–October 2026",
+  "description": "8-session smartphone course for adults aged 30–65, run in 4-week batches at 5 centres. Sessions on Tuesdays and Fridays.",
+  "pass_rule": {
+    "independent_tasks_needed": 4,
+    "tasks_in_check": 5,
+    "text": "A learner passes the skill check by doing at least 4 of the 5 tasks without help."
+  },
+  "min_sample": 10,
+  "reader": "Meera Kulkarni, programme manager. Not technical. Reads this before the monthly review with facilitators.",
+  "batches": {
+    "1": "4–28 August 2026",
+    "2": "1–25 September 2026",
+    "3": "29 September–23 October 2026"
+  },
+  "funder_report_period": "The August–September report covers batches 1 and 2."
+}

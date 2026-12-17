@@ -1,0 +1,593 @@
+{
+ "model": "gemini-4-hydrogen",
+ "name": "chat_events",
+ "prompt": "This is the facilitators' WhatsApp group of an NGO, exported to text. Each line starts with its\nline number. Messages mix Marathi, Hindi and English, written in Latin script.\nKnown centres: ['Panchavati', 'Satpur', 'Deolali', 'Cidco', 'Ozar']. A sender's name often includes their centre.\n\n1: 03/08/26, 10:05 am - Meera Kulkarni: Namaskar sagle 🙏 Udya pasun navin batches suru. Pratyek session nantar attendance cha photo ithe taka please.\n2: 03/08/26, 10:20 am - Rahul (Coordinator): Satpur ani Deolali register paper var ahe, photo pathva. Baki sheet madhe bhara.\n3: 04/08/26, 8:06 am - Sunanda Tai PNV: <Media omitted>\n4: 04/08/26, 8:49 am - Sunanda Tai PNV: <Media omitted>\n5: 04/08/26, 5:27 pm - Shabana Deolali: Session 1 ho gaya, 10 present the\n6: 04/08/26, 6:45 pm - Sunanda Tai PNV: Batch 1 - 16 present aaj\n7: 04/08/26, 7:09 pm - Vaishali Tai Ozar: aaj 4 hajar. phone basics shikavla\n8: 04/08/26, 7:56 pm - Rekha Cidco: <Media omitted>\n9: 04/08/26, 7:57 pm - Rekha Cidco: 12 present. phone basics went well\n10: 07/08/26, 6:13 pm - Shabana Deolali: <Media omitted>\n11: 07/08/26, 6:14 pm - Shabana Deolali: aaj 12 aaye the. sab ne video call try kiya\n12: 07/08/26, 6:52 pm - Ganga Tai Satpur: aaj 14 hajar. video call shikavla\n13: 07/08/26, 7:43 pm - Vaishali Tai Ozar: <Media omitted>\n14: 07/08/26, 7:44 pm - Vaishali Tai Ozar: Session 2 zala. 4 lok hote\n15: 07/08/26, 7:59 pm - Sunanda Tai PNV: aaj 15 hajar. video call shikavla\n16: 07/08/26, 7:59 pm - Meera Kulkarni: Great work 🙏\n17: 10/08/26, 8:09 am - Vaishali Tai Ozar: <Media omitted>\n18: 10/08/26, 9:11 am - Vaishali Tai Ozar: <Media omitted>\n19: 11/08/26, 6:08 pm - Sunanda Tai PNV: Aaj 13 jan aale 👍\n20: 11/08/26, 6:41 pm - Vaishali Tai Ozar: <Media omitted>\n21: 11/08/26, 6:42 pm - Vaishali Tai Ozar: Session 3 zala. 5 lok hote\n22: 11/08/26, 6:46 pm - Meera Kulkarni: 👍\n23: 14/08/26, 7:41 am - Rahul (Coordinator): <Media omitted>\n24: 14/08/26, 7:58 am - Vaishali Tai Ozar: <Media omitted>\n25: 14/08/26, 9:06 am - Rahul (Coordinator): Good morning 🌸\n26: 14/08/26, 9:37 am - Vaishali Tai Ozar: <Media omitted>\n27: 14/08/26, 5:29 pm - Sunanda Tai PNV: <Media omitted>\n28: 14/08/26, 5:30 pm - Sunanda Tai PNV: 11 lok aale, voice note and photos cha practice kela\n29: 14/08/26, 5:38 pm - Rekha Cidco: <Media omitted>\n30: 14/08/26, 5:39 pm - Rekha Cidco: Today 9 present\n31: 14/08/26, 6:07 pm - Ganga Tai Satpur: <Media omitted>\n32: 14/08/26, 6:08 pm - Ganga Tai Satpur: Session 4 zala. 12 lok hote\n33: 18/08/26, 3:10 pm - Shabana Deolali: Aaj light nahi hai poore area me, session cancel 😔 Friday ko lenge\n34: 21/08/26, 5:34 pm - Shabana Deolali: <Media omitted>\n35: 21/08/26, 5:35 pm - Shabana Deolali: 6 log the aaj, UPI practice sikhaya\n36: 21/08/26, 6:23 pm - Vaishali Tai Ozar: 4 lok aale, UPI practice cha practice kela\n37: 24/08/26, 8:00 am - Rahul (Coordinator): <Media omitted>\n38: 24/08/26, 8:54 am - Rahul (Coordinator): Good morning all\n39: 25/08/26, 5:52 pm - Ganga Tai Satpur: Aaj 12 jan aale 👍\n40: 25/08/26, 5:57 pm - Shabana Deolali: Session 7 ho gaya, 8 present the\n41: 25/08/26, 6:34 pm - Rekha Cidco: 9 came today, did scam calls\n42: 25/08/26, 6:40 pm - Vaishali Tai Ozar: <Media omitted>\n43: 25/08/26, 6:41 pm - Vaishali Tai Ozar: Batch 1 - 6 present aaj\n44: 25/08/26, 7:05 pm - Sunanda Tai PNV: <Media omitted>\n45: 25/08/26, 7:06 pm - Sunanda Tai PNV: Session 7 zala. 14 lok hote\n46: 25/08/26, 7:10 pm - Meera Kulkarni: Thank you\n47: 28/08/26, 6:50 am - Rekha Cidco: <Media omitted>\n48: 28/08/26, 8:37 am - Rekha Cidco: Good morning all\n49: 28/08/26, 6:45 pm - Shabana Deolali: <Media omitted>\n50: 28/08/26, 6:46 pm - Shabana Deolali: Session 8 ho gaya, 8 present the\n51: 28/08/26, 6:58 pm - Sunanda Tai PNV: Session 8 zala. 13 lok hote\n52: 28/08/26, 7:40 pm - Rekha Cidco: Form link not opening on 2 phones, I noted results on paper and filled the form later in evening\n53: 28/08/26, 8:05 pm - Vaishali Tai Ozar: Ozar la network khup weak ahe, UPI live karta ala nahi, demo app var practice kela\n54: 01/09/26, 6:01 pm - Vaishali Tai Ozar: aaj 2 hajar. phone basics shikavla\n55: 01/09/26, 6:05 pm - Meera Kulkarni: Thank you\n56: 01/09/26, 6:12 pm - Sunanda Tai PNV: Sunita Pawar tai parat aalya 😊 last batch madhe ghari adchan mule sodla hota. Navin form bharla\n57: 01/09/26, 7:38 pm - Sunanda Tai PNV: <Media omitted>\n58: 01/09/26, 7:39 pm - Sunanda Tai PNV: Batch 2 - 20 present aaj\n59: 04/09/26, 9:30 am - Ganga Tai Satpur: Mala ya aathvadyat ghari thoda problem ahe, aajcha session ushira suru karen\n60: 04/09/26, 5:28 pm - Shabana Deolali: Aaj 12 log aaye\n61: 04/09/26, 6:37 pm - Rekha Cidco: <Media omitted>\n62: 04/09/26, 6:38 pm - Rekha Cidco: 14 present. video call went well\n63: 04/09/26, 6:42 pm - Meera Kulkarni: 👍\n64: 04/09/26, 6:57 pm - Vaishali Tai Ozar: <Media omitted>\n65: 04/09/26, 6:58 pm - Vaishali Tai Ozar: aaj 5 hajar. video call shikavla\n66: 04/09/26, 7:15 pm - Vaishali Tai Ozar: Harvest suru zala, lok sakali shetat, sandhyakali thakun yetat. Attendance kami ahe pan je yetat te khup interest ne shiktat. Chhota group mule pratyekala vel deta yeto\n67: 04/09/26, 7:20 pm - Ganga Tai Satpur: <Media omitted>\n68: 04/09/26, 7:21 pm - Ganga Tai Satpur: Batch 2 - 17 present aaj\n69: 08/09/26, 7:59 am - Sunanda Tai PNV: <Media omitted>\n70: 08/09/26, 8:09 am - Sunanda Tai PNV: <Media omitted>\n71: 08/09/26, 8:55 am - Sunanda Tai PNV: <Media omitted>\n72: 08/09/26, 9:28 am - Sunanda Tai PNV: Good morning all\n73: 08/09/26, 4:40 pm - Rahul (Coordinator): Satpur la aaj session nahi zala, Ganga tai aalya nahit. Lok thambun parat gele\n74: 08/09/26, 6:09 pm - Shabana Deolali: <Media omitted>\n75: 08/09/26, 6:10 pm - Shabana Deolali: 12 log the aaj, WhatsApp sikhaya\n76: 08/09/26, 6:23 pm - Sunanda Tai PNV: Aaj 18 jan aale 👍\n77: 08/09/26, 6:52 pm - Rekha Cidco: <Media omitted>\n78: 08/09/26, 6:53 pm - Rekha Cidco: 12 came today, did WhatsApp\n79: 09/09/26, 9:15 am - Ganga Tai Satpur: Sorry sagle 🙏 amchi family Pune la shift hot ahe, mala ata yeta yenar nahi. Satpur chya lokanchi khup aathvan yeil\n80: 09/09/26, 9:40 am - Meera Kulkarni: Kalji ghya tai, all the best 🙏 Rahul, Friday pasun Satpur tu cover karu shaktos ka?\n81: 09/09/26, 9:52 am - Rahul (Coordinator): Friday nahi jamnar, Tuesday 15/9 pasun gheto\n82: 11/09/26, 5:12 pm - Vaishali Tai Ozar: <Media omitted>\n83: 11/09/26, 5:13 pm - Vaishali Tai Ozar: Session 4 zala. 6 lok hote\n84: 11/09/26, 5:16 pm - Sunanda Tai PNV: <Media omitted>\n85: 11/09/26, 5:17 pm - Sunanda Tai PNV: Batch 2 - 18 present aaj\n86: 13/09/26, 8:16 am - Rahul (Coordinator): <Media omitted>\n87: 13/09/26, 9:10 am - Rahul (Coordinator): <Media omitted>\n88: 14/09/26, 8:30 am - Sunanda Tai PNV: <Media omitted>\n89: 14/09/26, 8:31 am - Sunanda Tai PNV: Ganpati Bappa Morya 🌺\n90: 15/09/26, 8:20 am - Shabana Deolali: <Media omitted>\n91: 15/09/26, 8:59 am - Shabana Deolali: <Media omitted>\n92: 15/09/26, 5:14 pm - Vaishali Tai Ozar: <Media omitted>\n93: 15/09/26, 5:15 pm - Vaishali Tai Ozar: Aaj 6 jan aale 👍\n94: 15/09/26, 5:19 pm - Meera Kulkarni: Thank you\n95: 15/09/26, 6:56 pm - Rekha Cidco: <Media omitted>\n96: 15/09/26, 6:57 pm - Rekha Cidco: 12 present. UPI went well\n97: 15/09/26, 7:15 pm - Shabana Deolali: <Media omitted>\n98: 15/09/26, 7:16 pm - Shabana Deolali: Session 5 ho gaya, 13 present the\n99: 15/09/26, 7:21 pm - Rahul (Coordinator): Satpur aaj 11 aale. Mi session ghetla\n100: 15/09/26, 7:25 pm - Meera Kulkarni: 👍\n101: 17/09/26, 8:28 am - Rahul (Coordinator): Good morning 🌸\n102: 17/09/26, 8:41 am - Rahul (Coordinator): <Media omitted>\n103: 18/09/26, 6:12 pm - Rekha Cidco: <Media omitted>\n104: 18/09/26, 6:13 pm - Rekha Cidco: 9 came today, did UPI practice\n105: 18/09/26, 6:19 pm - Shabana Deolali: <Media omitted>\n106: 18/09/26, 6:20 pm - Shabana Deolali: 11 log the aaj, UPI practice sikhaya\n107: 18/09/26, 6:25 pm - Sunanda Tai PNV: Session 6 zala. 14 lok hote\n108: 18/09/26, 6:29 pm - Meera Kulkarni: 👍\n109: 22/09/26, 5:35 pm - Vaishali Tai Ozar: 4 lok aale, scam calls cha practice kela\n110: 22/09/26, 5:37 pm - Shabana Deolali: <Media omitted>\n111: 22/09/26, 5:38 pm - Shabana Deolali: 11 log the aaj, scam calls sikhaya\n112: 22/09/26, 5:39 pm - Meera Kulkarni: 👍\n113: 25/09/26, 5:02 pm - Vaishali Tai Ozar: Batch 2 - 7 present aaj\n114: 25/09/26, 6:30 pm - Rahul (Coordinator): Satpur batch 2 cha test aaj nahi ghetla. Fakt 11 lok aale, baki lokanna next batch madhe bolavla ahe\n115: 25/09/26, 6:49 pm - Shabana Deolali: <Media omitted>\n116: 25/09/26, 6:50 pm - Shabana Deolali: aaj 11 aaye the. sab ne govt services and test try kiya\n117: 25/09/26, 7:21 pm - Sunanda Tai PNV: <Media omitted>\n118: 25/09/26, 7:22 pm - Sunanda Tai PNV: Session 8 zala. 14 lok hote\n119: 25/09/26, 7:48 pm - Rekha Cidco: Today 12 present\n120: 25/09/26, 7:52 pm - Meera Kulkarni: Great work 🙏\n121: 26/09/26, 8:12 am - Rahul (Coordinator): <Media omitted>\n122: 26/09/26, 9:46 am - Rahul (Coordinator): <Media omitted>\n123: 26/09/26, 11:00 am - Meera Kulkarni: Pooja Satpur la navin batch pasun yetil. Welcome Pooja 🙏\n124: 26/09/26, 11:20 am - Pooja Satpur: Thank you didi, first time teaching, thoda nervous hu 😅\n125: 29/09/26, 8:00 am - Vaishali Tai Ozar: <Media omitted>\n126: 29/09/26, 9:28 am - Vaishali Tai Ozar: Good morning 🌸\n127: 29/09/26, 6:37 pm - Shabana Deolali: Session 1 ho gaya, 13 present the\n128: 29/09/26, 6:45 pm - Sunanda Tai PNV: Ya batch la 24 jan! Jaga kami padte, sagle ekdam prashna vichartat. Ekti mi saglyanna vel deu shakat nahi\n129: 29/09/26, 7:48 pm - Vaishali Tai Ozar: Session 1 zala. 5 lok hote\n130: 29/09/26, 7:55 pm - Pooja Satpur: Aaj 19 log aaye, phone basics karaya 😊\n131: 01/10/26, 10:00 am - Meera Kulkarni: Funder report sathi Aug-Sep che total numbers pathva please Rahul\n132: 01/10/26, 12:35 pm - Rahul (Coordinator): Aug-Sep madhe total 136 enrolment (sheet pramane)\n133: 01/10/26, 12:50 pm - Meera Kulkarni: Thanks! Report madhe '136 people digitally empowered' lihite\n134: 02/10/26, 5:10 pm - Vaishali Tai Ozar: <Media omitted>\n135: 02/10/26, 5:11 pm - Rekha Cidco: Today 15 present\n136: 02/10/26, 5:11 pm - Vaishali Tai Ozar: Aaj 7 jan aale 👍\n137: 02/10/26, 6:04 pm - Shabana Deolali: <Media omitted>\n138: 02/10/26, 6:05 pm - Shabana Deolali: aaj 14 aaye the. sab ne video call try kiya\n139: 02/10/26, 7:29 pm - Pooja Satpur: Aaj 18 log aaye, video call karaya 😊\n140: 06/10/26, 7:44 pm - Shabana Deolali: aaj 14 aaye the. sab ne WhatsApp try kiya\n141: 06/10/26, 7:55 pm - Pooja Satpur: Aaj 17 log aaye, WhatsApp karaya 😊\n142: 09/10/26, 5:06 pm - Pooja Satpur: <Media omitted>\n143: 09/10/26, 5:07 pm - Pooja Satpur: Aaj 18 log aaye, voice note and photos karaya 😊\n144: 09/10/26, 6:10 pm - Vaishali Tai Ozar: <Media omitted>\n145: 09/10/26, 6:11 pm - Vaishali Tai Ozar: Aaj 3 jan aale 👍\n146: 09/10/26, 8:10 pm - Pooja Satpur: UPI wala session explain karna mushkil lag raha hai, log dar rahe hai paise chale jayenge. Kisi ke paas tips hai?\n147: 09/10/26, 8:25 pm - Rekha Cidco: I do a ₹1 transfer to each other first, it helps them relax\n148: 13/10/26, 9:00 am - Meera Kulkarni: Next week Satpur visit karte\n149: 13/10/26, 5:13 pm - Rekha Cidco: Today 14 present\n150: 13/10/26, 5:54 pm - Shabana Deolali: <Media omitted>\n151: 13/10/26, 5:55 pm - Shabana Deolali: aaj 11 aaye the. sab ne UPI try kiya\n152: 13/10/26, 7:47 pm - Sunanda Tai PNV: aaj 18 hajar. UPI shikavla\n153: 16/10/26, 5:55 pm - Sunanda Tai PNV: Session 6 zala. 20 lok hote\n154: 16/10/26, 5:59 pm - Meera Kulkarni: Great work 🙏\n155: 16/10/26, 6:04 pm - Pooja Satpur: Aaj 18 log aaye, UPI practice karaya 😊\n156: 19/10/26, 7:42 am - Rahul (Coordinator): <Media omitted>\n157: 19/10/26, 9:32 am - Rahul (Coordinator): Shubh sakal 🙏\n158: 20/10/26, 6:20 pm - Vaishali Tai Ozar: <Media omitted>\n159: 20/10/26, 6:21 pm - Vaishali Tai Ozar: Batch 3 - 4 present aaj\n160: 20/10/26, 6:39 pm - Shabana Deolali: <Media omitted>\n161: 20/10/26, 6:40 pm - Pooja Satpur: <Media omitted>\n162: 20/10/26, 6:40 pm - Shabana Deolali: 13 log the aaj, scam calls sikhaya\n163: 20/10/26, 6:41 pm - Pooja Satpur: Aaj 18 log aaye, scam calls karaya 😊\n164: 23/10/26, 5:43 pm - Vaishali Tai Ozar: <Media omitted>\n165: 23/10/26, 5:44 pm - Vaishali Tai Ozar: Session 8 zala. 5 lok hote\n166: 23/10/26, 6:59 pm - Rekha Cidco: Session 8 done. 16 attended\n167: 23/10/26, 6:59 pm - Meera Kulkarni: Thank you\n168: 23/10/26, 7:30 pm - Meera Kulkarni: All batches done 🎉 Thank you everyone. Test results Monday paryant pathva.\n169: 23/10/26, 7:45 pm - Shabana Deolali: Deolali ke papers Rahul bhai ko de diye\n\nReturn JSON:\n{\n \"events\": [{\"line\": <line number>, \"date\": \"YYYY-MM-DD\", \"centre\": \"<centre name or null>\",\n              \"kind\": one of [\"facilitator_change\", \"session_cancelled\", \"test_not_done\", \"attendance_issue\",\n                              \"learner_note\", \"teaching_difficulty\", \"context\", \"reporting\"],\n              \"summary\": \"<one plain English sentence, no numbers unless they are in the message>\"}],\n \"headcount_posts\": [{\"line\": <line number>, \"date\": \"YYYY-MM-DD\", \"centre\": \"<centre name>\", \"count\": <int>}]\n}\nRules: \"events\" are things a programme manager should know about (people leaving or joining, cancelled\nsessions, missed tests, reasons for low attendance, repeat learners, difficulties, how numbers were\nreported). Skip greetings, media placeholders and routine attendance posts. Put every message that\nreports how many people came to a session in \"headcount_posts\". Dates are dd/mm/yy in the export.\nTranslate meaning faithfully; do not add facts that aren't in the message.",
+ "response": {
+  "events": [
+   {
+    "line": 1,
+    "date": "2026-08-03",
+    "centre": null,
+    "kind": "reporting",
+    "summary": "Meera announces that new batches start tomorrow and asks facilitators to post an attendance photo here after every session."
+   },
+   {
+    "line": 2,
+    "date": "2026-08-03",
+    "centre": null,
+    "kind": "reporting",
+    "summary": "Rahul instructs that Satpur and Deolali use paper registers and should send photos, while the others should fill in the sheet."
+   },
+   {
+    "line": 33,
+    "date": "2026-08-18",
+    "centre": "Deolali",
+    "kind": "session_cancelled",
+    "summary": "Shabana cancels today's session due to a power outage in the entire area and says it will be held on Friday."
+   },
+   {
+    "line": 52,
+    "date": "2026-08-28",
+    "centre": "Cidco",
+    "kind": "reporting",
+    "summary": "Rekha reports that the form link did not open on 2 phones, so she noted the results on paper and filled the form later in the evening."
+   },
+   {
+    "line": 53,
+    "date": "2026-08-28",
+    "centre": "Ozar",
+    "kind": "teaching_difficulty",
+    "summary": "Vaishali reports that the network in Ozar is very weak, so live UPI could not be done and they practised on a demo app."
+   },
+   {
+    "line": 56,
+    "date": "2026-09-01",
+    "centre": "Panchavati",
+    "kind": "learner_note",
+    "summary": "Sunanda notes that Sunita Pawar returned after leaving the last batch due to a problem at home, and filled a new form."
+   },
+   {
+    "line": 59,
+    "date": "2026-09-04",
+    "centre": "Satpur",
+    "kind": "context",
+    "summary": "Ganga Tai informs the group that she has a problem at home this week and will start today's session late."
+   },
+   {
+    "line": 66,
+    "date": "2026-09-04",
+    "centre": "Ozar",
+    "kind": "attendance_issue",
+    "summary": "Vaishali explains that attendance is low because harvest has started and people come tired from the fields in the evening, though the small group allows giving time to everyone."
+   },
+   {
+    "line": 73,
+    "date": "2026-09-08",
+    "centre": "Satpur",
+    "kind": "session_cancelled",
+    "summary": "Rahul reports that no session took place in Satpur today because Ganga Tai did not arrive, and learners waited before leaving."
+   },
+   {
+    "line": 79,
+    "date": "2026-09-09",
+    "centre": "Satpur",
+    "kind": "facilitator_change",
+    "summary": "Ganga Tai announces that she will not be able to come anymore because her family is shifting to Pune."
+   },
+   {
+    "line": 80,
+    "date": "2026-09-09",
+    "centre": "Satpur",
+    "kind": "facilitator_change",
+    "summary": "Meera asks Rahul if he can cover Satpur starting Friday."
+   },
+   {
+    "line": 81,
+    "date": "2026-09-09",
+    "centre": "Satpur",
+    "kind": "facilitator_change",
+    "summary": "Rahul replies that he cannot manage Friday and will take Satpur from Tuesday 15/9."
+   },
+   {
+    "line": 114,
+    "date": "2026-09-25",
+    "centre": "Satpur",
+    "kind": "test_not_done",
+    "summary": "Rahul reports that Satpur batch 2's test was not conducted today because only 11 people came, and the rest were called for the next batch."
+   },
+   {
+    "line": 123,
+    "date": "2026-09-26",
+    "centre": "Satpur",
+    "kind": "facilitator_change",
+    "summary": "Meera announces that Pooja will join Satpur starting from the new batch."
+   },
+   {
+    "line": 124,
+    "date": "2026-09-26",
+    "centre": "Satpur",
+    "kind": "context",
+    "summary": "Pooja mentions it is her first time teaching and she is a little nervous."
+   },
+   {
+    "line": 128,
+    "date": "2026-09-29",
+    "centre": "Panchavati",
+    "kind": "teaching_difficulty",
+    "summary": "Sunanda reports there are 24 people in this batch, space is falling short, and alone she cannot give time to everyone when all ask questions at once."
+   },
+   {
+    "line": 131,
+    "date": "2026-10-01",
+    "centre": null,
+    "kind": "reporting",
+    "summary": "Meera asks Rahul to send the total Aug-Sep numbers for the funder report."
+   },
+   {
+    "line": 132,
+    "date": "2026-10-01",
+    "centre": null,
+    "kind": "reporting",
+    "summary": "Rahul reports a total enrolment of 136 in Aug-Sep according to the sheet."
+   },
+   {
+    "line": 133,
+    "date": "2026-10-01",
+    "centre": null,
+    "kind": "reporting",
+    "summary": "Meera says she will write '136 people digitally empowered' in the report."
+   },
+   {
+    "line": 146,
+    "date": "2026-10-09",
+    "centre": "Satpur",
+    "kind": "teaching_difficulty",
+    "summary": "Pooja says explaining the UPI session feels difficult because people are afraid their money will go away, and asks for tips."
+   },
+   {
+    "line": 147,
+    "date": "2026-10-09",
+    "centre": "Cidco",
+    "kind": "context",
+    "summary": "Rekha shares that she has learners do a ₹1 transfer to each other first to help them relax."
+   },
+   {
+    "line": 148,
+    "date": "2026-10-13",
+    "centre": "Satpur",
+    "kind": "context",
+    "summary": "Meera says she will visit Satpur next week."
+   },
+   {
+    "line": 168,
+    "date": "2026-10-23",
+    "centre": null,
+    "kind": "reporting",
+    "summary": "Meera announces that all batches are done and asks everyone to send test results by Monday."
+   },
+   {
+    "line": 169,
+    "date": "2026-10-23",
+    "centre": "Deolali",
+    "kind": "reporting",
+    "summary": "Shabana says she has given Deolali's papers to Rahul."
+   }
+  ],
+  "headcount_posts": [
+   {
+    "line": 5,
+    "date": "2026-08-04",
+    "centre": "Deolali",
+    "count": 10
+   },
+   {
+    "line": 6,
+    "date": "2026-08-04",
+    "centre": "Panchavati",
+    "count": 16
+   },
+   {
+    "line": 7,
+    "date": "2026-08-04",
+    "centre": "Ozar",
+    "count": 4
+   },
+   {
+    "line": 9,
+    "date": "2026-08-04",
+    "centre": "Cidco",
+    "count": 12
+   },
+   {
+    "line": 11,
+    "date": "2026-08-07",
+    "centre": "Deolali",
+    "count": 12
+   },
+   {
+    "line": 12,
+    "date": "2026-08-07",
+    "centre": "Satpur",
+    "count": 14
+   },
+   {
+    "line": 14,
+    "date": "2026-08-07",
+    "centre": "Ozar",
+    "count": 4
+   },
+   {
+    "line": 15,
+    "date": "2026-08-07",
+    "centre": "Panchavati",
+    "count": 15
+   },
+   {
+    "line": 19,
+    "date": "2026-08-11",
+    "centre": "Panchavati",
+    "count": 13
+   },
+   {
+    "line": 21,
+    "date": "2026-08-11",
+    "centre": "Ozar",
+    "count": 5
+   },
+   {
+    "line": 28,
+    "date": "2026-08-14",
+    "centre": "Panchavati",
+    "count": 11
+   },
+   {
+    "line": 30,
+    "date": "2026-08-14",
+    "centre": "Cidco",
+    "count": 9
+   },
+   {
+    "line": 32,
+    "date": "2026-08-14",
+    "centre": "Satpur",
+    "count": 12
+   },
+   {
+    "line": 35,
+    "date": "2026-08-21",
+    "centre": "Deolali",
+    "count": 6
+   },
+   {
+    "line": 36,
+    "date": "2026-08-21",
+    "centre": "Ozar",
+    "count": 4
+   },
+   {
+    "line": 39,
+    "date": "2026-08-25",
+    "centre": "Satpur",
+    "count": 12
+   },
+   {
+    "line": 40,
+    "date": "2026-08-25",
+    "centre": "Deolali",
+    "count": 8
+   },
+   {
+    "line": 41,
+    "date": "2026-08-25",
+    "centre": "Cidco",
+    "count": 9
+   },
+   {
+    "line": 43,
+    "date": "2026-08-25",
+    "centre": "Ozar",
+    "count": 6
+   },
+   {
+    "line": 45,
+    "date": "2026-08-25",
+    "centre": "Panchavati",
+    "count": 14
+   },
+   {
+    "line": 50,
+    "date": "2026-08-28",
+    "centre": "Deolali",
+    "count": 8
+   },
+   {
+    "line": 51,
+    "date": "2026-08-28",
+    "centre": "Panchavati",
+    "count": 13
+   },
+   {
+    "line": 54,
+    "date": "2026-09-01",
+    "centre": "Ozar",
+    "count": 2
+   },
+   {
+    "line": 58,
+    "date": "2026-09-01",
+    "centre": "Panchavati",
+    "count": 20
+   },
+   {
+    "line": 60,
+    "date": "2026-09-04",
+    "centre": "Deolali",
+    "count": 12
+   },
+   {
+    "line": 62,
+    "date": "2026-09-04",
+    "centre": "Cidco",
+    "count": 14
+   },
+   {
+    "line": 65,
+    "date": "2026-09-04",
+    "centre": "Ozar",
+    "count": 5
+   },
+   {
+    "line": 68,
+    "date": "2026-09-04",
+    "centre": "Satpur",
+    "count": 17
+   },
+   {
+    "line": 75,
+    "date": "2026-09-08",
+    "centre": "Deolali",
+    "count": 12
+   },
+   {
+    "line": 76,
+    "date": "2026-09-08",
+    "centre": "Panchavati",
+    "count": 18
+   },
+   {
+    "line": 78,
+    "date": "2026-09-08",
+    "centre": "Cidco",
+    "count": 12
+   },
+   {
+    "line": 83,
+    "date": "2026-09-11",
+    "centre": "Ozar",
+    "count": 6
+   },
+   {
+    "line": 85,
+    "date": "2026-09-11",
+    "centre": "Panchavati",
+    "count": 18
+   },
+   {
+    "line": 93,
+    "date": "2026-09-15",
+    "centre": "Ozar",
+    "count": 6
+   },
+   {
+    "line": 96,
+    "date": "2026-09-15",
+    "centre": "Cidco",
+    "count": 12
+   },
+   {
+    "line": 98,
+    "date": "2026-09-15",
+    "centre": "Deolali",
+    "count": 13
+   },
+   {
+    "line": 99,
+    "date": "2026-09-15",
+    "centre": "Satpur",
+    "count": 11
+   },
+   {
+    "line": 104,
+    "date": "2026-09-18",
+    "centre": "Cidco",
+    "count": 9
+   },
+   {
+    "line": 106,
+    "date": "2026-09-18",
+    "centre": "Deolali",
+    "count": 11
+   },
+   {
+    "line": 107,
+    "date": "2026-09-18",
+    "centre": "Panchavati",
+    "count": 14
+   },
+   {
+    "line": 109,
+    "date": "2026-09-22",
+    "centre": "Ozar",
+    "count": 4
+   },
+   {
+    "line": 111,
+    "date": "2026-09-22",
+    "centre": "Deolali",
+    "count": 11
+   },
+   {
+    "line": 113,
+    "date": "2026-09-25",
+    "centre": "Ozar",
+    "count": 7
+   },
+   {
+    "line": 114,
+    "date": "2026-09-25",
+    "centre": "Satpur",
+    "count": 11
+   },
+   {
+    "line": 116,
+    "date": "2026-09-25",
+    "centre": "Deolali",
+    "count": 11
+   },
+   {
+    "line": 118,
+    "date": "2026-09-25",
+    "centre": "Panchavati",
+    "count": 14
+   },
+   {
+    "line": 119,
+    "date": "2026-09-25",
+    "centre": "Cidco",
+    "count": 12
+   },
+   {
+    "line": 127,
+    "date": "2026-09-29",
+    "centre": "Deolali",
+    "count": 13
+   },
+   {
+    "line": 128,
+    "date": "2026-09-29",
+    "centre": "Panchavati",
+    "count": 24
+   },
+   {
+    "line": 129,
+    "date": "2026-09-29",
+    "centre": "Ozar",
+    "count": 5
+   },
+   {
+    "line": 130,
+    "date": "2026-09-29",
+    "centre": "Satpur",
+    "count": 19
+   },
+   {
+    "line": 135,
+    "date": "2026-10-02",
+    "centre": "Cidco",
+    "count": 15
+   },
+   {
+    "line": 136,
+    "date": "2026-10-02",
+    "centre": "Ozar",
+    "count": 7
+   },
+   {
+    "line": 138,
+    "date": "2026-10-02",
+    "centre": "Deolali",
+    "count": 14
+   },
+   {
+    "line": 139,
+    "date": "2026-10-02",
+    "centre": "Satpur",
+    "count": 18
+   },
+   {
+    "line": 140,
+    "date": "2026-10-06",
+    "centre": "Deolali",
+    "count": 14
+   },
+   {
+    "line": 141,
+    "date": "2026-10-06",
+    "centre": "Satpur",
+    "count": 17
+   },
+   {
+    "line": 143,
+    "date": "2026-10-09",
+    "centre": "Satpur",
+    "count": 18
+   },
+   {
+    "line": 145,
+    "date": "2026-10-09",
+    "centre": "Ozar",
+    "count": 3
+   },
+   {
+    "line": 149,
+    "date": "2026-10-13",
+    "centre": "Cidco",
+    "count": 14
+   },
+   {
+    "line": 151,
+    "date": "2026-10-13",
+    "centre": "Deolali",
+    "count": 11
+   },
+   {
+    "line": 152,
+    "date": "2026-10-13",
+    "centre": "Panchavati",
+    "count": 18
+   },
+   {
+    "line": 153,
+    "date": "2026-10-16",
+    "centre": "Panchavati",
+    "count": 20
+   },
+   {
+    "line": 155,
+    "date": "2026-10-16",
+    "centre": "Satpur",
+    "count": 18
+   },
+   {
+    "line": 159,
+    "date": "2026-10-20",
+    "centre": "Ozar",
+    "count": 4
+   },
+   {
+    "line": 162,
+    "date": "2026-10-20",
+    "centre": "Deolali",
+    "count": 13
+   },
+   {
+    "line": 163,
+    "date": "2026-10-20",
+    "centre": "Satpur",
+    "count": 18
+   },
+   {
+    "line": 165,
+    "date": "2026-10-23",
+    "centre": "Ozar",
+    "count": 5
+   },
+   {
+    "line": 166,
+    "date": "2026-10-23",
+    "centre": "Cidco",
+    "count": 16
+   }
+  ]
+ }
+}

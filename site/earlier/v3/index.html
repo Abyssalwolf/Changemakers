@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Programme Pulse · Put in this month's files (fictional NGO)</title>
+<meta name="description" content="Put in a month of programme records and get the agenda for your review meeting. Every number is counted and checked by code. A prototype built on a fictional NGO.">
+<meta name="theme-color" content="#e9dcc6">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='7' width='26' height='18' rx='2' fill='none' stroke='%23632bab' stroke-width='3' transform='rotate(-8 16 16)'/%3E%3Cpath d='M10 16l4 4 8-8' fill='none' stroke='%23632bab' stroke-width='3' stroke-linecap='round' transform='rotate(-8 16 16)'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wdth,wght@0,75..100,400..700;1,75..100,400..700&family=Tiro+Devanagari+Marathi&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="flow.css">
+</head>
+<body class="flow">
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="ink" x="-10%" y="-10%" width="120%" height="120%">
+    <feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="3" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="1.1" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</svg>
+<a class="skip" href="#tray">Skip to putting in files</a>
+
+<!-- ============ 1. START: landing + upload ============ -->
+<div id="view-start">
+  <header class="band band--file start">
+    <div class="wrap">
+      <p class="mast__file">Programme Pulse <span class="label-fictional">Prototype · fictional NGO · made-up data</span></p>
+      <div class="start__grid">
+        <div class="start__pitch">
+          <h1 class="start__title">Put in this month’s files.<br>Get the agenda for your review meeting.</h1>
+          <p class="start__sub"><span lang="mr">कार्यक्रमाची नाडी</span> · for programme managers who aren’t data people</p>
+          <p class="start__body">Registers, headcount sheets, skill-check forms, typed-up paper sheets, the WhatsApp group export, last month’s funder report: whatever you already keep, in whatever layout. Gemini works out what each file is and asks you when it isn’t sure. Code does every sum.</p>
+        </div>
+
+        <section class="tray" id="tray" aria-labelledby="tray-h">
+          <h2 class="sr-only" id="tray-h">Put in your files</h2>
+          <div class="tray__drop" id="drop">
+            <p class="tray__big">Drop files here</p>
+            <p class="tray__or">or <label class="tray__pick">choose files<input type="file" id="pick" multiple accept=".csv,.txt,.md,.tsv"></label></p>
+            <p class="tray__types">CSV, TXT or MD. Save Excel sheets as CSV.</p>
+          </div>
+          <div class="tray__sample">
+            <button type="button" class="go" id="use-sample">Use the sample month <span aria-hidden="true">→</span></button>
+            <p>Kadam Digital Trust, Nashik · August–October 2026 · 7 files · <a href="#sample-files" id="see-files">see the files</a></p>
+          </div>
+          <p class="tray__skip"><a href="report.html">Or skip ahead to the finished agenda</a></p>
+        </section>
+      </div>
+    </div>
+  </header>
+
+  <section class="band band--sheet own" id="own" hidden aria-labelledby="own-h">
+    <div class="wrap">
+      <div class="band__head">
+        <h2 id="own-h">What this browser can see in your files</h2>
+        <p>Read here on your computer. Nothing has been sent anywhere.</p>
+      </div>
+      <ul class="papers" id="own-list"></ul>
+      <div class="own__note">
+        <p><strong>This online demo can’t analyse your own files.</strong> It has no Gemini key on a server, and it shouldn’t: real learner records need a paid or no-training Gemini plan, or names removed first. To run it on your files, run the tool on your own computer with <code>python pipeline/run.py</code>.</p>
+        <button type="button" class="go" id="own-sample">Watch it work on the sample month instead <span aria-hidden="true">→</span></button>
+      </div>
+    </div>
+  </section>
+
+  <section class="band promises" aria-labelledby="prom-h">
+    <div class="wrap">
+      <div class="band__head band__head--side">
+        <h2 id="prom-h">What it promises</h2>
+        <p>The things a funder or a board could hold you to.</p>
+      </div>
+      <dl class="prom">
+        <div><dt>Gemini never types a number</dt><dd>It writes sentences with blanks, like <code>{{C1.2.pass_pct}}</code>. Code fills each blank from the data and checks it.</dd></div>
+        <div><dt>Small groups aren’t results</dt><dd>Fewer than 10 people is stamped “Too few to tell”, however striking it looks.</dd></div>
+        <div><dt>Missing stays missing</dt><dd>A centre with no skill checks shows as a gap, never as zero or a guess.</dd></div>
+        <div><dt>Patterns, not causes</dt><dd>Each finding comes with at least two possible reasons and one thing to try next.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="band band--sheet samplefiles" id="sample-files" aria-labelledby="sf-h">
+    <div class="wrap">
+      <div class="band__head band__head--side">
+        <h2 id="sf-h">The sample month</h2>
+        <p>Seven files, as messy as real ones: two centres keep paper records, names are spelled three ways, and some learners re-enrolled under a short name. All made up.</p>
+      </div>
+      <ul class="papers papers--sample" id="sample-list"></ul>
+    </div>
+  </section>
+
+  <footer class="band band--file">
+    <div class="wrap foot foot--start">
+      <p><strong>Everything here is fictional.</strong> Kadam Digital Trust, its people, centres and data were invented to build this prototype.</p>
+    </div>
+  </footer>
+</div>
+
+<!-- ============ 2. RUN: processing ============ -->
+<div id="view-run" hidden>
+  <header class="band band--file runhead">
+    <div class="wrap runhead__row">
+      <p class="mast__file">Programme Pulse <span class="label-fictional">Fictional NGO · made-up data</span></p>
+      <h1 class="runhead__title" id="run-title" tabindex="-1">Preparing the review for August–October 2026</h1>
+      <p class="runhead__replay" id="replay-note"></p>
+    </div>
+  </header>
+  <main class="band band--sheet run">
+    <div class="wrap run__grid">
+      <nav class="steps" aria-label="Progress">
+        <ol id="steps"></ol>
+        <div class="steps__ctl">
+          <button type="button" class="link-btn" id="skip">Skip to the end</button>
+        </div>
+      </nav>
+      <div class="log" id="log" aria-live="polite"></div>
+    </div>
+  </main>
+</div>
+
+<noscript><p class="noscript">This page needs JavaScript. The finished agenda is at <a href="report.html">report.html</a>.</p></noscript>
+<script src="../../results.js"></script>
+<script src="flow.js"></script>
+</body>
+</html>

@@ -1,0 +1,348 @@
+{
+ "model": "gemini-4-hydrogen",
+ "name": "read_map",
+ "prompt": "Programme: {\"organisation\": \"Kadam Digital Trust (fictional)\", \"programme\": \"Digital Saathi\", \"place\": \"Nashik, Maharashtra\", \"period\": \"August–October 2026\", \"description\": \"8-session smartphone course for adults aged 30–65, run in 4-week batches at 5 centres. Sessions on Tuesdays and Fridays.\", \"pass_rule\": {\"independent_tasks_needed\": 4, \"tasks_in_check\": 5, \"text\": \"A learner passes the skill check by doing at least 4 of the 5 tasks without help.\"}, \"min_sample\": 10, \"reader\": \"Meera Kulkarni, programme manager. Not technical. Reads this before the monthly review with facilitators.\", \"batches\": {\"1\": \"4–28 August 2026\", \"2\": \"1–25 September 2026\", \"3\": \"29 September–23 October 2026\"}, \"funder_report_period\": \"The August–September report covers batches 1 and 2.\"}\n\nThese files arrived this month. For each one you see a profile: columns, first rows and, for columns with\nfew distinct values, every distinct value with its count.\n\n[\n {\n  \"file\": \"attendance_headcounts.csv\",\n  \"type\": \"table\",\n  \"rows\": 48,\n  \"columns\": [\n   \"Centre\",\n   \"Batch\",\n   \"Session\",\n   \"Date\",\n   \"Present\"\n  ],\n  \"first_rows\": [\n   {\n    \"Centre\": \"Satpur\",\n    \"Batch\": \"1\",\n    \"Session\": \"1\",\n    \"Date\": \"04-08-2026\",\n    \"Present\": \"14\"\n   },\n   {\n    \"Centre\": \"Satpur\",\n    \"Batch\": \"1\",\n    \"Session\": \"2\",\n    \"Date\": \"07-08-2026\",\n    \"Present\": \"14\"\n   },\n   {\n    \"Centre\": \"Satpur\",\n    \"Batch\": \"1\",\n    \"Session\": \"3\",\n    \"Date\": \"11-08-2026\",\n    \"Present\": \"11\"\n   },\n   {\n    \"Centre\": \"Satpur\",\n    \"Batch\": \"1\",\n    \"Session\": \"4\",\n    \"Date\": \"14-08-2026\",\n    \"Present\": \"12\"\n   },\n   {\n    \"Centre\": \"Satpur\",\n    \"Batch\": \"1\",\n    \"Session\": \"5\",\n    \"Date\": \"18-08-2026\",\n    \"Present\": \"12\"\n   },\n   {\n    \"Centre\": \"Satpur\",\n    \"Batch\": \"1\",\n    \"Session\": \"6\",\n    \"Date\": \"21-08-2026\",\n    \"Present\": \"12\"\n   }\n  ],\n  \"column_values\": {\n   \"Centre\": {\n    \"Satpur\": 24,\n    \"Deolali\": 24\n   },\n   \"Batch\": {\n    \"1\": 16,\n    \"2\": 16,\n    \"3\": 16\n   },\n   \"Session\": {\n    \"1\": 6,\n    \"2\": 6,\n    \"3\": 6,\n    \"4\": 6,\n    \"5\": 6,\n    \"6\": 6,\n    \"7\": 6,\n    \"8\": 6\n   },\n   \"Date\": {\n    \"04-08-2026\": 2,\n    \"07-08-2026\": 2,\n    \"11-08-2026\": 2,\n    \"14-08-2026\": 2,\n    \"18-08-2026\": 2,\n    \"21-08-2026\": 2,\n    \"25-08-2026\": 2,\n    \"28-08-2026\": 2,\n    \"01-09-2026\": 2,\n    \"04-09-2026\": 2,\n    \"08-09-2026\": 2,\n    \"11-09-2026\": 2,\n    \"15-09-2026\": 2,\n    \"18-09-2026\": 2,\n    \"22-09-2026\": 2,\n    \"25-09-2026\": 2,\n    \"29-09-2026\": 2,\n    \"02-10-2026\": 2,\n    \"06-10-2026\": 2,\n    \"09-10-2026\": 2,\n    \"13-10-2026\": 2,\n    \"16-10-2026\": 2,\n    \"20-10-2026\": 2,\n    \"23-10-2026\": 2\n   },\n   \"Present\": {\n    \"12\": 10,\n    \"11\": 8,\n    \"14\": 6,\n    \"18\": 6,\n    \"cancelled\": 3,\n    \"13\": 3,\n    \"10\": 3,\n    \"8\": 3,\n    \"17\": 2,\n    \"16\": 1,\n    \"9\": 1,\n    \"19\": 1,\n    \"6\": 1\n   }\n  }\n },\n {\n  \"file\": \"attendance_register.csv\",\n  \"type\": \"table\",\n  \"rows\": 124,\n  \"columns\": [\n   \"Centre\",\n   \"Batch\",\n   \"Learner ID\",\n   \"Name\",\n   \"S1\",\n   \"S2\",\n   \"S3\",\n   \"S4\",\n   \"S5\",\n   \"S6\",\n   \"S7\",\n   \"S8\"\n  ],\n  \"first_rows\": [\n   {\n    \"Centre\": \"Panchavati\",\n    \"Batch\": \"1\",\n    \"Learner ID\": \"DS-0001\",\n    \"Name\": \"Sunita Pawar\",\n    \"S1\": \"P\",\n    \"S2\": \"P\",\n    \"S3\": \"P\",\n    \"S4\": \"A\",\n    \"S5\": \"A\",\n    \"S6\": \"A\",\n    \"S7\": \"A\",\n    \"S8\": \"A\"\n   },\n   {\n    \"Centre\": \"Panchavati\",\n    \"Batch\": \"1\",\n    \"Learner ID\": \"DS-0002\",\n    \"Name\": \"Mangal Shinde\",\n    \"S1\": \"P\",\n    \"S2\": \"P\",\n    \"S3\": \"P\",\n    \"S4\": \"P\",\n    \"S5\": \"P\",\n    \"S6\": \"P\",\n    \"S7\": \"P\",\n    \"S8\": \"P\"\n   },\n   {\n    \"Centre\": \"Panchavati\",\n    \"Batch\": \"1\",\n    \"Learner ID\": \"DS-0003\",\n    \"Name\": \"Mangal Thakare\",\n    \"S1\": \"P\",\n    \"S2\": \"P\",\n    \"S3\": \"P\",\n    \"S4\": \"P\",\n    \"S5\": \"P\",\n    \"S6\": \"P\",\n    \"S7\": \"P\",\n    \"S8\": \"P\"\n   },\n   {\n    \"Centre\": \"Panchavati\",\n    \"Batch\": \"1\",\n    \"Learner ID\": \"DS-0004\",\n    \"Name\": \"Farzana Shinde\",\n    \"S1\": \"P\",\n    \"S2\": \"P\",\n    \"S3\": \"P\",\n    \"S4\": \"A\",\n    \"S5\": \"A\",\n    \"S6\": \"A\",\n    \"S7\": \"P\",\n    \"S8\": \"P\"\n   },\n   {\n    \"Centre\": \"Panchavati\",\n    \"Batch\": \"1\",\n    \"Learner ID\": \"DS-0005\",\n    \"Name\": \"Mangal Chavan\",\n    \"S1\": \"P\",\n    \"S2\": \"P\",\n    \"S3\": \"P\",\n    \"S4\": \"P\",\n    \"S5\": \"A\",\n    \"S6\": \"P\",\n    \"S7\": \"P\",\n    \"S8\": \"P\"\n   },\n   {\n    \"Centre\": \"Panchavati\",\n    \"Batch\": \"1\",\n    \"Learner ID\": \"DS-0006\",\n    \"Name\": \"Mangal Bhosale\",\n    \"S1\": \"P\",\n    \"S2\": \"P\",\n    \"S3\": \"A\",\n    \"S4\": \"A\",\n    \"S5\": \"P\",\n    \"S6\": \"P\",\n    \"S7\": \"P\",\n    \"S8\": \"P\"\n   }\n  ],\n  \"column_values\": {\n   \"Centre\": {\n    \"Panchavati\": 62,\n    \"Cidco\": 42,\n    \"Ozar\": 20\n   },\n   \"Batch\": {\n    \"3\": 47,\n    \"2\": 42,\n    \"1\": 35\n   },\n   \"Learner ID\": {\n    \"distinct\": 124,\n    \"examples\": [\n     \"DS-0001\",\n     \"DS-0002\",\n     \"DS-0003\",\n     \"DS-0004\",\n     \"DS-0005\"\n    ]\n   },\n   \"Name\": {\n    \"distinct\": 124,\n    \"examples\": [\n     \"Sunita Pawar\",\n     \"Mangal Shinde\",\n     \"Mangal Thakare\",\n     \"Farzana Shinde\",\n     \"Mangal Chavan\"\n    ]\n   },\n   \"S1\": {\n    \"P\": 106,\n    \"A\": 18\n   },\n   \"S2\": {\n    \"P\": 114,\n    \"A\": 10\n   },\n   \"S3\": {\n    \"P\": 98,\n    \"A\": 26\n   },\n   \"S4\": {\n    \"P\": 92,\n    \"A\": 32\n   },\n   \"S5\": {\n    \"P\": 92,\n    \"A\": 32\n   },\n   \"S6\": {\n    \"P\": 89,\n    \"A\": 35\n   },\n   \"S7\": {\n    \"P\": 97,\n    \"A\": 27\n   },\n   \"S8\": {\n    \"P\": 99,\n    \"A\": 25\n   }\n  }\n },\n {\n  \"file\": \"enrolment_register.csv\",\n  \"type\": \"table\",\n  \"rows\": 220,\n  \"columns\": [\n   \"Learner ID\",\n   \"Name\",\n   \"Gender\",\n   \"Age\",\n   \"Phone (last 4)\",\n   \"Centre\",\n   \"Batch\",\n   \"Enrolled on\"\n  ],\n  \"first_rows\": [\n   {\n    \"Learner ID\": \"DS-0001\",\n    \"Name\": \"Sunita Pawar\",\n    \"Gender\": \"F\",\n    \"Age\": \"50\",\n    \"Phone (last 4)\": \"2471\",\n    \"Centre\": \"panchavati\",\n    \"Batch\": \"1\",\n    \"Enrolled on\": \"29-07-2026\"\n   },\n   {\n    \"Learner ID\": \"DS-0041\",\n    \"Name\": \"Vandana Patil\",\n    \"Gender\": \"F\",\n    \"Age\": \"60\",\n    \"Phone (last 4)\": \"6797\",\n    \"Centre\": \"Cidco\",\n    \"Batch\": \"1\",\n    \"Enrolled on\": \"29-07-2026\"\n   },\n   {\n    \"Learner ID\": \"DS-0044\",\n    \"Name\": \"Usha Shinde\",\n    \"Gender\": \"F\",\n    \"Age\": \"43\",\n    \"Phone (last 4)\": \"8201\",\n    \"Centre\": \"cidco\",\n    \"Batch\": \"1\",\n    \"Enrolled on\": \"29-07-2026\"\n   },\n   {\n    \"Learner ID\": \"DS-0046\",\n    \"Name\": \"Dattatray Kale\",\n    \"Gender\": \"M\",\n    \"Age\": \"41\",\n    \"Phone (last 4)\": \"8598\",\n    \"Centre\": \"Deolali\",\n    \"Batch\": \"1\",\n    \"Enrolled on\": \"29-07-2026\"\n   },\n   {\n    \"Learner ID\": \"DS-0059\",\n    \"Name\": \"Dilip Pawar\",\n    \"Gender\": \"M\",\n    \"Age\": \"57\",\n    \"Phone (last 4)\": \"2565\",\n    \"Centre\": \"OZAR\",\n    \"Batch\": \"1\",\n    \"Enrolled on\": \"29-07-2026\"\n   },\n   {\n    \"Learner ID\": \"DS-0002\",\n    \"Name\": \"Mangal Shinde\",\n    \"Gender\": \"F\",\n    \"Age\": \"64\",\n    \"Phone (last 4)\": \"1542\",\n    \"Centre\": \"Panchavati\",\n    \"Batch\": \"1\",\n    \"Enrolled on\": \"30-07-2026\"\n   }\n  ],\n  \"column_values\": {\n   \"Learner ID\": {\n    \"distinct\": 220,\n    \"examples\": [\n     \"DS-0001\",\n     \"DS-0041\",\n     \"DS-0044\",\n     \"DS-0046\",\n     \"DS-0059\"\n    ]\n   },\n   \"Name\": {\n    \"distinct\": 220,\n    \"examples\": [\n     \"Sunita Pawar\",\n     \"Vandana Patil\",\n     \"Usha Shinde\",\n     \"Dattatray Kale\",\n     \"Dilip Pawar\"\n    ]\n   },\n   \"Gender\": {\n    \"F\": 147,\n    \"M\": 73\n   },\n   \"Age\": {\n    \"distinct\": 36,\n    \"examples\": [\n     \"43\",\n     \"33\",\n     \"42\",\n     \"41\",\n     \"39\"\n    ]\n   },\n   \"Phone (last 4)\": {\n    \"distinct\": 202,\n    \"examples\": [\n     \"2471\",\n     \"1542\",\n     \"1029\",\n     \"6459\",\n     \"7246\"\n    ]\n   },\n   \"Centre\": {\n    \"Panchavati\": 46,\n    \"Satpur\": 39,\n    \"Deolali\": 32,\n    \"Cidco\": 28,\n    \"CIDCO Clubhouse\": 9,\n    \"Ozar\": 9,\n    \"Panchvati ctr\": 9,\n    \"SATPUR\": 9,\n    \"OZAR\": 7,\n    \"Devlali\": 7,\n    \"Satpur basti\": 6,\n    \"cidco\": 5,\n    \"panchavati\": 5,\n    \"Ozar GP\": 4,\n    \"Deolali camp\": 3,\n    \"PNV\": 2\n   },\n   \"Batch\": {\n    \"3\": 84,\n    \"2\": 74,\n    \"1\": 62\n   },\n   \"Enrolled on\": {\n    \"23-09-2026\": 20,\n    \"29-08-2026\": 19,\n    \"25-09-2026\": 16,\n    \"02-08-2026\": 16,\n    \"27-09-2026\": 14,\n    \"30-08-2026\": 13,\n    \"24-09-2026\": 13,\n    \"01-08-2026\": 12,\n    \"31-08-2026\": 12,\n    \"30-07-2026\": 11,\n    \"28-09-2026\": 11,\n    \"26-08-2026\": 11,\n    \"26-09-2026\": 10,\n    \"27-08-2026\": 10,\n    \"31-07-2026\": 9,\n    \"28-08-2026\": 9,\n    \"03-08-2026\": 9,\n    \"29-07-2026\": 5\n   }\n  }\n },\n {\n  \"file\": \"funder_report_aug-sep-2026.md\",\n  \"type\": \"text\",\n  \"lines\": 17,\n  \"first_lines\": [\n   \"# Digital Saathi: Quarterly Update (August–September 2026)\",\n   \"**Kadam Digital Trust, Nashik**\",\n   \"\",\n   \"## Highlights\",\n   \"- **136 people digitally empowered** across 5 centres in Nashik district\",\n   \"- 10 batches completed, with all 80 planned sessions delivered\",\n   \"- Learners can now make UPI payments independently and protect themselves from scam calls\",\n   \"- Strong community demand: Panchavati batches are full and growing\",\n   \"\",\n   \"## Story of change\",\n   \"\\\"Before, I had to ask my son every time I wanted to call my sister in Pune. Now I video call her myself.\\\" (learner, Cidco centre)\",\n   \"\",\n   \"## Next quarter\",\n   \"- Continue batches at all 5 centres\",\n   \"- Explore expansion to 3 new centres in Sinnar and Igatpuri\",\n   \"\",\n   \"*Prepared by Meera Kulkarni, Programme Manager*\"\n  ]\n },\n {\n  \"file\": \"skill_checks_form.csv\",\n  \"type\": \"table\",\n  \"rows\": 113,\n  \"columns\": [\n   \"Timestamp\",\n   \"Centre\",\n   \"Batch\",\n   \"Learner ID\",\n   \"Learner name\",\n   \"Video call\",\n   \"WhatsApp voice note and photo\",\n   \"UPI payment\",\n   \"Spot a scam\",\n   \"Govt service status\"\n  ],\n  \"first_rows\": [\n   {\n    \"Timestamp\": \"28/08/2026 17:58:50\",\n    \"Centre\": \"Panchavati\",\n    \"Batch\": \"1\",\n    \"Learner ID\": \"DS-0002\",\n    \"Learner name\": \"Mangal Shinde\",\n    \"Video call\": \"Done independently\",\n    \"WhatsApp voice note and photo\": \"Done independently\",\n    \"UPI payment\": \"Done independently\",\n    \"Spot a scam\": \"Done independently\",\n    \"Govt service status\": \"Done with help\"\n   },\n   {\n    \"Timestamp\": \"28/08/2026 17:18:48\",\n    \"Centre\": \"Panchavati\",\n    \"Batch\": \"1\",\n    \"Learner ID\": \"DS-0003\",\n    \"Learner name\": \"Mangal Thakare\",\n    \"Video call\": \"Done independently\",\n    \"WhatsApp voice note and photo\": \"Done independently\",\n    \"UPI payment\": \"Done independently\",\n    \"Spot a scam\": \"Done independently\",\n    \"Govt service status\": \"Done independently\"\n   },\n   {\n    \"Timestamp\": \"28/08/2026 19:59:48\",\n    \"Centre\": \"Panchavati\",\n    \"Batch\": \"1\",\n    \"Learner ID\": \"DS-0004\",\n    \"Learner name\": \"Farzana Shinde\",\n    \"Video call\": \"Done independently\",\n    \"WhatsApp voice note and photo\": \"Done independently\",\n    \"UPI payment\": \"Done independently\",\n    \"Spot a scam\": \"Done independently\",\n    \"Govt service status\": \"Done independently\"\n   },\n   {\n    \"Timestamp\": \"28/08/2026 16:14:41\",\n    \"Centre\": \"Panchavati\",\n    \"Batch\": \"1\",\n    \"Learner ID\": \"DS-0005\",\n    \"Learner name\": \"Mangal Chavan\",\n    \"Video call\": \"Done independently\",\n    \"WhatsApp voice note and photo\": \"Done independently\",\n    \"UPI payment\": \"Done independently\",\n    \"Spot a scam\": \"Done independently\",\n    \"Govt service status\": \"Done with help\"\n   },\n   {\n    \"Timestamp\": \"28/08/2026 17:56:14\",\n    \"Centre\": \"Panchavati\",\n    \"Batch\": \"1\",\n    \"Learner ID\": \"DS-0006\",\n    \"Learner name\": \"Mangal Bhosale\",\n    \"Video call\": \"Done independently\",\n    \"WhatsApp voice note and photo\": \"Done independently\",\n    \"UPI payment\": \"Done independently\",\n    \"Spot a scam\": \"Done with help\",\n    \"Govt service status\": \"Not done\"\n   },\n   {\n    \"Timestamp\": \"28/08/2026 19:54:23\",\n    \"Centre\": \"Panchavati\",\n    \"Batch\": \"1\",\n    \"Learner ID\": \"DS-0007\",\n    \"Learner name\": \"Balu Ahire\",\n    \"Video call\": \"Done independently\",\n    \"WhatsApp voice note and photo\": \"Done independently\",\n    \"UPI payment\": \"Done independently\",\n    \"Spot a scam\": \"Done independently\",\n    \"Govt service status\": \"Done independently\"\n   }\n  ],\n  \"column_values\": {\n   \"Timestamp\": {\n    \"distinct\": 113,\n    \"examples\": [\n     \"28/08/2026 17:58:50\",\n     \"28/08/2026 17:18:48\",\n     \"28/08/2026 19:59:48\",\n     \"28/08/2026 16:14:41\",\n     \"28/08/2026 17:56:14\"\n    ]\n   },\n   \"Centre\": {\n    \"Panchavati\": 54,\n    \"Cidco\": 39,\n    \"Ozar\": 20\n   },\n   \"Batch\": {\n    \"3\": 45,\n    \"2\": 37,\n    \"1\": 31\n   },\n   \"Learner ID\": {\n    \"distinct\": 113,\n    \"examples\": [\n     \"DS-0002\",\n     \"DS-0003\",\n     \"DS-0004\",\n     \"DS-0005\",\n     \"DS-0006\"\n    ]\n   },\n   \"Learner name\": {\n    \"distinct\": 113,\n    \"examples\": [\n     \"Mangal Shinde\",\n     \"Mangal Thakare\",\n     \"Farzana Shinde\",\n     \"Mangal Chavan\",\n     \"Mangal Bhosale\"\n    ]\n   },\n   \"Video call\": {\n    \"Done independently\": 94,\n    \"Not done\": 13,\n    \"Done with help\": 6\n   },\n   \"WhatsApp voice note and photo\": {\n    \"Done independently\": 89,\n    \"Not done\": 13,\n    \"Done with help\": 11\n   },\n   \"UPI payment\": {\n    \"Done independently\": 76,\n    \"Done with help\": 21,\n    \"Not done\": 16\n   },\n   \"Spot a scam\": {\n    \"Done independently\": 83,\n    \"Not done\": 17,\n    \"Done with help\": 13\n   },\n   \"Govt service status\": {\n    \"Done independently\": 77,\n    \"Done with help\": 24,\n    \"Not done\": 12\n   }\n  }\n },\n {\n  \"file\": \"skill_checks_paper.csv\",\n  \"type\": \"table\",\n  \"rows\": 72,\n  \"columns\": [\n   \"Centre\",\n   \"Batch\",\n   \"Date\",\n   \"Name\",\n   \"T1 video call\",\n   \"T2 whatsapp\",\n   \"T3 UPI\",\n   \"T4 scam\",\n   \"T5 govt\",\n   \"Remarks\"\n  ],\n  \"first_rows\": [\n   {\n    \"Centre\": \"Satpur\",\n    \"Batch\": \"1\",\n    \"Date\": \"28/8\",\n    \"Name\": \"V. Borse\",\n    \"T1 video call\": \"H\",\n    \"T2 whatsapp\": \"P\",\n    \"T3 UPI\": \"F\",\n    \"T4 scam\": \"P\",\n    \"T5 govt\": \"P\",\n    \"Remarks\": \"UPI done on my phone (her phone no balance)\"\n   },\n   {\n    \"Centre\": \"Satpur\",\n    \"Batch\": \"1\",\n    \"Date\": \"28/8\",\n    \"Name\": \"Savita Mali\",\n    \"T1 video call\": \"P\",\n    \"T2 whatsapp\": \"P\",\n    \"T3 UPI\": \"P\",\n    \"T4 scam\": \"P\",\n    \"T5 govt\": \"P\",\n    \"Remarks\": \"scam q - confused\"\n   },\n   {\n    \"Centre\": \"Satpur\",\n    \"Batch\": \"1\",\n    \"Date\": \"28/8\",\n    \"Name\": \"CHHAYA THAKARE\",\n    \"T1 video call\": \"F\",\n    \"T2 whatsapp\": \"P\",\n    \"T3 UPI\": \"H\",\n    \"T4 scam\": \"F\",\n    \"T5 govt\": \"F\",\n    \"Remarks\": \"beta helps at home\"\n   },\n   {\n    \"Centre\": \"Satpur\",\n    \"Batch\": \"1\",\n    \"Date\": \"28/8\",\n    \"Name\": \"Sunil Khairnar\",\n    \"T1 video call\": \"F\",\n    \"T2 whatsapp\": \"P\",\n    \"T3 UPI\": \"H\",\n    \"T4 scam\": \"H\",\n    \"T5 govt\": \"F\",\n    \"Remarks\": \"beta helps at home\"\n   },\n   {\n    \"Centre\": \"Satpur\",\n    \"Batch\": \"1\",\n    \"Date\": \"28/8\",\n    \"Name\": \"Anita Pathan\",\n    \"T1 video call\": \"P\",\n    \"T2 whatsapp\": \"P\",\n    \"T3 UPI\": \"P\",\n    \"T4 scam\": \"P\",\n    \"T5 govt\": \"P\",\n    \"Remarks\": \"UPI done on my phone (her phone no balance)\"\n   },\n   {\n    \"Centre\": \"Satpur\",\n    \"Batch\": \"1\",\n    \"Date\": \"28/8\",\n    \"Name\": \"Anita Gaikwad\",\n    \"T1 video call\": \"P\",\n    \"T2 whatsapp\": \"P\",\n    \"T3 UPI\": \"F\",\n    \"T4 scam\": \"P\",\n    \"T5 govt\": \"P\",\n    \"Remarks\": \"very confident\"\n   }\n  ],\n  \"column_values\": {\n   \"Centre\": {\n    \"Deolali\": 38,\n    \"Satpur\": 34\n   },\n   \"Batch\": {\n    \"3\": 37,\n    \"1\": 22,\n    \"2\": 13\n   },\n   \"Date\": {\n    \"23/10\": 37,\n    \"28/8\": 22,\n    \"25/9\": 13\n   },\n   \"Name\": {\n    \"distinct\": 72,\n    \"examples\": [\n     \"V. Borse\",\n     \"Savita Mali\",\n     \"CHHAYA THAKARE\",\n     \"Sunil Khairnar\",\n     \"Anita Pathan\"\n    ]\n   },\n   \"T1 video call\": {\n    \"P\": 56,\n    \"F\": 9,\n    \"H\": 7\n   },\n   \"T2 whatsapp\": {\n    \"P\": 50,\n    \"F\": 12,\n    \"H\": 10\n   },\n   \"T3 UPI\": {\n    \"P\": 35,\n    \"F\": 20,\n    \"H\": 17\n   },\n   \"T4 scam\": {\n    \"P\": 42,\n    \"H\": 16,\n    \"F\": 14\n   },\n   \"T5 govt\": {\n    \"P\": 44,\n    \"F\": 16,\n    \"H\": 12\n   },\n   \"Remarks\": {\n    \"\": 34,\n    \"very confident\": 8,\n    \"scam q - confused\": 8,\n    \"needs reading glasses\": 6,\n    \"beta helps at home\": 6,\n    \"slow but tries\": 6,\n    \"UPI done on my phone (her phone no balance)\": 4\n   }\n  }\n },\n {\n  \"file\": \"whatsapp_facilitators.txt\",\n  \"type\": \"text\",\n  \"lines\": 169,\n  \"first_lines\": [\n   \"03/08/26, 10:05 am - Meera Kulkarni: Namaskar sagle 🙏 Udya pasun navin batches suru. Pratyek session nantar attendance cha photo ithe taka please.\",\n   \"03/08/26, 10:20 am - Rahul (Coordinator): Satpur ani Deolali register paper var ahe, photo pathva. Baki sheet madhe bhara.\",\n   \"04/08/26, 8:06 am - Sunanda Tai PNV: <Media omitted>\",\n   \"04/08/26, 8:49 am - Sunanda Tai PNV: <Media omitted>\",\n   \"04/08/26, 5:27 pm - Shabana Deolali: Session 1 ho gaya, 10 present the\",\n   \"04/08/26, 6:45 pm - Sunanda Tai PNV: Batch 1 - 16 present aaj\",\n   \"04/08/26, 7:09 pm - Vaishali Tai Ozar: aaj 4 hajar. phone basics shikavla\",\n   \"04/08/26, 7:56 pm - Rekha Cidco: <Media omitted>\",\n   \"04/08/26, 7:57 pm - Rekha Cidco: 12 present. phone basics went well\",\n   \"07/08/26, 6:13 pm - Shabana Deolali: <Media omitted>\",\n   \"07/08/26, 6:14 pm - Shabana Deolali: aaj 12 aaye the. sab ne video call try kiya\",\n   \"07/08/26, 6:52 pm - Ganga Tai Satpur: aaj 14 hajar. video call shikavla\",\n   \"07/08/26, 7:43 pm - Vaishali Tai Ozar: <Media omitted>\",\n   \"07/08/26, 7:44 pm - Vaishali Tai Ozar: Session 2 zala. 4 lok hote\",\n   \"07/08/26, 7:59 pm - Sunanda Tai PNV: aaj 15 hajar. video call shikavla\",\n   \"07/08/26, 7:59 pm - Meera Kulkarni: Great work 🙏\",\n   \"10/08/26, 8:09 am - Vaishali Tai Ozar: <Media omitted>\",\n   \"10/08/26, 9:11 am - Vaishali Tai Ozar: <Media omitted>\",\n   \"11/08/26, 6:08 pm - Sunanda Tai PNV: Aaj 13 jan aale 👍\",\n   \"11/08/26, 6:41 pm - Vaishali Tai Ozar: <Media omitted>\",\n   \"11/08/26, 6:42 pm - Vaishali Tai Ozar: Session 3 zala. 5 lok hote\",\n   \"11/08/26, 6:46 pm - Meera Kulkarni: 👍\",\n   \"14/08/26, 7:41 am - Rahul (Coordinator): <Media omitted>\",\n   \"14/08/26, 7:58 am - Vaishali Tai Ozar: <Media omitted>\",\n   \"14/08/26, 9:06 am - Rahul (Coordinator): Good morning 🌸\",\n   \"14/08/26, 9:37 am - Vaishali Tai Ozar: <Media omitted>\",\n   \"14/08/26, 5:29 pm - Sunanda Tai PNV: <Media omitted>\",\n   \"14/08/26, 5:30 pm - Sunanda Tai PNV: 11 lok aale, voice note and photos cha practice kela\",\n   \"14/08/26, 5:38 pm - Rekha Cidco: <Media omitted>\",\n   \"14/08/26, 5:39 pm - Rekha Cidco: Today 9 present\",\n   \"14/08/26, 6:07 pm - Ganga Tai Satpur: <Media omitted>\",\n   \"14/08/26, 6:08 pm - Ganga Tai Satpur: Session 4 zala. 12 lok hote\",\n   \"18/08/26, 3:10 pm - Shabana Deolali: Aaj light nahi hai poore area me, session cancel 😔 Friday ko lenge\",\n   \"21/08/26, 5:34 pm - Shabana Deolali: <Media omitted>\",\n   \"21/08/26, 5:35 pm - Shabana Deolali: 6 log the aaj, UPI practice sikhaya\",\n   \"21/08/26, 6:23 pm - Vaishali Tai Ozar: 4 lok aale, UPI practice cha practice kela\",\n   \"24/08/26, 8:00 am - Rahul (Coordinator): <Media omitted>\",\n   \"24/08/26, 8:54 am - Rahul (Coordinator): Good morning all\",\n   \"25/08/26, 5:52 pm - Ganga Tai Satpur: Aaj 12 jan aale 👍\",\n   \"25/08/26, 5:57 pm - Shabana Deolali: Session 7 ho gaya, 8 present the\"\n  ]\n }\n]\n\n\nWrite a DATA MAP as JSON with exactly this shape:\n{\n \"files\": [{\n    \"file\": \"<file name>\",\n    \"kind\": one of ['enrolment', 'attendance_per_learner', 'attendance_headcount', 'skill_check', 'chat', 'report', 'other'],\n    \"description\": \"<one plain-language sentence for a non-technical manager>\",\n    \"columns\": [{\"column\": \"<exact column name>\", \"role\": one of ['learner_id', 'name', 'gender', 'age', 'phone', 'centre', 'batch', 'enrol_date', 'session', 'date', 'present_count', 'timestamp', 'remarks']}],\n    \"session_columns\": [\"<exact column names that each hold one session's attendance, in session order>\"],\n    \"task_columns\": [{\"column\": \"<exact column name>\", \"task\": \"<short task name>\"}],\n    \"values\": [{\"raw\": \"<exact cell value>\", \"meaning\": one of ['present', 'absent', 'cancelled', 'independent', 'with_help', 'not_done']}],\n    \"date_format\": \"<python strptime format of the main date column, or null>\"\n }],\n \"centres\": [{\"name\": \"<canonical centre name>\", \"aliases\": [\"<every other exact spelling seen>\"]}],\n \"questions\": [{\"id\": \"q1\", \"question\": \"<question for the manager, plain language>\",\n                 \"best_guess\": \"<what you will assume if they agree>\"}]\n}\n\nRules:\n- kind \"attendance_per_learner\": one row per learner, one column per session. List those in session_columns\n  and map every attendance code in \"values\" (present / absent / cancelled).\n- kind \"attendance_headcount\": one row per session with a count of people present. If the count column can\n  also say a session was cancelled, map that value to \"cancelled\".\n- kind \"skill_check\": one column per task. List them in task_columns, and map every result code in\n  \"values\" (independent / with_help / not_done).\n- Leave session_columns, task_columns and values empty when they don't apply.\n- Use only roles that exist in that file. \"batch\" is the batch or cohort number; \"session\" is a session number.\n- Centres: include every spelling of every centre you see in any file, matching case exactly as written.\n- Ask a question for every mapping you are less than sure about (codes, merged centre names, which file\n  is which). Keep questions short and answerable with yes/no. 2 to 6 questions is typical.\n",
+ "response": {
+  "files": [
+   {
+    "file": "attendance_headcounts.csv",
+    "kind": "attendance_headcount",
+    "description": "Total number of learners present at each session for Satpur and Deolali centres, including cancelled sessions.",
+    "columns": [
+     {
+      "column": "Centre",
+      "role": "centre"
+     },
+     {
+      "column": "Batch",
+      "role": "batch"
+     },
+     {
+      "column": "Session",
+      "role": "session"
+     },
+     {
+      "column": "Date",
+      "role": "date"
+     },
+     {
+      "column": "Present",
+      "role": "present_count"
+     }
+    ],
+    "session_columns": [],
+    "task_columns": [],
+    "values": [
+     {
+      "raw": "cancelled",
+      "meaning": "cancelled"
+     }
+    ],
+    "date_format": "%d-%m-%Y"
+   },
+   {
+    "file": "attendance_register.csv",
+    "kind": "attendance_per_learner",
+    "description": "Session-by-session attendance register for individual learners at Panchavati, Cidco, and Ozar centres.",
+    "columns": [
+     {
+      "column": "Centre",
+      "role": "centre"
+     },
+     {
+      "column": "Batch",
+      "role": "batch"
+     },
+     {
+      "column": "Learner ID",
+      "role": "learner_id"
+     },
+     {
+      "column": "Name",
+      "role": "name"
+     }
+    ],
+    "session_columns": [
+     "S1",
+     "S2",
+     "S3",
+     "S4",
+     "S5",
+     "S6",
+     "S7",
+     "S8"
+    ],
+    "task_columns": [],
+    "values": [
+     {
+      "raw": "P",
+      "meaning": "present"
+     },
+     {
+      "raw": "A",
+      "meaning": "absent"
+     }
+    ],
+    "date_format": null
+   },
+   {
+    "file": "enrolment_register.csv",
+    "kind": "enrolment",
+    "description": "Master list of all 220 enrolled learners across all five centres with their demographics, phone digits, batch, and enrolment date.",
+    "columns": [
+     {
+      "column": "Learner ID",
+      "role": "learner_id"
+     },
+     {
+      "column": "Name",
+      "role": "name"
+     },
+     {
+      "column": "Gender",
+      "role": "gender"
+     },
+     {
+      "column": "Age",
+      "role": "age"
+     },
+     {
+      "column": "Phone (last 4)",
+      "role": "phone"
+     },
+     {
+      "column": "Centre",
+      "role": "centre"
+     },
+     {
+      "column": "Batch",
+      "role": "batch"
+     },
+     {
+      "column": "Enrolled on",
+      "role": "enrol_date"
+     }
+    ],
+    "session_columns": [],
+    "task_columns": [],
+    "values": [],
+    "date_format": "%d-%m-%Y"
+   },
+   {
+    "file": "funder_report_aug-sep-2026.md",
+    "kind": "report",
+    "description": "Quarterly narrative update prepared for the funder covering August and September 2026.",
+    "columns": [],
+    "session_columns": [],
+    "task_columns": [],
+    "values": [],
+    "date_format": null
+   },
+   {
+    "file": "skill_checks_form.csv",
+    "kind": "skill_check",
+    "description": "End-of-batch skill check results submitted via online form for learners at Panchavati, Cidco, and Ozar centres.",
+    "columns": [
+     {
+      "column": "Timestamp",
+      "role": "timestamp"
+     },
+     {
+      "column": "Centre",
+      "role": "centre"
+     },
+     {
+      "column": "Batch",
+      "role": "batch"
+     },
+     {
+      "column": "Learner ID",
+      "role": "learner_id"
+     },
+     {
+      "column": "Learner name",
+      "role": "name"
+     }
+    ],
+    "session_columns": [],
+    "task_columns": [
+     {
+      "column": "Video call",
+      "task": "Video call"
+     },
+     {
+      "column": "WhatsApp voice note and photo",
+      "task": "WhatsApp voice note and photo"
+     },
+     {
+      "column": "UPI payment",
+      "task": "UPI payment"
+     },
+     {
+      "column": "Spot a scam",
+      "task": "Spot a scam"
+     },
+     {
+      "column": "Govt service status",
+      "task": "Govt service status"
+     }
+    ],
+    "values": [
+     {
+      "raw": "Done independently",
+      "meaning": "independent"
+     },
+     {
+      "raw": "Done with help",
+      "meaning": "with_help"
+     },
+     {
+      "raw": "Not done",
+      "meaning": "not_done"
+     }
+    ],
+    "date_format": "%d/%m/%Y %H:%M:%S"
+   },
+   {
+    "file": "skill_checks_paper.csv",
+    "kind": "skill_check",
+    "description": "End-of-batch skill check results typed up from paper sheets for Satpur and Deolali centres, recorded without learner IDs.",
+    "columns": [
+     {
+      "column": "Centre",
+      "role": "centre"
+     },
+     {
+      "column": "Batch",
+      "role": "batch"
+     },
+     {
+      "column": "Date",
+      "role": "date"
+     },
+     {
+      "column": "Name",
+      "role": "name"
+     },
+     {
+      "column": "Remarks",
+      "role": "remarks"
+     }
+    ],
+    "session_columns": [],
+    "task_columns": [
+     {
+      "column": "T1 video call",
+      "task": "Video call"
+     },
+     {
+      "column": "T2 whatsapp",
+      "task": "WhatsApp voice note and photo"
+     },
+     {
+      "column": "T3 UPI",
+      "task": "UPI payment"
+     },
+     {
+      "column": "T4 scam",
+      "task": "Spot a scam"
+     },
+     {
+      "column": "T5 govt",
+      "task": "Govt service status"
+     }
+    ],
+    "values": [
+     {
+      "raw": "P",
+      "meaning": "independent"
+     },
+     {
+      "raw": "H",
+      "meaning": "with_help"
+     },
+     {
+      "raw": "F",
+      "meaning": "not_done"
+     }
+    ],
+    "date_format": "%d/%m"
+   },
+   {
+    "file": "whatsapp_facilitators.txt",
+    "kind": "chat",
+    "description": "WhatsApp group chat messages where facilitators and the coordinator report daily attendance counts, topics taught, and cancelled sessions.",
+    "columns": [],
+    "session_columns": [],
+    "task_columns": [],
+    "values": [],
+    "date_format": null
+   }
+  ],
+  "centres": [
+   {
+    "name": "Panchavati",
+    "aliases": [
+     "Panchvati ctr",
+     "panchavati",
+     "PNV"
+    ]
+   },
+   {
+    "name": "Satpur",
+    "aliases": [
+     "SATPUR",
+     "Satpur basti"
+    ]
+   },
+   {
+    "name": "Deolali",
+    "aliases": [
+     "Devlali",
+     "Deolali camp"
+    ]
+   },
+   {
+    "name": "Cidco",
+    "aliases": [
+     "CIDCO Clubhouse",
+     "cidco"
+    ]
+   },
+   {
+    "name": "Ozar",
+    "aliases": [
+     "OZAR",
+     "Ozar GP"
+    ]
+   }
+  ],
+  "questions": [
+   {
+    "id": "q1",
+    "question": "In the paper skill check sheet (skill_checks_paper.csv), does 'P' mean done independently, 'H' mean done with help, and 'F' mean not done?",
+    "best_guess": "Yes: P means independent, H means with help, and F means not done."
+   },
+   {
+    "id": "q2",
+    "question": "Are names like 'PNV', 'Panchvati ctr', 'CIDCO Clubhouse', 'Satpur basti', 'Deolali camp', and 'Ozar GP' in the enrolment list just alternate spellings for the 5 main centres, rather than separate locations?",
+    "best_guess": "Yes, they refer to the same 5 centres and should be grouped under Panchavati, Cidco, Satpur, Deolali, and Ozar."
+   },
+   {
+    "id": "q3",
+    "question": "Are Satpur and Deolali intentionally tracked only in the headcount sheet (attendance_headcounts.csv) and paper skill checks (skill_checks_paper.csv), while Panchavati, Cidco, and Ozar are tracked in the per-learner register and online form?",
+    "best_guess": "Yes, the two sets of files cover separate centres with no overlap."
+   },
+   {
+    "id": "q4",
+    "question": "In attendance_headcounts.csv, when a session's Present count says 'cancelled', should that session be excluded from average attendance calculations because it did not take place?",
+    "best_guess": "Yes, treat 'cancelled' as a cancelled session rather than zero attendance."
+   },
+   {
+    "id": "q5",
+    "question": "In skill_checks_paper.csv, when a learner has 'F' for UPI with the remark 'UPI done on my phone (her phone no balance)', should that still count as not done independently?",
+    "best_guess": "Yes, keep the recorded 'F' result as not done independently."
+   }
+  ]
+ }
+}

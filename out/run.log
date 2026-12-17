@@ -1,0 +1,28 @@
+
+▸ 1. Reading the files (Gemini)
+  attendance_headcounts.csv: attendance_headcount
+  attendance_register.csv: attendance_per_learner
+  enrolment_register.csv: enrolment
+  funder_report_aug-sep-2026.md: report
+  skill_checks_form.csv: skill_check
+  skill_checks_paper.csv: skill_check
+  whatsapp_facilitators.txt: chat
+
+▸    Questions for the programme lead
+
+▸ 2. Cleaning (code) + WhatsApp events (Gemini)
+  16 repeat learners linked, 71 paper results matched by name, 1 issues, 24 events
+
+▸ 3. Analysing: fixed core (code) + exploration (Gemini plans, code runs)
+  21 queries
+
+▸ 4. Writing (Gemini, placeholders only)
+    [write_findings] gemini-4-hydrogen error (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is cur…); waiting 5s
+    [write_findings] gemini-4-hydrogen error (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is cur…); waiting 5s
+    [write_findings] gemini-4-hydrogen error (Server disconnected without sending a response.…); waiting 5s
+    [write_findings] gemini-4-hydrogen error (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is cur…); waiting 5s
+    [write_findings] gemini-4-hydrogen error (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is cur…); waiting 5s
+    [write_findings] gemini-4-hydrogen error (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is cur…); waiting 5s
+    [write_findings] giving up on gemini-4-hydrogen
+    [write_findings] gemini-3.8-flash error (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is cur…); waiting 5s
+    [write_findings] gemini-3.8-flash error (503 UNAVAILABLE. {'error': {'code': 503, 'message': 'This model is cur…); waiting 5s

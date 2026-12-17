@@ -1,0 +1,2 @@
+*{box-sizing:border-box}body{margin:0}p,h1,h2,h3{margin:0}
+.lbl{position:fixed;right:12px;bottom:12px;font:600 12px system-ui;background:#0008;color:#fff;padding:4px 8px;border-radius:4px;z-index:9}

@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Programme Pulse · Kadam Digital Trust</title>
+<meta name="description" content="Kadam Digital Trust's monthly review tool for Digital Saathi: put in the centres' records, get the agenda for the review meeting. Every number checked by code.">
+<meta name="theme-color" content="#f7f3eb">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M2 20c8-4 12 4 20-1s8-3 8-3' fill='none' stroke='%23387790' stroke-width='3' stroke-linecap='round'/%3E%3Ccircle cx='12' cy='11' r='5' fill='%23a23b19'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;500;600;700&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="pulse.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="bar">
+  <a class="bar__org" href="#/" aria-label="Programme Pulse home">
+    <svg class="bar__mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M2 21c8-4 12 4 20-1s8-3 8-3" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/><circle cx="12" cy="11" r="4.5" fill="var(--red)"/></svg>
+    <span><b id="org-name">Kadam Digital Trust</b><small id="org-prog">Digital Saathi · Programme Pulse</small></span>
+  </a>
+  <nav class="bar__nav" aria-label="Main">
+    <a href="#/" data-nav="home">Reviews</a>
+    <a href="#/new" data-nav="new">New<span class="long"> review</span></a>
+    <a href="#/help" data-nav="help">Help</a>
+  </nav>
+  <span class="bar__mode" id="mode" hidden></span>
+</header>
+
+<main id="main">
+  <!-- the field sheet: map + margin; every view draws into it -->
+  <section class="sheet" id="sheet" aria-labelledby="view-title">
+    <div class="map" id="map">
+      <div class="map__head">
+        <h1 id="view-title" tabindex="-1">Programme Pulse</h1>
+        <p id="view-sub"></p>
+      </div>
+      <svg class="map__ground" viewBox="0 0 1000 620" preserveAspectRatio="none" aria-hidden="true">
+        <path class="road" d="M545 205 C 640 170, 760 140, 860 92"/>
+        <path class="road" d="M545 205 C 600 320, 660 410, 720 470"/>
+        <path class="river" d="M-10 262 C 110 236, 210 300, 330 280 S 470 222, 560 238 S 760 300, 860 266 S 960 240, 1010 250"/>
+      </svg>
+      <p class="map__river" aria-hidden="true">Godavari</p>
+      <p class="map__note">Schematic · not to scale</p>
+      <div class="map__ctrs" id="ctrs"></div>
+    </div>
+    <ul class="ctr-list" id="ctr-list" aria-label="Centres"></ul>
+    <aside class="margin" id="margin" aria-live="polite"></aside>
+  </section>
+  <div id="below"></div>
+</main>
+
+<footer class="foot">
+  <p><b>Kadam Digital Trust is a fictional organisation.</b> Its people, centres and records were made up to build this tool. Any likeness to a real organisation is unintended.</p>
+  <p id="foot-run"></p>
+  <p><button type="button" class="linkish" data-tech-toggle aria-pressed="false">Show technical details</button><span class="tech-only"> · Earlier designs: <a href="earlier/v3/report.html">review agenda</a> · <a href="earlier/v2/">quiet file</a> · <a href="earlier/v1/">violet stamp</a></span></p>
+</footer>
+
+<dialog class="insp" id="insp" aria-labelledby="insp-title">
+  <div class="insp__in">
+    <header class="insp__head"><h2 id="insp-title">Evidence</h2><button type="button" class="btn btn--quiet" data-close>Close</button></header>
+    <div class="insp__body" id="insp-body"></div>
+  </div>
+</dialog>
+
+<noscript><p class="noscript">Programme Pulse needs JavaScript to read and draw the records.</p></noscript>
+<script src="org.js"></script>
+<script src="results.js"></script>
+<script src="pulse.js"></script>
+</body>
+</html>

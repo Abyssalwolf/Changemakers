@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Programme Pulse · Digital Saathi (fictional)</title>
+<meta name="description" content="The monthly review agenda for a fictional NGO programme. Every number is traced to the data by code.">
+<meta name="theme-color" content="#e9dcc6">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='7' width='26' height='18' rx='2' fill='none' stroke='%23632bab' stroke-width='3' transform='rotate(-8 16 16)'/%3E%3Cpath d='M10 16l4 4 8-8' fill='none' stroke='%23632bab' stroke-width='3' stroke-linecap='round' transform='rotate(-8 16 16)'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wdth,wght@0,75..100,400..700;1,75..100,400..700&family=Tiro+Devanagari+Marathi&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="ink" x="-10%" y="-10%" width="120%" height="120%">
+    <feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="3" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="1.1" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</svg>
+
+<a class="skip" href="#agenda">Skip to the agenda</a>
+<div id="fixture-band" hidden></div>
+
+<header class="band band--file mast" id="top">
+  <div class="wrap">
+    <p class="mast__file"><span id="org"></span> · <span id="prog"></span> <a class="mast__home" href="./">Start a new month</a></p>
+    <div class="mast__grid">
+      <div>
+        <div class="mast__titlerow">
+          <h1 class="mast__title">Programme Pulse</h1>
+          <span class="label-fictional">Fictional NGO · made-up data</span>
+        </div>
+        <p class="mast__sub"><span lang="mr">कार्यक्रमाची नाडी</span> · Monthly review · <span id="period"></span></p>
+        <p class="mast__summary" id="summary">Loading the file…</p>
+      </div>
+      <div class="mast__stamp" id="cover-stamp"></div>
+    </div>
+    <nav class="contents" aria-label="On this page">
+      <a href="#agenda">To discuss <b id="n-agenda"></b></a>
+      <a href="#also">Also this month <b id="n-also"></b></a>
+      <a href="#watch">Watch list <b id="n-watch"></b></a>
+      <a href="#funder">Funder report</a>
+      <a href="#annexure">Back of the file</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="band band--sheet agenda" id="agenda" aria-labelledby="h-agenda">
+    <div class="wrap">
+      <div class="band__head">
+        <h2 id="h-agenda">To discuss at this review</h2>
+        <p>Ranked by how much each one deserves a conversation. None of them proves a cause; each comes with possible reasons and one thing to try.</p>
+      </div>
+      <ol class="agenda__list" id="agenda-list"></ol>
+    </div>
+  </section>
+
+  <section class="band also" id="also" aria-labelledby="h-also">
+    <div class="wrap">
+      <div class="band__head band__head--side">
+        <h2 id="h-also">Also this month</h2>
+        <p>Worth knowing, lower priority for the meeting.</p>
+      </div>
+      <div class="also__grid" id="also-list"></div>
+    </div>
+  </section>
+
+  <section class="band band--pink watch" id="watch" aria-labelledby="h-watch">
+    <div class="wrap">
+      <div class="band__head band__head--side">
+        <h2 id="h-watch">Watch list</h2>
+        <p>Things we can’t tell yet: too few people, or data that’s missing. Don’t report these as results.</p>
+      </div>
+      <ul class="watch__list" id="watch-list"></ul>
+    </div>
+  </section>
+
+  <section class="band band--sheet funder" id="funder" aria-labelledby="h-funder">
+    <div class="wrap">
+      <div class="band__head">
+        <h2 id="h-funder">The funder report, checked</h2>
+        <p>Last report’s claims beside what the data supports, with wording you can use instead.</p>
+      </div>
+      <div class="ftable" id="funder-list" role="table" aria-label="Funder report claims checked against the data"></div>
+    </div>
+  </section>
+
+  <section class="band band--file back" id="annexure" aria-label="Back of the file">
+    <div class="wrap">
+      <details class="fold">
+        <summary><h2>Annexure</h2><span>What came in, what the tool fixed, and the checks it ran</span></summary>
+        <div class="annexure" id="annex"></div>
+      </details>
+      <details class="fold" id="how">
+        <summary><h2>How this was made</h2><span>Gemini reads and writes. Code calculates and checks.</span></summary>
+        <div id="route"></div>
+      </details>
+      <footer class="foot">
+        <p><strong>Everything here is fictional.</strong> Kadam Digital Trust, its people, centres and data were invented to build this prototype. Any resemblance to a real organisation is unintended.</p>
+        <p id="generated"></p>
+        <p><a href="./">Back to the start page</a> · Earlier designs: <a href="../v1/">v1, loud</a> · <a href="../v2/">v2, quiet</a></p>
+      </footer>
+    </div>
+  </section>
+</main>
+
+<dialog class="sheet" id="sheet" aria-labelledby="sheet-title">
+  <div class="sheet__inner">
+    <header class="sheet__head">
+      <h2 id="sheet-title">Evidence</h2>
+      <button class="sheet__close" type="button" aria-label="Close">Close</button>
+    </header>
+    <div class="sheet__body" id="sheet-body"></div>
+  </div>
+</dialog>
+
+<noscript><p class="noscript">This page needs JavaScript to read its data file (results.js).</p></noscript>
+<script src="../../results.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

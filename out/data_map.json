@@ -1,0 +1,380 @@
+{
+ "files": [
+  {
+   "file": "attendance_headcounts.csv",
+   "kind": "attendance_headcount",
+   "description": "Total number of learners present at each session for Satpur and Deolali centres, including cancelled sessions.",
+   "columns": [
+    {
+     "column": "Centre",
+     "role": "centre"
+    },
+    {
+     "column": "Batch",
+     "role": "batch"
+    },
+    {
+     "column": "Session",
+     "role": "session"
+    },
+    {
+     "column": "Date",
+     "role": "date"
+    },
+    {
+     "column": "Present",
+     "role": "present_count"
+    }
+   ],
+   "session_columns": [],
+   "task_columns": [],
+   "values": [
+    {
+     "raw": "cancelled",
+     "meaning": "cancelled"
+    }
+   ],
+   "date_format": "%d-%m-%Y"
+  },
+  {
+   "file": "attendance_register.csv",
+   "kind": "attendance_per_learner",
+   "description": "Session-by-session attendance register for individual learners at Panchavati, Cidco, and Ozar centres.",
+   "columns": [
+    {
+     "column": "Centre",
+     "role": "centre"
+    },
+    {
+     "column": "Batch",
+     "role": "batch"
+    },
+    {
+     "column": "Learner ID",
+     "role": "learner_id"
+    },
+    {
+     "column": "Name",
+     "role": "name"
+    }
+   ],
+   "session_columns": [
+    "S1",
+    "S2",
+    "S3",
+    "S4",
+    "S5",
+    "S6",
+    "S7",
+    "S8"
+   ],
+   "task_columns": [],
+   "values": [
+    {
+     "raw": "P",
+     "meaning": "present"
+    },
+    {
+     "raw": "A",
+     "meaning": "absent"
+    }
+   ],
+   "date_format": null
+  },
+  {
+   "file": "enrolment_register.csv",
+   "kind": "enrolment",
+   "description": "Master list of all 220 enrolled learners across all five centres with their demographics, phone digits, batch, and enrolment date.",
+   "columns": [
+    {
+     "column": "Learner ID",
+     "role": "learner_id"
+    },
+    {
+     "column": "Name",
+     "role": "name"
+    },
+    {
+     "column": "Gender",
+     "role": "gender"
+    },
+    {
+     "column": "Age",
+     "role": "age"
+    },
+    {
+     "column": "Phone (last 4)",
+     "role": "phone"
+    },
+    {
+     "column": "Centre",
+     "role": "centre"
+    },
+    {
+     "column": "Batch",
+     "role": "batch"
+    },
+    {
+     "column": "Enrolled on",
+     "role": "enrol_date"
+    }
+   ],
+   "session_columns": [],
+   "task_columns": [],
+   "values": [],
+   "date_format": "%d-%m-%Y"
+  },
+  {
+   "file": "funder_report_aug-sep-2026.md",
+   "kind": "report",
+   "description": "Quarterly narrative update prepared for the funder covering August and September 2026.",
+   "columns": [],
+   "session_columns": [],
+   "task_columns": [],
+   "values": [],
+   "date_format": null
+  },
+  {
+   "file": "skill_checks_form.csv",
+   "kind": "skill_check",
+   "description": "End-of-batch skill check results submitted via online form for learners at Panchavati, Cidco, and Ozar centres.",
+   "columns": [
+    {
+     "column": "Timestamp",
+     "role": "timestamp"
+    },
+    {
+     "column": "Centre",
+     "role": "centre"
+    },
+    {
+     "column": "Batch",
+     "role": "batch"
+    },
+    {
+     "column": "Learner ID",
+     "role": "learner_id"
+    },
+    {
+     "column": "Learner name",
+     "role": "name"
+    }
+   ],
+   "session_columns": [],
+   "task_columns": [
+    {
+     "column": "Video call",
+     "task": "Video call"
+    },
+    {
+     "column": "WhatsApp voice note and photo",
+     "task": "WhatsApp voice note and photo"
+    },
+    {
+     "column": "UPI payment",
+     "task": "UPI payment"
+    },
+    {
+     "column": "Spot a scam",
+     "task": "Spot a scam"
+    },
+    {
+     "column": "Govt service status",
+     "task": "Govt service status"
+    }
+   ],
+   "values": [
+    {
+     "raw": "Done independently",
+     "meaning": "independent"
+    },
+    {
+     "raw": "Done with help",
+     "meaning": "with_help"
+    },
+    {
+     "raw": "Not done",
+     "meaning": "not_done"
+    }
+   ],
+   "date_format": "%d/%m/%Y %H:%M:%S"
+  },
+  {
+   "file": "skill_checks_paper.csv",
+   "kind": "skill_check",
+   "description": "End-of-batch skill check results typed up from paper sheets for Satpur and Deolali centres, recorded without learner IDs.",
+   "columns": [
+    {
+     "column": "Centre",
+     "role": "centre"
+    },
+    {
+     "column": "Batch",
+     "role": "batch"
+    },
+    {
+     "column": "Date",
+     "role": "date"
+    },
+    {
+     "column": "Name",
+     "role": "name"
+    },
+    {
+     "column": "Remarks",
+     "role": "remarks"
+    }
+   ],
+   "session_columns": [],
+   "task_columns": [
+    {
+     "column": "T1 video call",
+     "task": "Video call"
+    },
+    {
+     "column": "T2 whatsapp",
+     "task": "WhatsApp voice note and photo"
+    },
+    {
+     "column": "T3 UPI",
+     "task": "UPI payment"
+    },
+    {
+     "column": "T4 scam",
+     "task": "Spot a scam"
+    },
+    {
+     "column": "T5 govt",
+     "task": "Govt service status"
+    }
+   ],
+   "values": [
+    {
+     "raw": "P",
+     "meaning": "independent"
+    },
+    {
+     "raw": "H",
+     "meaning": "with_help"
+    },
+    {
+     "raw": "F",
+     "meaning": "not_done"
+    }
+   ],
+   "date_format": "%d/%m"
+  },
+  {
+   "file": "whatsapp_facilitators.txt",
+   "kind": "chat",
+   "description": "WhatsApp group chat messages where facilitators and the coordinator report daily attendance counts, topics taught, and cancelled sessions.",
+   "columns": [],
+   "session_columns": [],
+   "task_columns": [],
+   "values": [],
+   "date_format": null
+  }
+ ],
+ "centres": [
+  {
+   "name": "Panchavati",
+   "aliases": [
+    "Panchvati ctr",
+    "panchavati",
+    "PNV"
+   ]
+  },
+  {
+   "name": "Satpur",
+   "aliases": [
+    "SATPUR",
+    "Satpur basti"
+   ]
+  },
+  {
+   "name": "Deolali",
+   "aliases": [
+    "Devlali",
+    "Deolali camp"
+   ]
+  },
+  {
+   "name": "Cidco",
+   "aliases": [
+    "CIDCO Clubhouse",
+    "cidco"
+   ]
+  },
+  {
+   "name": "Ozar",
+   "aliases": [
+    "OZAR",
+    "Ozar GP"
+   ]
+  }
+ ],
+ "questions": [
+  {
+   "id": "q1",
+   "question": "In the paper skill check sheet (skill_checks_paper.csv), does 'P' mean done independently, 'H' mean done with help, and 'F' mean not done?",
+   "best_guess": "Yes: P means independent, H means with help, and F means not done."
+  },
+  {
+   "id": "q2",
+   "question": "Are names like 'PNV', 'Panchvati ctr', 'CIDCO Clubhouse', 'Satpur basti', 'Deolali camp', and 'Ozar GP' in the enrolment list just alternate spellings for the 5 main centres, rather than separate locations?",
+   "best_guess": "Yes, they refer to the same 5 centres and should be grouped under Panchavati, Cidco, Satpur, Deolali, and Ozar."
+  },
+  {
+   "id": "q3",
+   "question": "Are Satpur and Deolali intentionally tracked only in the headcount sheet (attendance_headcounts.csv) and paper skill checks (skill_checks_paper.csv), while Panchavati, Cidco, and Ozar are tracked in the per-learner register and online form?",
+   "best_guess": "Yes, the two sets of files cover separate centres with no overlap."
+  },
+  {
+   "id": "q4",
+   "question": "In attendance_headcounts.csv, when a session's Present count says 'cancelled', should that session be excluded from average attendance calculations because it did not take place?",
+   "best_guess": "Yes, treat 'cancelled' as a cancelled session rather than zero attendance."
+  },
+  {
+   "id": "q5",
+   "question": "In skill_checks_paper.csv, when a learner has 'F' for UPI with the remark 'UPI done on my phone (her phone no balance)', should that still count as not done independently?",
+   "best_guess": "Yes, keep the recorded 'F' result as not done independently."
+  }
+ ],
+ "confirmed": [
+  {
+   "id": "q1",
+   "question": "In the paper skill check sheet (skill_checks_paper.csv), does 'P' mean done independently, 'H' mean done with help, and 'F' mean not done?",
+   "best_guess": "Yes: P means independent, H means with help, and F means not done.",
+   "answer": "yes",
+   "by": "demo run: best guess accepted"
+  },
+  {
+   "id": "q2",
+   "question": "Are names like 'PNV', 'Panchvati ctr', 'CIDCO Clubhouse', 'Satpur basti', 'Deolali camp', and 'Ozar GP' in the enrolment list just alternate spellings for the 5 main centres, rather than separate locations?",
+   "best_guess": "Yes, they refer to the same 5 centres and should be grouped under Panchavati, Cidco, Satpur, Deolali, and Ozar.",
+   "answer": "yes",
+   "by": "demo run: best guess accepted"
+  },
+  {
+   "id": "q3",
+   "question": "Are Satpur and Deolali intentionally tracked only in the headcount sheet (attendance_headcounts.csv) and paper skill checks (skill_checks_paper.csv), while Panchavati, Cidco, and Ozar are tracked in the per-learner register and online form?",
+   "best_guess": "Yes, the two sets of files cover separate centres with no overlap.",
+   "answer": "yes",
+   "by": "demo run: best guess accepted"
+  },
+  {
+   "id": "q4",
+   "question": "In attendance_headcounts.csv, when a session's Present count says 'cancelled', should that session be excluded from average attendance calculations because it did not take place?",
+   "best_guess": "Yes, treat 'cancelled' as a cancelled session rather than zero attendance.",
+   "answer": "yes",
+   "by": "demo run: best guess accepted"
+  },
+  {
+   "id": "q5",
+   "question": "In skill_checks_paper.csv, when a learner has 'F' for UPI with the remark 'UPI done on my phone (her phone no balance)', should that still count as not done independently?",
+   "best_guess": "Yes, keep the recorded 'F' result as not done independently.",
+   "answer": "yes",
+   "by": "demo run: best guess accepted"
+  }
+ ]
+}

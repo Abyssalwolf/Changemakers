@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Programme Pulse · Digital Saathi (fictional)</title>
+<meta name="description" content="A monthly, checked summary of a fictional NGO programme. Every number is traced to the data by code.">
+<meta name="theme-color" content="#f8f5ee">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='3' y='7' width='26' height='18' rx='2' fill='none' stroke='%23632bab' stroke-width='3' transform='rotate(-8 16 16)'/%3E%3Cpath d='M10 16l4 4 8-8' fill='none' stroke='%23632bab' stroke-width='3' stroke-linecap='round' transform='rotate(-8 16 16)'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wdth,wght@0,75..100,400..700;1,75..100,400..700&family=Tiro+Devanagari+Marathi&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="ink" x="-10%" y="-10%" width="120%" height="120%">
+    <feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="2" seed="3" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="1.1" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</svg>
+
+<a class="skip" href="#changed">Skip to findings</a>
+<div id="fixture-band" hidden></div>
+
+<div class="strip" aria-hidden="true"></div>
+
+<div class="memo">
+  <header class="cover" id="top">
+    <p class="cover__file"><span id="org"></span> · <span id="prog"></span></p>
+    <div class="cover__titlerow">
+      <h1 class="cover__title">Programme Pulse</h1>
+      <span class="label-fictional">Fictional NGO · made-up data</span>
+    </div>
+    <p class="cover__marathi"><span lang="mr">कार्यक्रमाची नाडी</span> · <span id="period"></span></p>
+    <div class="cover__body">
+      <p class="cover__summary" id="summary">Loading the file…</p>
+      <div class="cover__stamp" id="cover-stamp"></div>
+    </div>
+    <p class="cover__how">Tap an underlined number to see the row it came from. Violet stamps are checks made by code, not by the AI.</p>
+    <nav class="contents" aria-label="Contents">
+      <a href="#changed" class="tab"><i class="chip chip--white" aria-hidden="true"></i>What changed <b id="n-changed"></b></a>
+      <a href="#look" class="tab"><i class="chip chip--yellow" aria-hidden="true"></i>Worth a look <b id="n-look"></b></a>
+      <a href="#cant_tell" class="tab"><i class="chip chip--pink" aria-hidden="true"></i>Can’t tell yet <b id="n-cant_tell"></b></a>
+      <a href="#funder" class="tab">Funder report</a>
+      <a href="#annexure" class="tab">Annexure</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="sec" id="changed" aria-labelledby="h-changed">
+      <div class="sec__head"><i class="chip chip--white" aria-hidden="true"></i><div><h2 id="h-changed">What changed</h2><p>The main movements this period.</p></div></div>
+      <ol class="findings" data-section="changed"></ol>
+    </section>
+
+    <section class="sec" id="look" aria-labelledby="h-look">
+      <div class="sec__head"><i class="chip chip--yellow" aria-hidden="true"></i><div><h2 id="h-look">Worth a look</h2><p>Patterns worth a conversation at the review. None of them prove a cause.</p></div></div>
+      <ol class="findings" data-section="look"></ol>
+    </section>
+
+    <section class="sec" id="cant_tell" aria-labelledby="h-cant">
+      <div class="sec__head"><i class="chip chip--pink" aria-hidden="true"></i><div><h2 id="h-cant">Can’t tell yet</h2><p>What the data can’t answer, and gaps the checker found.</p></div></div>
+      <ol class="findings" data-section="cant_tell"></ol>
+    </section>
+
+    <section class="sec" id="funder" aria-labelledby="h-funder">
+      <div class="sec__head"><div><h2 id="h-funder">The funder report, checked</h2><p>What last quarter’s report said, beside what the data supports.</p></div></div>
+      <div class="funder" id="funder-list"></div>
+    </section>
+
+    <section class="sec sec--quiet" id="annexure" aria-labelledby="h-annex">
+      <details class="fold">
+        <summary><h2 id="h-annex">Annexure</h2><span>What came in, what the tool fixed, and the checks it ran</span></summary>
+        <div class="annexure" id="annex"></div>
+      </details>
+      <details class="fold" id="how">
+        <summary><h2>How this was made</h2><span>Gemini reads and writes. Code calculates and checks.</span></summary>
+        <div id="route"></div>
+      </details>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <p><strong>Everything here is fictional.</strong> Kadam Digital Trust, its people, centres and data were invented to build this prototype. Any resemblance to a real organisation is unintended.</p>
+    <p id="generated"></p>
+    <p><a href="../v3/report.html">Back to the current version</a></p>
+  </footer>
+</div>
+
+<dialog class="sheet" id="sheet" aria-labelledby="sheet-title">
+  <div class="sheet__inner">
+    <header class="sheet__head">
+      <h2 id="sheet-title">Evidence</h2>
+      <button class="sheet__close" type="button" aria-label="Close">Close</button>
+    </header>
+    <div class="sheet__body" id="sheet-body"></div>
+  </div>
+</dialog>
+
+<noscript><p class="noscript">This page needs JavaScript to read its data file (results.js).</p></noscript>
+<script src="../../results.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
